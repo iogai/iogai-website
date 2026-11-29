@@ -110,7 +110,7 @@ export default function CareersPage() {
       <h2>Apply</h2>
       <p>
         Text <a href={smsHref}>{site.phoneDisplay}</a> with your level and experience (or &ldquo;new, ready to learn&rdquo;), or email{" "}
-        <a href={site.emailHref}>{site.email}</a> with &ldquo;Technician&rdquo; in the subject.
+        <a href={site.emailHref}>{site.email}</a>{" "}with &ldquo;Technician&rdquo; in the subject.
       </p>
       <p>IOGAI is an equal opportunity employer. All qualified applicants are welcome.</p>
     </LegalShell>
