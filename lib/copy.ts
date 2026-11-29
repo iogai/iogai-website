@@ -238,7 +238,7 @@ export const faq = {
     },
     {
       q: "Do you offer maintenance plans?",
-      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for built-in and high-end refrigeration, no annual fee and no prepayment. Care Property: for property managers, HOAs, landlords and vacation rentals, $100 per home or $135 per business service call, $119 turnover check per unit, one monthly invoice. Care Restaurant: scheduled maintenance from $149 per month, month to month. Details at iogai.com/care.",
+      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for built-in and high-end refrigeration, no annual fee and no prepayment. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, $0 to join, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: scheduled maintenance from $149 per month, month to month. Details at iogai.com/care.",
     },
     {
       q: "Do you service medical, lab and beauty clinic equipment?",
