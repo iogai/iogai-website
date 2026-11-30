@@ -86,6 +86,10 @@ export const locations: Location[] = [
   oc("Rolling Hills Estates", "South Bay / SE Los Angeles County"),
   oc("Ladera Ranch", "South Orange County"),
   oc("Coto de Caza", "South Orange County"),
+  oc("Beverly Hills", "Westside Los Angeles County"),
+  oc("Pacific Palisades", "Westside Los Angeles County"),
+  oc("Malibu", "Westside Los Angeles County"),
+  oc("Rolling Hills", "South Bay / SE Los Angeles County"),
 ];
 
 // Core markets: close to the Huntington Beach base, high-end homes and dense
@@ -263,6 +267,26 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   "ladera-ranch": {
     home: "Ladera Ranch's newer homes have built-in kitchens, wine coolers and ice makers that need proper care. We repair them in place and help them last longer.",
     commercial: "Caf\u00e9s and restaurants along Crown Valley Pkwy and Antonio Pkwy depend on reach-ins and ice machines. Clear diagnosis, written quote.",
+  },
+  "santa-monica": {
+    home: "Santa Monica homes north of Montana Ave and near the beach often have built-in refrigerators, wine coolers and ice makers. Ocean air is hard on coils and connections, so we check both on every visit, with the price approved before any work.",
+    commercial: "Restaurants and bars along Main Street, Montana Ave and the Third Street Promenade depend on reach-ins, under-counter units and ice machines. We service them by appointment, with a clear diagnosis and a written quote.",
+  },
+  "beverly-hills": {
+    home: "Beverly Hills homes, from the Flats to Trousdale Estates, run built-in refrigeration, wine storage and ice makers that deserve careful hands. We repair them in place, quietly and on time, with the price approved in writing first.",
+    commercial: "Restaurants and private kitchens around Rodeo Drive and Beverly Drive rely on reach-ins, bar coolers and ice machines. We service them by appointment, with a written quote before any work.",
+  },
+  "pacific-palisades": {
+    home: "Pacific Palisades homes in the Riviera, the Huntington and the Alphabet Streets often have large kitchens with built-in refrigerators and wine coolers. We repair them carefully, in place, with the price approved before any work.",
+    commercial: "Caf\u00e9s and restaurants around the Palisades Village and Sunset Blvd rely on reach-ins and ice machines. We service them by appointment.",
+  },
+  "malibu": {
+    home: "Malibu homes along the coast and in the canyons live in salt air that is hard on coils, door seals and connections. We repair built-in refrigerators, wine coolers and ice makers in place, with the price approved first.",
+    commercial: "Restaurants and beach clubs along Pacific Coast Highway depend on ice machines, bar coolers and reach-ins through the busy season. We service them by appointment, with a written quote.",
+  },
+  "rolling-hills": {
+    home: "Rolling Hills estates often run several refrigerators, freezers and wine units at once. We repair and maintain them carefully, with the price approved before any work.",
+    commercial: "Club and estate kitchens on the Palos Verdes Peninsula rely on reach-ins, bar coolers and ice machines. We service them on schedule, by appointment.",
   },
   "coto-de-caza": {
     home: "Coto de Caza estates often run several refrigerators, freezers and wine units at once. We repair and maintain them carefully, with the price approved before any work.",
