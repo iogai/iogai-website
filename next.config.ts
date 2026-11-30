@@ -12,10 +12,10 @@ const nextConfig: NextConfig = {
   // the closest real equivalent page rather than a blanket homepage dump.
   // igorogai.com (once its DNS points at this Vercel project) shows Igor's
   // personal page at its own root instead of forwarding to iogai.com.
+  // igorogai.com is served by its own (separate) deployment — the personal site.
+  // No host rewrite here, so /igor-ogai can safely redirect out to it without a loop.
   async rewrites() {
-    return [
-      { source: "/", has: [{ type: "host", value: "(www\\.)?igorogai\\.com" }], destination: "/igor-ogai" },
-    ];
+    return [];
   },
 
   async redirects() {
@@ -24,6 +24,10 @@ const nextConfig: NextConfig = {
       { source: "/service-areas/marine-mortuary-refrigeration/:city", destination: "/service-areas", permanent: false },
       // Medical/lab/beauty refrigeration held off public offer pending written BHGS scope confirmation (temporary).
       { source: "/medical-lab-beauty-refrigeration", destination: "/", permanent: false },
+      // One personal brand home: the founder's story lives on the blue igorogai.com.
+      // Consolidates the duplicate black/gold founder page and passes link equity to the new domain.
+      { source: "/igor-ogai", destination: "https://igorogai.com", permanent: false },
+      { source: "/igor", destination: "https://igorogai.com", permanent: false },
       { source: "/about-us", destination: "/", permanent: true },
       { source: "/contact", destination: "/#contact", permanent: true },
       { source: "/cases", destination: "/", permanent: true },

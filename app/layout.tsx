@@ -17,7 +17,7 @@ const businessLd = {
   telephone: "+14244217771",
   email: "support@iogai.com",
   url: "https://iogai.com",
-  founder: { "@type": "Person", "@id": "https://iogai.com/igor-ogai#person", name: "Igor Ogai", url: "https://iogai.com/igor-ogai" },
+  founder: { "@type": "Person", "@id": "https://iogai.com/#igor-ogai", name: "Igor Ogai", url: "https://igorogai.com" },
   sameAs: [
     "https://maps.google.com/maps?cid=4798157204614235950",
     "https://www.instagram.com/iogai.services",
