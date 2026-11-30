@@ -30,7 +30,9 @@ export function Advantages() {
                   height={48}
                   className="h-11 w-11 rounded-full border-2 border-mist object-cover"
                 />
-                <span className="text-sm font-medium text-ink-2 underline decoration-ink-3/40 underline-offset-4">Igor Ogai, Founder</span>
+                <span className="text-sm font-medium text-ink-2 underline decoration-ink-3/40 underline-offset-4">
+                  Igor Ogai, Founder <span aria-hidden="true" className="text-ink-3">↗</span>
+                </span>
               </a>
             </h2>
           </Reveal>
