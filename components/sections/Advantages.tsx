@@ -16,7 +16,13 @@ export function Advantages() {
           <Reveal className="max-w-xl" delay={0.05}>
             <h2 className="display flex flex-wrap items-center gap-x-3 gap-y-2 text-[clamp(2rem,4.5vw,3.25rem)] text-ink">
               {advantages.title}
-              <span className="ml-1 inline-flex items-center gap-3">
+              <a
+                href="https://igorogai.com"
+                target="_blank"
+                rel="noopener"
+                aria-label="Igor Ogai — personal site"
+                className="ml-1 inline-flex items-center gap-3 transition-opacity hover:opacity-80"
+              >
                 <Image
                   src="/media/real/igor-ogai-founder.jpg"
                   alt="Igor Ogai, founder of IOGAI"
@@ -24,8 +30,8 @@ export function Advantages() {
                   height={48}
                   className="h-11 w-11 rounded-full border-2 border-mist object-cover"
                 />
-                <span className="text-sm font-medium text-ink-2">Igor Ogai, Founder</span>
-              </span>
+                <span className="text-sm font-medium text-ink-2 underline decoration-ink-3/40 underline-offset-4">Igor Ogai, Founder</span>
+              </a>
             </h2>
           </Reveal>
         </div>
