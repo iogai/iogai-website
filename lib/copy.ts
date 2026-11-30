@@ -129,8 +129,6 @@ export const brands = {
     "Washers & Dryers",
     "Ovens & Stoves",
     "Dishwashers",
-    "Medical & Lab Refrigeration",
-    "Beauty Clinic Equipment Cooling",
   ],
 };
 
@@ -241,10 +239,6 @@ export const faq = {
       a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for built-in and high-end refrigeration, no annual fee and no prepayment. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: scheduled maintenance from $149 per month, month to month. Details at iogai.com/care.",
     },
     {
-      q: "Do you service medical, lab and beauty clinic equipment?",
-      a: "Yes, plug-in refrigeration of any complexity: pharmacy and vaccine refrigerators, lab refrigerators and freezers, ultra-low freezers, blood bank and specimen refrigerators, mortuary refrigerators, and the cooling systems in aesthetic clinic devices. We do not service X-ray or other radiation equipment, and equipment under a manufacturer's warranty goes to the manufacturer first. Details at iogai.com/medical-lab-beauty-refrigeration.",
-    },
-    {
       q: "Is my requested time the technician's arrival time?",
       a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day and next-day visits are often available.",
     },
@@ -277,7 +271,6 @@ export const contact = {
     options: [
       { id: "repair", label: "Appliance Repair", note: "Built-in & high-end appliances, refrigerators, ovens, dishwashers, washers & dryers." },
       { id: "commercial", label: "Commercial", note: "Ice machine, reach-in, prep table or bar cooler" },
-      { id: "medical", label: "Medical / Lab / Beauty", note: "Pharmacy, vaccine, lab or clinic refrigeration" },
       { id: "other", label: "Something else", note: "Tell us the equipment and we will confirm" },
     ],
   },
@@ -333,7 +326,6 @@ export const footer = {
         { label: "Reviews", href: "/#testimonials" },
         { label: "FAQ", href: "/#faq" },
         { label: "Service Areas", href: "/service-areas" },
-        { label: "Medical, Lab & Beauty", href: "/medical-lab-beauty-refrigeration" },
         { label: "Restaurant Groups", href: "/maintenance-contracts" },
       ],
     },

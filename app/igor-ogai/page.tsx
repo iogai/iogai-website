@@ -119,7 +119,7 @@ const circles = [
 ];
 
 const ahead = [
-  { t: "Medical cold chain", d: "Service for medical refrigeration across California, where cold is not comfort but safety." },
+  { t: "Every kitchen in Orange County", d: "One trusted name for refrigeration across the county's estates, restaurants and markets — known, chosen, and awaited." },
   { t: "The port of Long Beach", d: "Reefer trucks and port refrigeration: the cold that feeds a coast." },
   { t: "The Igor Ogai Method", d: "A school for technicians: diagnose fast, fix for good, and bring joy to every call." },
 ];

@@ -54,7 +54,6 @@ const bigJobs = [
   { t: "Supermarkets", d: "During the pandemic, when everyone stayed home, my crew kept a hypermarket's refrigeration running." },
   { t: "Blast freezers & morgues", d: "We built blast-freezer rooms, morgue refrigeration and freezers for medical equipment." },
   { t: "Transport", d: "Truck refrigeration: compressor replacement, pressure testing, leak repair." },
-  { t: "Next", d: "Medical equipment service across California. Reefer trucks and port equipment of Long Beach." },
 ];
 
 export default function IgorPreview() {

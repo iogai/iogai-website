@@ -22,6 +22,8 @@ const nextConfig: NextConfig = {
     return [
       // Specialty services stay off public offer until scope and qualifications are verified.
       { source: "/service-areas/marine-mortuary-refrigeration/:city", destination: "/service-areas", permanent: false },
+      // Medical/lab/beauty refrigeration held off public offer pending written BHGS scope confirmation (temporary).
+      { source: "/medical-lab-beauty-refrigeration", destination: "/", permanent: false },
       { source: "/about-us", destination: "/", permanent: true },
       { source: "/contact", destination: "/#contact", permanent: true },
       { source: "/cases", destination: "/", permanent: true },
