@@ -14,7 +14,7 @@ export function Footer() {
           <div className="mt-5 grid gap-4 md:grid-cols-3">
             {[
               { name: "Care Home", price: "$119 per maintenance visit", body: "Built-in and high-end refrigeration. No annual fee, no prepayment. Twice-a-year reminders and priority scheduling." },
-              { name: "Care Property", price: "$119 per unit turnover · $0 to join", body: "Property managers, HOAs, landlords, vacation rentals. Every appliance in the unit checked and documented, one monthly invoice, photo report." },
+              { name: "Care Property", price: "$119 per unit turnover check", body: "Property managers, HOAs, landlords, vacation rentals. Every appliance in the unit checked and documented, one monthly invoice, photo report." },
               { name: "Care Restaurant", price: "from $149 per month", body: "Ice machines, reach-ins, prep tables. Scheduled maintenance, month to month, 30-day notice." },
             ].map((p) => (
               <Link

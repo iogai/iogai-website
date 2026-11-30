@@ -11,7 +11,7 @@ import { site, rating } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per maintenance visit), property managers (no sign-up fee) and restaurants (from $149/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
+    "IOGAI Care for homes ($119 per maintenance visit), property managers ($119 per unit turnover check) and restaurants (from $149/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
   alternates: { canonical: "/care" },
 };
 
@@ -36,7 +36,7 @@ const plans = [
   {
     name: "IOGAI Care Property",
     price: "$119",
-    per: "per unit, per turnover check · $0 to join",
+    per: "per unit, per turnover check",
     for: "For property managers, HOAs, landlords and vacation-rental owners across Orange County and Long Beach.",
     items: [
       "Priority dispatch for your tenants' calls",
@@ -44,7 +44,7 @@ const plans = [
       "Photo report and written estimate to the manager before any repair",
       "One monthly invoice for all your properties",
       "Every appliance in the unit checked and documented",
-      "15% off repairs, no sign-up fee",
+      "15% off repairs",
     ],
     cta: "Set up my properties",
     sms: "Hi, I manage properties and want IOGAI Care Property. Company, number of units and cities: ",
@@ -80,7 +80,7 @@ const faq = [
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per maintenance visit, no annual fee. IOGAI Care Property: no sign-up fee — $100 service call per home, $135 per business unit, turnover checks $119 per unit. IOGAI Care Restaurant: from $149 per month per location. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home: $119 per maintenance visit, no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $149 per month per location. Every repair is quoted in writing and approved before work.",
   },
   {
     q: "What decides the restaurant price?",
