@@ -190,7 +190,7 @@ export default function CarePage() {
           <h2 className="font-display text-xl font-semibold text-ink">The IOGAI Promise</h2>
           <p className="mt-4 leading-relaxed text-ink-2">
             You approve the price before any work. If a repair we made fails within the warranty (30 days
-            labor, 90 days parts), we come back and make it right at no labor cost. One standard: perfect.
+            labor, 90 days parts), we come back and make it right at no labor cost. One Standard: Perfect.
           </p>
         </section>
 

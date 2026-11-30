@@ -96,7 +96,7 @@ export const advantages = {
 
 export const guarantees = {
   label: "The IOGAI Promise",
-  title: "One standard: perfect.",
+  title: "One Standard: Perfect.",
   intro:
     "You approve the price before any work. If a repair we made fails within the warranty, we come back and make it right at no labor cost. That is the IOGAI Promise.",
   items: [
