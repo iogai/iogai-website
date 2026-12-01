@@ -14,7 +14,7 @@ export const site = {
   hours: "Mon–Fri 8 AM–6 PM · Book online 24/7",
   // State registration confirmed by the owner (BHGS / BEAR Major Appliance
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
-  license: "CA Bureau of Household Goods & Services · Major Appliance Repair No. 50829",
+  license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
   licenseHref:
     "https://search.dca.ca.gov/details/3900/A/50829/74c24905a98775ee65175f3b0bbdfcbf",
 };

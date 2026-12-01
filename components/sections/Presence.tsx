@@ -8,7 +8,7 @@ const MAPS = "https://maps.google.com/maps?cid=4798157204614235950";
 export function Presence() {
   const facts = [
     { k: `${rating.value} ★`, v: `${rating.count} Google reviews`, href: MAPS },
-    { k: "No. 50829", v: "State registered · verify it", href: site.licenseHref },
+    { k: "A50829", v: "BHGS registered · verify it", href: site.licenseHref },
     { k: "Mon–Fri", v: "8 AM – 6 PM, closed on public holidays" },
     { k: site.phoneDisplay, v: "One number. Igor's company answers.", href: site.phoneHref },
   ];
