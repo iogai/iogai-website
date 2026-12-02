@@ -94,7 +94,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="block text-white/40 transition-colors hover:text-paper"
               >
-                State registered &amp; insured · {site.license} · Check it on the state website
+                State registered &amp; insured · {site.license} · {site.epa} · Check it on the state website
               </a>
             </div>
           </div>

@@ -15,6 +15,11 @@ export const site = {
   // State registration confirmed by the owner (BHGS / BEAR Major Appliance
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
+  // Owner's own statement (2 Dec 2026). No certificate number shown.
+  epa: "EPA 608 Universal certified",
+  // Scope of commercial work: plug-in equipment only (BHGS registration).
+  // No walk-ins, remote or rooftop systems, or HVAC.
+  scope: "Commercial work: plug-in equipment only",
   licenseHref:
     "https://search.dca.ca.gov/details/3900/A/50829/74c24905a98775ee65175f3b0bbdfcbf",
 };
@@ -125,7 +130,7 @@ export const brands = {
     "Reach-In Coolers",
     "Freezers",
     "Ice Makers",
-    "Restaurant Equipment",
+    "Plug-in Restaurant Equipment",
     "Washers & Dryers",
     "Ovens & Stoves",
     "Dishwashers",
@@ -151,7 +156,7 @@ export const services = {
       slug: "commercial-refrigeration",
       name: "Commercial Refrigeration & Restaurant Equipment",
       titleName: "Commercial Refrigeration",
-      body: "Ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and display cases — kept running for restaurants, bars and markets that can't afford downtime.",
+      body: "Plug-in equipment only: ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and display cases — kept running for restaurants, bars and markets that can't afford downtime.",
       image: "/media/real/svc-commercial.jpg",
     },
     {
@@ -224,7 +229,7 @@ export const faq = {
   items: [
     {
       q: "What types of equipment do you repair?",
-      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador.",
+      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. Commercial work is plug-in equipment only: if it plugs into a standard outlet, we repair it. We don't work on walk-in coolers, remote or rooftop systems, or HVAC. Igor Ogai, the owner, is EPA 608 Universal certified.",
     },
     {
       q: "Do you offer emergency repair services?",
