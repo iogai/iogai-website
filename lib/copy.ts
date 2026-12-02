@@ -61,6 +61,40 @@ export const maintenance = {
   cta: "Request a portfolio quote",
 };
 
+// Marine (boat and yacht) refrigeration. Added 2 Dec 2026 as a new service
+// line at the owner's request. Self-contained units only: no boat air
+// conditioning, no built-in walk-ins. Dock-call price awaits owner approval.
+export const marine = {
+  label: "Marine refrigeration · Orange County & Long Beach",
+  title: "Cold on Board. Handled at Your Slip.",
+  intro:
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in the harbors of Orange County and Long Beach. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
+  price:
+    "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
+  harbors: [
+    "Newport Harbor · Lido · Balboa",
+    "Huntington Harbour · Sunset Aquatic",
+    "Alamitos Bay · Shoreline Marina, Long Beach",
+    "Dana Point Harbor",
+  ],
+  equipment: [
+    { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
+    { k: "Ice makers", v: "Marine and undercounter ice makers that stop making ice, leak or run warm." },
+    { k: "Compressor systems", v: "Secop (Danfoss) BD-type compressors and electronic control modules, read by their fault codes." },
+    { k: "Power and airflow", v: "Voltage drop, fuses, corroded terminals, condenser fans and ventilation that starve a fridge of power or air." },
+  ],
+  brands: ["Dometic", "Norcold", "Isotherm", "Vitrifrigo", "U-Line", "Nova Kool"],
+  steps: [
+    "Call or text a photo of the unit and its label.",
+    "A technician meets you at the slip in a scheduled 2-hour window.",
+    "Diagnosis, then a written price. Work starts only on your approval.",
+    "30 days on labor, 90 days on parts.",
+  ],
+  scope:
+    "Self-contained refrigeration only. We do not service boat air conditioning or built-in walk-in systems.",
+  cta: "Book a dock call",
+};
+
 // ONE PLACE for the Google review count. Change it here and every page,
 // the structured data (layout.tsx) and Igor's page update together.
 // public/llms.txt is static text: update the two numbers there too.
@@ -332,6 +366,7 @@ export const footer = {
         { label: "FAQ", href: "/#faq" },
         { label: "Service Areas", href: "/service-areas" },
         { label: "Restaurant Groups", href: "/maintenance-contracts" },
+        { label: "Marine Refrigeration", href: "/marine-refrigeration" },
       ],
     },
     {
