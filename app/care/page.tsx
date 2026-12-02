@@ -11,7 +11,7 @@ import { site, rating } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per maintenance visit), property managers ($119 per unit turnover check) and restaurants (from $149/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
+    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $149/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
   alternates: { canonical: "/care" },
 };
 
@@ -27,11 +27,11 @@ const plans = [
       "We remind you twice a year — you book when it suits you",
       "Priority scheduling for repairs",
       "15% off repairs",
-      "No annual fee, no prepayment",
+      "Second refrigerator or freezer +$95, wine cooler +$75 — same visit",
     ],
     cta: "Book a maintenance visit",
     sms: "Hi, I want an IOGAI Care Home maintenance visit ($119). My refrigerator type and city: ",
-    note: "Pay per visit. Repairs are quoted in writing and approved before any work.",
+    note: "$119 covers one refrigerator. No annual fee: you pay for each visit when you book it. Repairs are quoted in writing and approved before any work.",
   },
   {
     name: "IOGAI Care Property",
@@ -53,7 +53,7 @@ const plans = [
   {
     name: "IOGAI Care Restaurant",
     price: "from $149",
-    per: "per month, per location",
+    per: "per month, per location (minimum)",
     for: "For restaurants, bars, cafés and markets: ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
       "Full refrigeration service visit every 3 months",
@@ -65,8 +65,26 @@ const plans = [
     ],
     cta: "Get a Restaurant quote",
     sms: "Hi, I want IOGAI Care Restaurant. Restaurant name, city and equipment: ",
-    note: "Month to month. Cancel with 30 days' written notice, no cancellation fee.",
+    note: "Your price = your units × the table below. Monthly (no long-term commitment) or yearly (paid ahead, 10% less).",
   },
+];
+
+
+const restaurantUnits = [
+  { unit: "Reach-in, prep table, bar cooler, undercounter", what: "Visit every 3 months: condenser coil, drain, door seals, fans, temperature, photo", month: "$19", year: "$205" },
+  { unit: "Ice machine, undercounter", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale", month: "$29", year: "$313" },
+  { unit: "Ice machine with bin", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale, bin", month: "$49", year: "$529" },
+  { unit: "Water filter (each ice machine)", what: "Changed once a year", month: "Cartridge at parts price", year: "Installation included" },
+];
+
+const rules = [
+  "Pay first, then we start: the first month (or the year) is paid before the first visit.",
+  "Monthly plan is billed automatically on the 1st, in advance, by card on file.",
+  "Your unit list and price are written into your plan. New units are added at the table price.",
+  "If a payment fails, scheduled visits pause until the account is current.",
+  "Repairs: written quote first. Parts are ordered after a 50% deposit; the balance is due when the repair is done.",
+  "15% off repairs and priority dispatch apply while your plan is current.",
+  "If we arrive on schedule and can't reach the equipment, the visit counts as completed.",
 ];
 
 const faq = [
@@ -80,11 +98,11 @@ const faq = [
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per maintenance visit, no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $149 per month per location. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $149 per month per location. Every repair is quoted in writing and approved before work.",
   },
   {
     q: "What decides the restaurant price?",
-    a: "The number and type of units at your location. We look at your equipment, send the monthly price and the visit schedule in writing, and you approve them before anything starts.",
+    a: "Simple math: each reach-in, prep table or bar cooler is $19 a month, each undercounter ice machine $29, each ice machine with bin $49. Add them up; the minimum is $149 a month per location. Example: 8 coolers and 1 ice machine with bin = $201 a month, or $2,171 a year paid ahead (10% less). Water filters are changed once a year; the cartridge is billed at our parts price, installation included. Your unit list and price are written into your plan before anything starts.",
   },
   {
     q: "Is this insurance or a warranty?",
@@ -96,7 +114,7 @@ const faq = [
   },
   {
     q: "Does it renew automatically? How do I cancel?",
-    a: "Home and Property programs have no contract term and nothing renews — you pay per visit. Restaurant plans run month to month: cancel any time with 30 days' written notice by text, email or phone, with no cancellation fee, and we confirm in writing.",
+    a: "Home and Property programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($55 per cooler, $175 undercounter ice machine, $295 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
   },
   {
     q: "Will I get records for the health inspector?",
@@ -185,6 +203,50 @@ export default function CarePage() {
             </section>
           ))}
         </div>
+
+
+        <section className="mt-16">
+          <h2 className="font-display text-xl font-semibold text-ink">Restaurant pricing — count your units</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-2">
+            Add up your equipment. That is your monthly price. Minimum $149 a month per location.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-hairline">
+            <table className="w-full min-w-[560px] text-left text-sm">
+              <thead className="bg-paper text-ink">
+                <tr>
+                  <th className="px-5 py-3 font-medium">Unit</th>
+                  <th className="px-5 py-3 font-medium">What we do</th>
+                  <th className="px-5 py-3 font-medium">Monthly</th>
+                  <th className="px-5 py-3 font-medium">Yearly (10% less)</th>
+                </tr>
+              </thead>
+              <tbody className="text-ink-2">
+                {restaurantUnits.map((u) => (
+                  <tr key={u.unit} className="border-t border-hairline">
+                    <td className="px-5 py-3 text-ink">{u.unit}</td>
+                    <td className="px-5 py-3">{u.what}</td>
+                    <td className="px-5 py-3 text-ink">{u.month}</td>
+                    <td className="px-5 py-3">{u.year}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-sm text-ink-2">
+            <span className="font-medium text-ink">Example:</span> 8 coolers + 1 ice machine with bin = $152 + $49 ={" "}
+            <span className="font-medium text-ink">$201 a month</span>, or{" "}
+            <span className="font-medium text-ink">$2,171 a year</span> paid ahead.
+          </p>
+          <h3 className="mt-10 font-display text-lg font-semibold text-ink">Simple, fair rules</h3>
+          <ul className="mt-4 max-w-3xl space-y-3 text-sm text-ink-2">
+            {rules.map((r) => (
+              <li key={r} className="flex items-start gap-3">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                {r}
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <section className="mt-16 max-w-3xl">
           <h2 className="font-display text-xl font-semibold text-ink">The IOGAI Promise</h2>
