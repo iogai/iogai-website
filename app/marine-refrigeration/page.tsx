@@ -9,7 +9,7 @@ import { site, marine } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "Marine Refrigerator & Ice Maker Repair at Your Slip | IOGAI",
   description:
-    "Boat and yacht refrigerator, freezer and ice maker repair at the dock in Newport Beach, Huntington Harbour, Long Beach and Dana Point. Dometic, Norcold, Isotherm, Vitrifrigo. Written price before any work.",
+    "Boat and yacht refrigerator, freezer and ice maker repair at the dock from Dana Point and Newport to Long Beach, San Pedro, Redondo Beach and Marina del Rey. Dometic, Norcold, Isotherm, Vitrifrigo. Written price before any work.",
   alternates: { canonical: "/marine-refrigeration" },
 };
 
@@ -21,7 +21,7 @@ const serviceLd = {
   description:
     "Dockside repair of self-contained marine refrigerators, freezers and ice makers, including 12V/24V DC compressor systems, control modules, power and airflow faults.",
   provider: { "@id": "https://iogai.com/#business" },
-  areaServed: ["Newport Beach", "Huntington Beach", "Long Beach", "Dana Point", "Orange County"],
+  areaServed: ["Dana Point", "Newport Beach", "Huntington Beach", "Long Beach", "San Pedro", "Wilmington", "Redondo Beach", "Marina del Rey", "Oceanside"],
   brand: marine.brands.map((name) => ({ "@type": "Brand", name })),
 };
 

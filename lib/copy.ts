@@ -65,17 +65,21 @@ export const maintenance = {
 // line at the owner's request. Self-contained units only: no boat air
 // conditioning, no built-in walk-ins. Dock-call price awaits owner approval.
 export const marine = {
-  label: "Marine refrigeration · Orange County & Long Beach",
+  label: "Marine refrigeration · Dana Point to Marina del Rey",
   title: "Cold on Board. Handled at Your Slip.",
   intro:
-    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in the harbors of Orange County and Long Beach. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Marina del Rey. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
   price:
     "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
+    "Dana Point Harbor",
     "Newport Harbor · Lido · Balboa",
     "Huntington Harbour · Sunset Aquatic",
-    "Alamitos Bay · Shoreline Marina, Long Beach",
-    "Dana Point Harbor",
+    "Alamitos Bay · Shoreline · Rainbow Harbor, Long Beach",
+    "San Pedro · Cabrillo Way · Wilmington",
+    "King Harbor, Redondo Beach",
+    "Marina del Rey",
+    "Oceanside Harbor",
   ],
   equipment: [
     { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
