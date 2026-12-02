@@ -54,7 +54,7 @@ const plans = [
     name: "IOGAI Care Restaurant",
     price: "from $159",
     per: "per month, per location (minimum)",
-    for: "For restaurants, bars, cafés and markets: ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
+    for: "For restaurants, bars, cafés and markets: plug-in ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
       "Full refrigeration service visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
@@ -123,7 +123,7 @@ const faq = [
   },
   {
     q: "Which equipment?",
-    a: "Built-in and high-end refrigerators, freezers and wine storage at home, and commercial ice machines, reach-ins, prep tables and bar coolers. Manufacturers recommend regular service, the health department checks it — we take care of it.",
+    a: "Built-in and high-end refrigerators, freezers and wine storage at home, and plug-in commercial ice machines, reach-ins, prep tables and bar coolers. Manufacturers recommend regular service, the health department checks it — we take care of it.",
   },
   {
     q: "Where do you serve?",

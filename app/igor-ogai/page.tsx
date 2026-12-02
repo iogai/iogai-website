@@ -37,7 +37,7 @@ const personLd = {
     "Ice machines",
     "Refrigerator repair",
     "Sealed system repair",
-    "EPA 608 refrigerant handling",
+    "EPA 608 Universal certification",
   ],
   homeLocation: { "@type": "Place", name: "Huntington Beach, California" },
   sameAs: [
