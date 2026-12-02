@@ -237,8 +237,8 @@ export default function IgorOgaiPage() {
 
         <section className="bg-[#15130f]">
           <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-            <Label>Hard jobs</Label>
-            <h2 className="display mt-3 text-4xl">We take the hard ones. And we finish them.</h2>
+            <Label>Before IOGAI</Label>
+            <h2 className="display mt-3 text-4xl">Hard jobs from my career before IOGAI.</h2>
             <div className="mt-10 grid gap-5 md:grid-cols-3">
               {bigJobs.map((j) => (
                 <div key={j.t} className="rounded-2xl border border-white/10 p-6">

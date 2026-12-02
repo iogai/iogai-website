@@ -210,7 +210,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   },
   "los-alamitos": {
     home: "Los Alamitos and nearby Rossmoor homes are close to our Huntington Beach base, so we reach them quickly. Built-in and freestanding refrigerators, freezers and ovens repaired.",
-    commercial: "Restaurants and medical offices along Los Alamitos Blvd and Katella Ave rely on refrigeration that cannot fail. We find the cause and fix it right the first time.",
+    commercial: "Restaurants, cafés and markets along Los Alamitos Blvd and Katella Ave rely on ice machines and reach-ins that cannot fail. We find the cause and fix it right the first time.",
   },
   "signal-hill": {
     home: "Hilltop homes in Signal Hill often have built-in kitchens with views to match. We repair refrigerators, wine coolers and ovens in place, with the price agreed first.",
@@ -238,7 +238,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   },
   "laguna-hills": {
     home: "Laguna Hills homes off Moulton Pkwy and Alicia often have built-in refrigerators and wine coolers. We repair them in place, with a written price before work.",
-    commercial: "Restaurants and medical offices around Moulton Pkwy and the Laguna Hills shopping area rely on reach-ins and plug-in refrigerators. We keep them running.",
+    commercial: "Restaurants, cafés and markets around Moulton Pkwy and the Laguna Hills shopping area rely on reach-ins and plug-in refrigerators. We keep them running.",
   },
   "rancho-santa-margarita": {
     home: "Rancho Santa Margarita's family homes around the lake and Santa Margarita Pkwy have busy kitchens. We repair refrigerators, freezers and ice makers, price approved first.",
