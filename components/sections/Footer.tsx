@@ -13,9 +13,9 @@ export function Footer() {
           <p className="text-xs uppercase tracking-widest text-accent">IOGAI Care maintenance plans</p>
           <div className="mt-5 grid gap-4 md:grid-cols-3">
             {[
-              { name: "Care Home", price: "$119 per maintenance visit", body: "Built-in and high-end refrigeration. No annual fee, no prepayment. Twice-a-year reminders and priority scheduling." },
+              { name: "Care Home", price: "$119 per maintenance visit", body: "One refrigerator per visit; each extra refrigerator or freezer +$95, wine cooler +$75. Paid when you book, no annual fee. Photo report after every visit." },
               { name: "Care Property", price: "$119 per unit turnover check", body: "Property managers, HOAs, landlords, vacation rentals. Every appliance in the unit checked and documented, one monthly invoice, photo report." },
-              { name: "Care Restaurant", price: "from $149 per month", body: "Ice machines, reach-ins, prep tables. Scheduled maintenance, month to month, 30-day notice." },
+              { name: "Care Restaurant", price: "from $149 per month", body: "Priced by your units: $19 per cooler, $29 or $49 per ice machine. Monthly, or yearly 10% less. Paid before the first visit." },
             ].map((p) => (
               <Link
                 key={p.name}

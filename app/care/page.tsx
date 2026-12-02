@@ -24,9 +24,9 @@ const plans = [
     items: [
       "Condenser cleaning and a full performance check",
       "Door seals, fans, ice maker and temperatures checked",
-      "We remind you twice a year — you book when it suits you",
-      "Priority scheduling for repairs",
-      "15% off repairs",
+      "We text you 2 weeks before each visit, twice a year",
+      "Photo report after every visit",
+      "Priority scheduling and 15% off repairs",
       "Second refrigerator or freezer +$95, wine cooler +$75 — same visit",
     ],
     cta: "Book a maintenance visit",
@@ -61,7 +61,7 @@ const plans = [
       "Condenser coil cleaning, drain lines and electrical checks",
       "Priority emergency dispatch for members",
       "15% off repairs",
-      "Service log for every unit — ready for your health inspection",
+      "Photo report and service log after every visit — ready for your health inspection",
     ],
     cta: "Get a Restaurant quote",
     sms: "Hi, I want IOGAI Care Restaurant. Restaurant name, city and equipment: ",
@@ -79,7 +79,8 @@ const restaurantUnits = [
 
 const rules = [
   "Pay first, then we start: the first month (or the year) is paid before the first visit.",
-  "Monthly plan is billed automatically on the 1st, in advance, by card on file.",
+  "Your card is verified and kept on file when you join. The monthly plan is billed automatically on the 1st, in advance.",
+  "We text you 2 weeks before each scheduled visit.",
   "Your unit list and price are written into your plan. New units are added at the table price.",
   "If a payment fails, scheduled visits pause until the account is current.",
   "Repairs: written quote first. Parts are ordered after a 50% deposit; the balance is due when the repair is done.",

@@ -51,7 +51,7 @@ export default function MaintenanceContractsPage() {
           <Link href="/care" className="underline underline-offset-4 hover:text-accent">
             See IOGAI Care Restaurant
           </Link>{" "}
-          — from $149 per month, month to month, with priority dispatch and 15% off repairs.
+          — from $149 per month, monthly or yearly (10% less), with priority dispatch and 15% off repairs.
         </p>
 
         <div className="mt-12">
