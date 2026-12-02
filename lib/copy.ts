@@ -342,7 +342,6 @@ export const footer = {
         { label: "YouTube", href: "https://www.youtube.com/@iogai.services" },
         { label: "TikTok", href: "https://www.tiktok.com/@iogai.services" },
         { label: "Find us on Yelp", href: "https://www.yelp.com/biz/iogai-refrigeration-huntington-beach" },
-        { label: "Thumbtack", href: "https://www.thumbtack.com/ca/huntington-beach/appliance-repair/iogai-appliance-refrigeration-repair-service/service/499058102966788108" },
       ],
     },
   ],
