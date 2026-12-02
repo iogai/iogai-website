@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -105,6 +106,12 @@ export function Services() {
             })}
             <li className="border-t border-hairline" />
           </ul>
+          <Link
+            href="/marine-refrigeration"
+            className="mt-6 text-sm font-medium text-ink-2 transition-colors hover:text-accent"
+          >
+            Boats &amp; yachts: marine refrigeration at your slip →
+          </Link>
         </div>
       </div>
     </section>
