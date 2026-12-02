@@ -22,7 +22,7 @@ export function Presence() {
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-ink-2">
             IOGAI is Igor Ogai&apos;s company: 13 years in refrigeration, one standard on every job. Based in Huntington
-            Beach, serving Orange County, Long Beach and the South Bay.
+            Beach, serving Orange County and Long Beach.
           </p>
           <dl className="mt-8 grid grid-cols-2 gap-4">
             {facts.map((f) => {

@@ -23,7 +23,7 @@ export async function generateMetadata({
   const p = findProblem(slug);
   if (!p) return {};
   return {
-    title: `${p.title}? Repair in Orange County & LA | IOGAI`,
+    title: `${p.title}? Repair in Orange County & Long Beach | IOGAI`,
     description: `${p.summary} ${p.kind === "commercial" ? "$135" : "$100"} service call, price approved before work. Call ${site.phoneDisplay}.`,
     alternates: { canonical: `/repair/${p.slug}` },
   };
@@ -53,7 +53,7 @@ export default async function ProblemPage({
       name: `${p.title} — repair`,
       description: p.summary,
       provider: { "@id": "https://iogai.com/#business" },
-      areaServed: ["Orange County", "Los Angeles County"],
+      areaServed: ["Orange County", "Long Beach"],
     },
     {
       "@context": "https://schema.org",
