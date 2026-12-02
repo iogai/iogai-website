@@ -9,7 +9,7 @@ import { site, maintenance } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "Refrigeration Maintenance Contracts for Restaurant Groups | IOGAI",
   description:
-    "One maintenance contract for restaurant groups with 5+ locations in Orange County and LA: one schedule, one contact, one invoice. Single locations: IOGAI Care Restaurant from $159/month.",
+    "One maintenance contract for restaurant groups with 5+ locations in Orange County and Long Beach: one schedule, one contact, one invoice. Single locations: IOGAI Care Restaurant from $159/month.",
   alternates: { canonical: "/maintenance-contracts" },
 };
 
@@ -20,7 +20,7 @@ const serviceLd = {
   description:
     "Quarterly refrigeration and freezer maintenance, twice-yearly ice maker service, annual filter replacement, condenser coil cleaning, drain system service, and electrical diagnostics for restaurant chains and independent restaurants.",
   provider: { "@id": "https://iogai.com/#business" },
-  areaServed: ["Huntington Beach", "Orange County", "Los Angeles"],
+  areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   audience: { "@type": "BusinessAudience", audienceType: "Restaurant groups with five or more locations" },
 };
 

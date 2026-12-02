@@ -80,7 +80,7 @@ export const nav = {
 };
 
 export const hero = {
-  eyebrow: "Orange County & Los Angeles County",
+  eyebrow: "Orange County & Long Beach",
   title: ["High-End Appliance", "& Refrigeration Repair"],
   sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Wolf and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
   ctaPrimary: "Request Service",
@@ -141,7 +141,7 @@ export const services = {
   label: "Our services",
   title: "Repair & Maintenance Services",
   intro:
-    "From a warm Sub-Zero to an ice machine that stopped mid-shift, we handle it. Explore the repair and maintenance services IOGAI offers across Orange County and LA.",
+    "From a warm Sub-Zero to an ice machine that stopped mid-shift, we handle it. Explore the repair and maintenance services IOGAI offers across Orange County and Long Beach.",
   items: [
     {
       no: "01",
@@ -261,7 +261,7 @@ export const faq = {
 export const closing = {
   eyebrow: "Ready when you are",
   title: ["We'll Take It", "From Here."],
-  sub: "High-end appliance and refrigeration repair across Orange County and LA. Same-day and next-day visits are often available.",
+  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day and next-day visits are often available.",
   ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };

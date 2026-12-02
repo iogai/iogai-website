@@ -29,7 +29,7 @@ export async function generateMetadata({
   const heading = brandHeading(brand);
   return {
     title: `${heading} | IOGAI`,
-    description: `IOGAI repairs ${brand.name} ${brand.blurb} ${brand.kind === "residential" ? "Homes" : "Businesses"} across Orange County and LA. ${brand.kind === "residential" ? "$100" : "$135"} service call. Call ${site.phoneDisplay}.`,
+    description: `IOGAI repairs ${brand.name} ${brand.blurb} ${brand.kind === "residential" ? "Homes" : "Businesses"} across Orange County and Long Beach. ${brand.kind === "residential" ? "$100" : "$135"} service call. Call ${site.phoneDisplay}.`,
     alternates: { canonical: `/brands/${brand.slug}` },
   };
 }
@@ -49,7 +49,7 @@ export default async function BrandPage({
     name: brandHeading(brand),
     description: `Repair for ${brand.name} ${brand.blurb}`,
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Huntington Beach", "Orange County", "Los Angeles"],
+    areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   };
 
   // Same-kind brands first (luxury pages link to luxury pages).
@@ -82,8 +82,8 @@ export default async function BrandPage({
         <p className="mt-6 text-lg leading-relaxed text-ink-2">
           IOGAI repairs {brand.name} {brand.blurb}{" "}
           {brand.kind === "residential"
-            ? "Serving homeowners across Orange County and LA — Newport Beach, Laguna Beach, Irvine, Huntington Beach and nearby — with careful work in finished kitchens"
-            : "Serving restaurants, commercial kitchens, and businesses across Orange County and LA with same-day dispatch where available"}{" "}
+            ? "Serving homeowners across Orange County and Long Beach — Newport Beach, Laguna Beach, Irvine, Huntington Beach and nearby — with careful work in finished kitchens"
+            : "Serving restaurants, commercial kitchens, and businesses across Orange County and Long Beach with same-day dispatch where available"}{" "}
           and a {rating.value}-star average across {rating.count} Google reviews.
         </p>
         <p className="mt-4 leading-relaxed text-ink-2">

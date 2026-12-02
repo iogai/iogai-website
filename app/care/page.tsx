@@ -11,7 +11,7 @@ import { site, rating } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $159/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
+    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $159/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & Long Beach.",
   alternates: { canonical: "/care" },
 };
 
@@ -127,7 +127,7 @@ const faq = [
   },
   {
     q: "Where do you serve?",
-    a: "Orange County, Long Beach and the South Bay.",
+    a: "Orange County and Long Beach.",
   },
 ];
 
@@ -137,7 +137,7 @@ export default function CarePage() {
     "@type": "Service",
     name: "IOGAI Care membership",
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Orange County", "Los Angeles County"],
+    areaServed: ["Orange County", "Long Beach"],
     offers: [
       { "@type": "Offer", name: "IOGAI Care Home maintenance visit", price: "119", priceCurrency: "USD" },
       { "@type": "Offer", name: "IOGAI Care Restaurant", price: "149", priceCurrency: "USD" },

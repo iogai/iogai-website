@@ -13,7 +13,7 @@ const businessLd = {
   "@type": "LocalBusiness",
   "@id": "https://iogai.com/#business",
   name: "IOGAI - Appliance & Refrigeration Repair Service",
-  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Los Angeles County. $100 home / $135 commercial service call. Online requests 24/7.",
+  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. $100 home / $135 commercial service call. Online requests 24/7.",
   telephone: "+14244217771",
   email: "support@iogai.com",
   url: "https://iogai.com",
@@ -44,7 +44,7 @@ const businessLd = {
     postalCode: "92648",
     addressCountry: "US",
   },
-  areaServed: ["Huntington Beach", "Orange County", "Los Angeles"],
+  areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   serviceType: [...services.items.map((s) => s.name), "General Appliance Repair"],
 };
 
@@ -58,7 +58,7 @@ const servicesLd = [
     name: s.name,
     description: s.body,
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Huntington Beach", "Orange County", "Los Angeles"],
+    areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   })),
   // General appliance repair - the primary category on IOGAI's Google
   // Business Profile alongside refrigeration (checked 5 Sept 2026), not
@@ -70,7 +70,7 @@ const servicesLd = [
     name: "General Appliance Repair",
     description: "Washer, dryer, oven, and dishwasher repair for homes and businesses.",
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Huntington Beach", "Orange County", "Los Angeles"],
+    areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   },
 ];
 
@@ -88,9 +88,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "IOGAI — High-End & Built-In Appliance Repair | Orange County",
+  title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
   description:
-    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & LA. $100 home / $135 business service call, applied to the repair. Book online 24/7.",
+    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & Long Beach. $100 home / $135 business service call, applied to the repair. Book online 24/7.",
   metadataBase: new URL("https://iogai.com"),
   // Google Search Console site ownership verification (added 5 Sept 2026,
   // via HTML tag method - the property was otherwise unverified).
@@ -114,7 +114,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "IOGAI — High-End & Built-In Appliance Repair | Orange County",
+    title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
     description:
       "High-end and built-in appliance repair — Sub-Zero, Viking, Thermador, Wolf, Miele — plus commercial refrigeration. $100 home / $135 commercial service call. Book online 24/7.",
     url: "https://iogai.com",
@@ -124,8 +124,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "IOGAI — High-End & Built-In Appliance Repair | Orange County",
-    description: "High-end & built-in appliance repair in Orange County. Sub-Zero, Viking, Thermador, Wolf, Miele. $100 home / $135 business service call.",
+    title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
+    description: "High-end & built-in appliance repair in Orange County & Long Beach. Sub-Zero, Viking, Thermador, Wolf, Miele. $100 home / $135 business service call.",
     images: ["/media/real/svc-refrigerator.jpg"],
   },
 };
