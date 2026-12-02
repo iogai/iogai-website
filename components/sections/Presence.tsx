@@ -8,7 +8,7 @@ const MAPS = "https://maps.google.com/maps?cid=4798157204614235950";
 export function Presence() {
   const facts = [
     { k: `${rating.value} ★`, v: `${rating.count} Google reviews`, href: MAPS },
-    { k: "A50829", v: "BHGS registered · verify it", href: site.licenseHref },
+    { k: "A50829", v: "State registered & insured · verify it", href: site.licenseHref },
     { k: "Mon–Fri", v: "8 AM – 6 PM, closed on public holidays" },
     { k: site.phoneDisplay, v: "One number. Igor's company answers.", href: site.phoneHref },
   ];
@@ -18,7 +18,7 @@ export function Presence() {
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">A real company, near you</p>
           <h2 id="presence-h" className="display mt-4 text-[clamp(1.75rem,4vw,2.75rem)] text-ink">
-            Owner-led. Registered. On the map.
+            Owner-led. Registered &amp; insured. On the map.
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-ink-2">
             IOGAI is Igor Ogai&apos;s company: 13 years in refrigeration, one standard on every job. Based in Huntington

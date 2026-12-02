@@ -11,7 +11,7 @@ import { site, rating } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $149/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
+    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $159/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & LA.",
   alternates: { canonical: "/care" },
 };
 
@@ -52,7 +52,7 @@ const plans = [
   },
   {
     name: "IOGAI Care Restaurant",
-    price: "from $149",
+    price: "from $159",
     per: "per month, per location (minimum)",
     for: "For restaurants, bars, cafés and markets: ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
@@ -71,9 +71,9 @@ const plans = [
 
 
 const restaurantUnits = [
-  { unit: "Reach-in, prep table, bar cooler, undercounter", what: "Visit every 3 months: condenser coil, drain, door seals, fans, temperature, photo", month: "$19", year: "$205" },
-  { unit: "Ice machine, undercounter", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale", month: "$29", year: "$313" },
-  { unit: "Ice machine with bin", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale, bin", month: "$49", year: "$529" },
+  { unit: "Reach-in, prep table, bar cooler, undercounter", what: "Visit every 3 months: condenser coil, drain, door seals, fans, temperature, photo", month: "$29", year: "$313" },
+  { unit: "Ice machine, undercounter", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale", month: "$39", year: "$421" },
+  { unit: "Ice machine with bin", what: "Every 3 months: check. Every 6 months: full clean, sanitize, descale, bin", month: "$59", year: "$637" },
   { unit: "Water filter (each ice machine)", what: "Changed once a year", month: "Cartridge at parts price", year: "Installation included" },
 ];
 
@@ -99,11 +99,11 @@ const faq = [
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $149 per month per location. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $159 per month per location. Every repair is quoted in writing and approved before work.",
   },
   {
     q: "What decides the restaurant price?",
-    a: "Simple math: each reach-in, prep table or bar cooler is $19 a month, each undercounter ice machine $29, each ice machine with bin $49. Add them up; the minimum is $149 a month per location. Example: 8 coolers and 1 ice machine with bin = $201 a month, or $2,171 a year paid ahead (10% less). Water filters are changed once a year; the cartridge is billed at our parts price, installation included. Your unit list and price are written into your plan before anything starts.",
+    a: "Simple math: each reach-in, prep table or bar cooler is $29 a month, each undercounter ice machine $39, each ice machine with bin $59. Add them up; the minimum is $159 a month per location. Example: 8 coolers and 1 ice machine with bin = $291 a month, or $3,143 a year paid ahead (10% less). Water filters are changed once a year; the cartridge is billed at our parts price, installation included. Your unit list and price are written into your plan before anything starts.",
   },
   {
     q: "Is this insurance or a warranty?",
@@ -115,7 +115,7 @@ const faq = [
   },
   {
     q: "Does it renew automatically? How do I cancel?",
-    a: "Home and Property programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($55 per cooler, $175 undercounter ice machine, $295 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
+    a: "Home and Property programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
   },
   {
     q: "Will I get records for the health inspector?",
@@ -209,7 +209,7 @@ export default function CarePage() {
         <section className="mt-16">
           <h2 className="font-display text-xl font-semibold text-ink">Restaurant pricing — count your units</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-2">
-            Add up your equipment. That is your monthly price. Minimum $149 a month per location.
+            Add up your equipment. That is your monthly price. Minimum $159 a month per location.
           </p>
           <div className="mt-6 overflow-x-auto rounded-2xl border border-hairline">
             <table className="w-full min-w-[560px] text-left text-sm">
@@ -234,9 +234,9 @@ export default function CarePage() {
             </table>
           </div>
           <p className="mt-4 text-sm text-ink-2">
-            <span className="font-medium text-ink">Example:</span> 8 coolers + 1 ice machine with bin = $152 + $49 ={" "}
-            <span className="font-medium text-ink">$201 a month</span>, or{" "}
-            <span className="font-medium text-ink">$2,171 a year</span> paid ahead.
+            <span className="font-medium text-ink">Example:</span> 8 coolers + 1 ice machine with bin = $232 + $59 ={" "}
+            <span className="font-medium text-ink">$291 a month</span>, or{" "}
+            <span className="font-medium text-ink">$3,143 a year</span> paid ahead.
           </p>
           <h3 className="mt-10 font-display text-lg font-semibold text-ink">Simple, fair rules</h3>
           <ul className="mt-4 max-w-3xl space-y-3 text-sm text-ink-2">

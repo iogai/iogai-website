@@ -32,7 +32,7 @@ export const maintenance = {
   label: "Restaurant groups · 5+ locations",
   title: "One Contract for Every Location",
   intro:
-    "For restaurant groups with five or more locations: one schedule, one point of contact and one invoice for every site. Priced for your portfolio after a walk-through. A single location? IOGAI Care Restaurant is the simpler fit, from $149 per month.",
+    "For restaurant groups with five or more locations: one schedule, one point of contact and one invoice for every site. Priced for your portfolio after a walk-through. A single location? IOGAI Care Restaurant is the simpler fit, from $159 per month.",
   schedule: [
     {
       k: "Every 3 months",
@@ -236,7 +236,7 @@ export const faq = {
     },
     {
       q: "Do you offer maintenance plans?",
-      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for one refrigerator, each additional refrigerator or freezer +$95, wine cooler +$75, paid when you book, no annual fee. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: priced by your units ($19 per cooler, $29 undercounter ice machine, $49 ice machine with bin), minimum $149 per month per location, monthly or yearly paid ahead at 10% less. Details at iogai.com/care.",
+      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for one refrigerator, each additional refrigerator or freezer +$95, wine cooler +$75, paid when you book, no annual fee. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Details at iogai.com/care.",
     },
     {
       q: "Is my requested time the technician's arrival time?",

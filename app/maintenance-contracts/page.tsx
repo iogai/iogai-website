@@ -9,7 +9,7 @@ import { site, maintenance } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "Refrigeration Maintenance Contracts for Restaurant Groups | IOGAI",
   description:
-    "One maintenance contract for restaurant groups with 5+ locations in Orange County and LA: one schedule, one contact, one invoice. Single locations: IOGAI Care Restaurant from $149/month.",
+    "One maintenance contract for restaurant groups with 5+ locations in Orange County and LA: one schedule, one contact, one invoice. Single locations: IOGAI Care Restaurant from $159/month.",
   alternates: { canonical: "/maintenance-contracts" },
 };
 
@@ -51,7 +51,7 @@ export default function MaintenanceContractsPage() {
           <Link href="/care" className="underline underline-offset-4 hover:text-accent">
             See IOGAI Care Restaurant
           </Link>{" "}
-          — from $149 per month, monthly or yearly (10% less), with priority dispatch and 15% off repairs.
+          — from $159 per month, monthly or yearly (10% less), with priority dispatch and 15% off repairs.
         </p>
 
         <div className="mt-12">
