@@ -24,7 +24,7 @@ const jobLd = {
   "@type": "JobPosting",
   title: "Refrigeration & Appliance Repair Technician",
   description:
-    "<p>IOGAI is hiring refrigeration and appliance repair technicians in Huntington Beach and Orange County. W-2, Monday–Friday, no weekend shifts. Steady dispatched calls.</p><p>Pay: Junior $25/hr + 12% of each job; Technician (EPA 608) $30/hr + 17%; Senior (EPA Universal) $36/hr + 20%. Strong technicians earn $70,000–$125,000+ per year.</p><p>Requirements: valid California driver's license; EPA 608 for Technician and Senior levels.</p>",
+    "<p>IOGAI is hiring refrigeration and appliance repair technicians in Huntington Beach and Orange County. W-2, Monday–Friday, no weekend shifts. Steady dispatched calls.</p><p>Pay: Junior $25/hr + 12% of labor; Technician (EPA 608) $30/hr + 17%; Senior (EPA Universal) $36/hr + 20%. Strong technicians earn $70,000–$125,000+ per year.</p><p>Requirements: valid California driver's license; EPA 608 for Technician and Senior levels.</p>",
   datePosted: "2026-11-21",
   validThrough: "2027-02-28T23:59",
   employmentType: "FULL_TIME",
@@ -77,7 +77,7 @@ export default function CareersPage() {
       </ul>
 
       <h2>Pay</h2>
-      <p>Hourly pay plus a percentage of every job you complete.</p>
+      <p>Hourly pay plus a percentage of the labor on every job you complete.</p>
       <ul>
         {levels.map((l) => (
           <li key={l.name}>

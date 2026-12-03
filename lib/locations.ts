@@ -97,20 +97,20 @@ export const locations: Location[] = [
 // sitemap — one strong, unique page per city beats dozens of near-copies.
 const FOCUS: Record<string, { home: string; commercial: string }> = {
   "huntington-beach": {
-    home: "Huntington Beach is our home base — the shop is on Frankfort Ave, a few minutes from most neighborhoods, from Huntington Harbour to the homes off Goldenwest and Brookhurst. Salt air this close to the ocean is hard on condenser coils and electrical connections, so we check both on every refrigerator call.",
-    commercial: "From Main Street and Pacific City to the plazas along Beach Blvd and Brookhurst, Huntington Beach kitchens run hard all summer. Our shop is on Frankfort Ave, so ice machines, reach-ins and home refrigerators in town get some of our shortest drive times.",
+    home: "Huntington Beach is our home base — our office is on Frankfort Ave, a few minutes from most neighborhoods, from Huntington Harbour to the homes off Goldenwest and Brookhurst. Salt air this close to the ocean is hard on condenser coils and electrical connections, so we check both on every refrigerator call.",
+    commercial: "From Main Street and Pacific City to the plazas along Beach Blvd and Brookhurst, Huntington Beach kitchens run hard all summer. Our office is on Frankfort Ave, so ice machines, reach-ins and home refrigerators in town get some of our shortest drive times.",
   },
   "newport-beach": {
     home: "Newport Coast, Corona del Mar, Balboa Island and Dover Shores homes are full of built-in Sub-Zero, Thermador, Wolf and Miele kitchens — exactly the equipment we focus on. Marine air speeds up coil and connector corrosion, which is behind many of the 'fridge is warm' calls we get near the water.",
-    commercial: "Restaurants and bars from Lido Marina Village and the Balboa Peninsula to Fashion Island and Westcliff depend on ice machines and reach-ins that can't go down on a weekend. We service Newport Beach from our Huntington Beach shop, one city over.",
+    commercial: "Restaurants and bars from Lido Marina Village and the Balboa Peninsula to Fashion Island and Westcliff depend on ice machines and reach-ins that can't go down on a weekend. We service Newport Beach from our Huntington Beach office, one city over.",
   },
   "costa-mesa": {
-    home: "Costa Mesa sits right next to our Huntington Beach shop. Mesa Verde, Eastside and College Park homes often have older refrigerators worth repairing instead of replacing — we tell you honestly which side of that line yours is on.",
+    home: "Costa Mesa sits right next to our Huntington Beach office. Mesa Verde, Eastside and College Park homes often have older refrigerators worth repairing instead of replacing — we tell you honestly which side of that line yours is on.",
     commercial: "The South Coast Plaza area, The LAB and the 17th Street and Harbor Blvd corridors are packed with kitchens and bars. We keep their ice machines, prep tables and reach-ins running, minutes from our Huntington Beach base.",
   },
   "fountain-valley": {
     home: "Fountain Valley borders Huntington Beach, so it's one of the quickest areas for us to reach. We repair refrigerators, freezers and built-in appliances in homes across the city, with a written estimate before any work starts.",
-    commercial: "Restaurants, cafés and markets along Brookhurst, Magnolia and Warner are close to our Huntington Beach shop, which helps when an ice machine or reach-in cooler goes down mid-shift.",
+    commercial: "Restaurants, cafés and markets along Brookhurst, Magnolia and Warner are close to our Huntington Beach office, which helps when an ice machine or reach-in cooler goes down mid-shift.",
   },
   "seal-beach": {
     home: "Seal Beach homes near the water deal with the same salt air that wears down condenser coils and fan motors. We service refrigerators, freezers and high-end built-ins across town, from Old Town to College Park East.",
@@ -137,7 +137,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Little Saigon along Bolsa Ave and Brookhurst is one of the densest restaurant and market districts in Orange County — and reach-ins, display cases and ice machines there work hard every day. We're right next door in Huntington Beach.",
   },
   "garden-grove": {
-    home: "We repair refrigerators, freezers and built-in appliances across Garden Grove, a short drive from our Huntington Beach shop, with the price explained before any work begins.",
+    home: "We repair refrigerators, freezers and built-in appliances across Garden Grove, a short drive from our Huntington Beach office, with the price explained before any work begins.",
     commercial: "Garden Grove Blvd's restaurant row, the Brookhurst corridor and the hotel kitchens near Harbor Blvd all rely on dependable refrigeration and ice. We service reach-ins, prep tables and ice machines across the city.",
   },
   "manhattan-beach": {

@@ -11,7 +11,7 @@ import { site, rating } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check) and restaurants (from $159/month per location). Scheduled cleaning, priority service, 15% off repairs. Orange County & Long Beach.",
+    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check), restaurants (from $159/month per location) and boats ($169 per dock visit). Scheduled cleaning, priority service, 15% off our standard repair price. Orange County & Long Beach.",
   alternates: { canonical: "/care" },
 };
 
@@ -26,7 +26,7 @@ const plans = [
       "Door seals, fans, ice maker and temperatures checked",
       "We text you 2 weeks before each visit, twice a year",
       "Photo report after every visit",
-      "Priority scheduling and 15% off repairs",
+      "Priority scheduling and 15% off our standard repair price",
       "Second refrigerator or freezer +$95, wine cooler +$75 — same visit",
     ],
     cta: "Book a maintenance visit",
@@ -44,7 +44,7 @@ const plans = [
       "Photo report and written estimate to the manager before any repair",
       "One monthly invoice for all your properties",
       "Every appliance in the unit checked and documented",
-      "15% off repairs",
+      "15% off our standard repair price",
     ],
     cta: "Set up my properties",
     sms: "Hi, I manage properties and want IOGAI Care Property. Company, number of units and cities: ",
@@ -59,13 +59,30 @@ const plans = [
       "Full refrigeration service visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
       "Condenser coil cleaning, drain lines and electrical checks",
-      "Priority emergency dispatch for members",
-      "15% off repairs",
+      "Priority dispatch for urgent calls, Mon–Fri 8 AM–6 PM",
+      "15% off our standard repair price",
       "Photo report and service log after every visit — ready for your health inspection",
     ],
     cta: "Get a Restaurant quote",
     sms: "Hi, I want IOGAI Care Restaurant. Restaurant name, city and equipment: ",
     note: "Your price = your units × the table below. Monthly (no long-term commitment) or yearly (paid ahead, 10% less).",
+  },
+  {
+    name: "IOGAI Care Marine",
+    price: "$169",
+    per: "per dock visit, first refrigeration unit",
+    for: "For boat and yacht owners: 12V/24V refrigerators, freezers and ice makers, serviced at your slip from Dana Point to Marina del Rey.",
+    items: [
+      "Coil cleaning, fan and airflow check",
+      "12V/24V power checked at the compressor under load",
+      "Control module fault codes read, ice maker cleaned",
+      "Photo report to you and your yacht manager",
+      "We text you before the season and after it",
+      "Each extra unit +$95 on the same visit; 15% off our standard repair price",
+    ],
+    cta: "Book a dock visit",
+    sms: "Hi, I want an IOGAI Care Marine dock visit ($169). Harbor, boat and number of refrigeration units: ",
+    note: "No annual fee: you pay for each visit. Two visits a year, before and after the season, is what we recommend. Charter and managed fleets: ask about a yearly plan.",
   },
 ];
 
@@ -84,22 +101,22 @@ const rules = [
   "Your unit list and price are written into your plan. New units are added at the table price.",
   "If a payment fails, scheduled visits pause until the account is current.",
   "Repairs: written quote first. Parts are ordered after a 50% deposit; the balance is due when the repair is done.",
-  "15% off repairs and priority dispatch apply while your plan is current.",
+  "15% off our standard repair price and priority dispatch apply while your plan is current.",
   "If we arrive on schedule and can't reach the equipment, the visit counts as completed.",
 ];
 
 const faq = [
   {
     q: "Who is IOGAI Care for?",
-    a: "Homeowners with built-in and high-end refrigeration, property managers, HOAs, landlords and vacation-rental owners, and restaurants, bars, cafés and markets. One standard for all: price approved before any work.",
+    a: "Homeowners with built-in and high-end refrigeration, property managers, HOAs, landlords and vacation-rental owners, restaurants, bars, cafés and markets, and boat and yacht owners. One standard for all: price approved before any work.",
   },
   {
     q: "What is IOGAI Care?",
-    a: "A maintenance membership: scheduled service by refrigeration specialists, priority when something fails, and 15% off repairs. It keeps equipment cleaner, running longer and failing less.",
+    a: "A maintenance membership: scheduled service by refrigeration specialists, priority when something fails, and 15% off our standard repair price. It keeps equipment cleaner, running longer and failing less.",
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $159 per month per location. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $159 per month per location. IOGAI Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit; no annual fee. Every repair is quoted in writing and approved before work.",
   },
   {
     q: "What decides the restaurant price?",
@@ -107,15 +124,15 @@ const faq = [
   },
   {
     q: "Is this insurance or a warranty?",
-    a: "No. IOGAI Care covers scheduled maintenance, priority scheduling and 15% off repairs. Repairs are diagnosed and quoted in writing, and you approve the price before any work. Every repair carries our written warranty: 30 days labor, 90 days parts.",
+    a: "No. IOGAI Care covers scheduled maintenance, priority scheduling and 15% off our standard repair price, shown on your written estimate. Repairs are diagnosed and quoted in writing, and you approve the price before any work. Every repair carries our written warranty: 30 days labor, 90 days parts.",
   },
   {
     q: "What does priority mean?",
-    a: "Members are scheduled ahead of non-members when a slot opens, and restaurant members get priority emergency dispatch. We always confirm the actual arrival window by phone or text.",
+    a: "Members are scheduled ahead of non-members when a slot opens, and restaurant members get priority dispatch for urgent calls, Monday to Friday, 8 AM to 6 PM. We always confirm the actual arrival window by phone or text.",
   },
   {
     q: "Does it renew automatically? How do I cancel?",
-    a: "Home and Property programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
+    a: "Home, Property and Marine programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
   },
   {
     q: "Will I get records for the health inspector?",
@@ -123,11 +140,11 @@ const faq = [
   },
   {
     q: "Which equipment?",
-    a: "Built-in and high-end refrigerators, freezers and wine storage at home, and plug-in commercial ice machines, reach-ins, prep tables and bar coolers. Manufacturers recommend regular service, the health department checks it — we take care of it.",
+    a: "Built-in and high-end refrigerators, freezers and wine storage at home, plug-in commercial ice machines, reach-ins, prep tables and bar coolers, and self-contained 12V/24V refrigerators, freezers and ice makers on boats. Manufacturers recommend regular service, the health department checks it — we take care of it.",
   },
   {
     q: "Where do you serve?",
-    a: "Orange County and Long Beach.",
+    a: "Orange County and Long Beach. Boats: at the slip, Dana Point to Marina del Rey.",
   },
 ];
 
@@ -140,7 +157,8 @@ export default function CarePage() {
     areaServed: ["Orange County", "Long Beach"],
     offers: [
       { "@type": "Offer", name: "IOGAI Care Home maintenance visit", price: "119", priceCurrency: "USD" },
-      { "@type": "Offer", name: "IOGAI Care Restaurant", price: "149", priceCurrency: "USD" },
+      { "@type": "Offer", name: "IOGAI Care Restaurant", price: "159", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: "159", priceCurrency: "USD", unitText: "MONTH" } },
+      { "@type": "Offer", name: "IOGAI Care Marine dock visit", price: "169", priceCurrency: "USD" },
     ],
   };
   const faqLd = {
@@ -171,11 +189,11 @@ export default function CarePage() {
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">IOGAI Care</h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
           Your refrigeration, looked after before it fails. Scheduled service by refrigeration specialists,
-          priority when you need us, and 15% off every repair. Rated {rating.value} stars across{" "}
+          priority when you need us, and 15% off our standard repair price, shown on your written estimate. Rated {rating.value} stars across{" "}
           {rating.count} Google reviews.
         </p>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {plans.map((p) => (
             <section key={p.name} className="flex flex-col rounded-2xl border border-hairline p-7">
               <h2 className="font-display text-xl font-semibold text-ink">{p.name}</h2>
@@ -252,8 +270,9 @@ export default function CarePage() {
         <section className="mt-16 max-w-3xl">
           <h2 className="font-display text-xl font-semibold text-ink">The IOGAI Promise</h2>
           <p className="mt-4 leading-relaxed text-ink-2">
-            You approve the price before any work. If a repair we made fails within the warranty (30 days
-            labor, 90 days parts), we come back and make it right at no labor cost. One Standard: Perfect.
+            Find it. Price it. Fix it with your OK. You approve the price before any work. If a repair we
+            made fails within the warranty, we fix it: labor free for 30 days, parts free for 90 days. One
+            Standard: Perfect.
           </p>
         </section>
 

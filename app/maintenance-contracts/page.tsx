@@ -46,12 +46,16 @@ export default function MaintenanceContractsPage() {
         <Eyebrow>{maintenance.label}</Eyebrow>
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">{maintenance.title}</h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2">{maintenance.intro}</p>
+        <p className="mt-4 text-sm leading-relaxed text-ink-2">
+          Plug-in equipment only: reach-ins, prep tables, bar coolers, display cases and ice machines. No walk-in
+          coolers, remote or rooftop systems, or HVAC.
+        </p>
         <p className="mt-4 leading-relaxed text-ink-2">
           One location?{" "}
           <Link href="/care" className="underline underline-offset-4 hover:text-accent">
             See IOGAI Care Restaurant
           </Link>{" "}
-          — from $159 per month, monthly or yearly (10% less), with priority dispatch and 15% off repairs.
+          — from $159 per month, monthly or yearly (10% less), with priority dispatch and 15% off our standard repair price.
         </p>
 
         <div className="mt-12">

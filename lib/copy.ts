@@ -16,7 +16,7 @@ export const site = {
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
   // Owner's own statement (2 Dec 2026). No certificate number shown.
-  epa: "EPA 608 Universal certified",
+  epa: "Owner EPA 608 Universal certified",
   // Scope of commercial work: plug-in equipment only (BHGS registration).
   // No walk-ins, remote or rooftop systems, or HVAC.
   scope: "Commercial work: plug-in equipment only",
@@ -63,7 +63,7 @@ export const maintenance = {
 
 // Marine (boat and yacht) refrigeration. Added 2 Dec 2026 as a new service
 // line at the owner's request. Self-contained units only: no boat air
-// conditioning, no built-in walk-ins. Dock-call price awaits owner approval.
+// conditioning, no built-in walk-ins. Dock call $169 approved by the owner (3 Dec 2026).
 export const marine = {
   label: "Marine refrigeration · Dana Point to Marina del Rey",
   title: "Cold on Board. Handled at Your Slip.",
@@ -79,12 +79,11 @@ export const marine = {
     "San Pedro · Cabrillo Way · Wilmington",
     "King Harbor, Redondo Beach",
     "Marina del Rey",
-    "Oceanside Harbor",
   ],
   equipment: [
     { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
     { k: "Ice makers", v: "Marine and undercounter ice makers that stop making ice, leak or run warm." },
-    { k: "Compressor systems", v: "Secop (Danfoss) BD-type compressors and electronic control modules, read by their fault codes." },
+    { k: "Compressor systems", v: "Self-contained 12V/24V units with Secop (Danfoss) BD-type compressors and electronic control modules, read by their fault codes." },
     { k: "Power and airflow", v: "Voltage drop, fuses, corroded terminals, condenser fans and ventilation that starve a fridge of power or air." },
   ],
   brands: ["Dometic", "Norcold", "Isotherm", "Vitrifrigo", "U-Line", "Nova Kool"],
@@ -125,15 +124,13 @@ export const hero = {
   ctaSecondary: "Call (424) 421-7771",
 };
 
-// "10+ years" is now verified - it's on iogai.com's own About page ("Over 10
-// years of success working with systems of any complexity"), checked 2 Sept 2026.
 export const advantages = {
   label: "Our advantages",
   title: "Experienced hands for the appliances you care about most",
   stats: [
     { value: "13", unit: "+", caption: "Years of hands-on refrigeration experience — Igor Ogai" },
     { value: "5.0", unit: "/5", caption: `Average rating from ${rating.count} Google reviews` },
-    { value: "24", unit: "/7", caption: "Request service online anytime. We confirm your technician's arrival window." },
+    { value: "24", unit: "/7", caption: "Online booking, any hour. Phone and visits Mon–Fri 8 AM–6 PM; we confirm your arrival window." },
   ],
 };
 
@@ -141,7 +138,7 @@ export const guarantees = {
   label: "The IOGAI Promise",
   title: "One Standard: Perfect.",
   intro:
-    "You approve the price before any work. If a repair we made fails within the warranty, we come back and make it right at no labor cost. That is the IOGAI Promise.",
+    "You approve the price before any work. If a repair we made fails within the warranty, we fix it: labor free for 30 days, parts free for 90 days. That is the IOGAI Promise.",
   items: [
     { k: "Swift response", v: "Call or text us with your equipment issue. We confirm technician availability before scheduling your visit." },
     { k: "Clear repair estimates", v: "Diagnosis comes first. Review the scope and price before approving a repair." },
@@ -241,20 +238,19 @@ export const testimonials = {
     {
       quote: "Igor's company very good work, good price & great customer service!",
       name: "Google review",
-      role: "Verified customer",
-      // Real owner photo (the old image was a stock photo).
-      image: "/media/real/igor-ogai-founder.jpg",
+      role: "Review on Google",
+      image: "/media/real/svc-commercial.jpg",
     },
     {
       quote: "He was extremely prompt, reliable, and kind. He was able to solve the issue and made sure everything was functioning properly.",
       name: "Google review",
-      role: "Verified customer",
+      role: "Review on Google",
       image: "/media/real/svc-refrigerator.jpg",
     },
     {
       quote: "He quickly diagnosed the issue, and had it fixed asap same day!",
       name: "Google review",
-      role: "Verified customer",
+      role: "Review on Google",
       image: "/media/real/svc-icemaker.jpg",
     },
   ],
@@ -286,7 +282,7 @@ export const faq = {
     },
     {
       q: "Is my requested time the technician's arrival time?",
-      a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day and next-day visits are often available.",
+      a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day visits when a technician is available.",
     },
     {
       q: "Can you service my equipment?",
@@ -302,7 +298,7 @@ export const faq = {
 export const closing = {
   eyebrow: "Ready when you are",
   title: ["We'll Take It", "From Here."],
-  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day and next-day visits are often available.",
+  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day visits when a technician is available.",
   ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };
