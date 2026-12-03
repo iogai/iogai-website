@@ -2,11 +2,9 @@
 
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { contact, site } from "@/lib/copy";
+import { bookingUrl, contact, site } from "@/lib/copy";
 import { track, trackContact } from "@/lib/track";
 
-const bookingUrl =
-  "https://book.housecallpro.com/book/IOGAI---Refrigeration--Appliance-Repair-Service/a006141343ab4873908d442064b2ebc8?v2=true";
 const callbackUrl =
   "https://book.housecallpro.com/lead-form/IOGAI---Refrigeration--Appliance-Repair-Service/c25a85484c894f1b88311995c8bcdc10";
 const smsUrl = site.phoneHref.replace("tel:", "sms:");
@@ -58,15 +56,15 @@ export function Contact() {
           <div className="rounded-2xl border border-hairline bg-mist/40 p-6 sm:p-8">
             <h3 className="display text-2xl text-ink">How would you like to book?</h3>
             <p className="mt-3 max-w-md text-base leading-relaxed text-ink-2">
-              Text us your ZIP code and what needs repair, or leave your number for a callback.
+              Pick your arrival window online, or leave your number and we call you back.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
-                href={smsUrl}
-                onClick={() => trackContact("sms")}
+                href={bookingUrl}
+                onClick={() => { track("booking_link_click"); trackContact("booking"); }}
                 className="inline-flex min-h-12 items-center justify-center rounded-full bg-accent px-6 text-sm font-semibold text-ink transition-colors hover:bg-accent-strong hover:text-paper"
               >
-                Text our team
+                Book online: pick your time
               </a>
               <a
                 href={callbackUrl}
@@ -74,15 +72,6 @@ export function Contact() {
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-ink/30 px-6 text-sm font-medium text-ink transition-colors hover:border-accent"
               >
                 Request a callback
-              </a>
-            </div>
-            <div className="mt-5 border-t border-hairline pt-5">
-              <a
-                href={bookingUrl}
-                onClick={() => { track("booking_link_click"); trackContact("booking"); }}
-                className="inline-flex min-h-11 items-center text-sm font-medium text-ink underline underline-offset-4 hover:text-accent"
-              >
-                See available appointment times
               </a>
             </div>
           </div>

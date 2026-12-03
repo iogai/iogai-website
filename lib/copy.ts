@@ -108,7 +108,7 @@ export const rating = { value: "5.0", count: "139", source: "Google" };
 
 export const nav = {
   links: [
-    { label: "Services", href: "/service-areas" },
+    { label: "Service Areas", href: "/service-areas" },
     { label: "IOGAI Care", href: "/care" },
     { label: "How it works", href: "/#process" },
     { label: "Reviews", href: "/#testimonials" },
@@ -121,7 +121,7 @@ export const hero = {
   eyebrow: "Orange County & Long Beach",
   title: ["High-End Appliance", "& Refrigeration Repair"],
   sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Wolf and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
-  ctaPrimary: "Request Service",
+  ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };
 
@@ -211,17 +211,20 @@ export const services = {
   ],
 };
 
+export const bookingUrl =
+  "https://book.housecallpro.com/book/IOGAI---Refrigeration--Appliance-Repair-Service/a006141343ab4873908d442064b2ebc8?v2=true";
+
 export const process = {
   label: "How it works",
   title: "From First Call to Running Again",
   intro:
     "Five clear steps, with the price agreed before any work begins.",
   steps: [
-    { no: "01", name: "Contact us", body: "Call or book online. Tell us the equipment and the symptom." },
-    { no: "02", name: "Confirm your visit", body: "Pick a 2-hour arrival window: 8–10, 10–12, 12–2, 2–4 or 4–6. We text you when the technician is 30 minutes away." },
-    { no: "03", name: "Diagnosis & quote", body: "A technician diagnoses the issue and explains repair options and pricing for your approval." },
-    { no: "04", name: "Approve & pay", body: "Work starts only after you approve the price. Secure payment, no surprises on the invoice." },
-    { no: "05", name: "Back to normal", body: "Your equipment running again, with a written record of the work and the warranty on your invoice." },
+    { no: "01", href: "/#contact", name: "Contact us", body: "Call or book online. Tell us the equipment and the symptom." },
+    { no: "02", href: bookingUrl, name: "Confirm your visit", body: "Pick a 2-hour arrival window: 8–10, 10–12, 12–2, 2–4 or 4–6. We text you when the technician is 30 minutes away." },
+    { no: "03", href: "/#pricing", name: "Diagnosis & quote", body: "A technician diagnoses the issue and explains repair options and pricing for your approval." },
+    { no: "04", href: "/#promise", name: "Approve & pay", body: "Work starts only after you approve the price. Secure payment, no surprises on the invoice." },
+    { no: "05", href: "/care", name: "Back to normal", body: "Your equipment running again, with a written record of the work and the warranty on your invoice." },
   ],
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileCTA } from "@/components/MobileCTA";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import { MotionRoot } from "@/components/ui/MotionRoot";
@@ -153,6 +154,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <MotionRoot>{children}</MotionRoot>
+        <MobileCTA />
         <Analytics />
         <SpeedInsights />
       </body>

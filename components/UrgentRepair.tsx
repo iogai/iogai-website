@@ -82,9 +82,9 @@ export function UrgentRepair() {
       </div>
 
       <div className="mt-4 grid gap-3 sm:grid-cols-3">
-        <input className={field} placeholder="Your name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
-        <input className={field} placeholder="Phone" type="tel" inputMode="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} />
-        <input className={field} placeholder="ZIP code" inputMode="numeric" autoComplete="postal-code" maxLength={5} value={zip} onChange={(e) => setZip(e.target.value)} />
+        <input className={field} aria-label="Your name" placeholder="Your name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
+        <input className={field} aria-label="Phone" placeholder="Phone" type="tel" inputMode="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} />
+        <input className={field} aria-label="ZIP code" placeholder="ZIP code" inputMode="numeric" autoComplete="postal-code" maxLength={5} value={zip} onChange={(e) => setZip(e.target.value)} />
       </div>
 
       {error && (

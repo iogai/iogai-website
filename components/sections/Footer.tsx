@@ -41,6 +41,7 @@ export function Footer() {
                   <li key={l.label}>
                     <Link
                       href={l.href}
+                      {...(l.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                       className="text-sm text-white/75 transition-colors hover:text-paper"
                     >
                       {l.label}
@@ -64,7 +65,7 @@ export function Footer() {
                 onClick={() => track("service_options_click", { placement: "footer" })}
                 className="inline-flex min-h-11 items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-accent-strong"
               >
-                Request service online
+                Book a Repair
               </Link>
               <a
                 href={site.phoneHref}

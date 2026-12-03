@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy — IOGAI",
   description: "How IOGAI collects, uses, and protects your information.",
   robots: { index: true, follow: true },
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
@@ -20,7 +21,7 @@ export default function PrivacyPage() {
       <h2>Information we collect</h2>
       <ul>
         <li>Contact details you provide: first name, last name, phone number, and email address.</li>
-        <li>Service details you provide: the type of service, a description of the issue, and any photo you choose to upload.</li>
+        <li>Service details you provide: the type of service, a description of the issue, and any photo you choose to text us.</li>
         <li>Basic technical data your browser sends automatically (such as device type and pages viewed), used to keep the site working and secure.</li>
       </ul>
 

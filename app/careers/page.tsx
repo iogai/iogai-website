@@ -17,6 +17,7 @@ const levels = [
 ];
 
 const smsHref = "sms:+14244217771?&body=" + encodeURIComponent("Hi, I want to apply for the technician job. My level and experience: ");
+const referHref = "sms:+14244217771?&body=" + encodeURIComponent("Technician referral. Name and phone: ");
 
 const jobLd = {
   "@context": "https://schema.org",
@@ -97,7 +98,7 @@ export default function CareersPage() {
       <h2>Know a great technician? Earn $500</h2>
       <p>
         Refer a technician we hire and earn <strong>$500</strong>: $250 after their first 30 days and $250 after 90 days.
-        Text their name and number to <a href={smsHref}>{site.phoneDisplay}</a>.
+        Text their name and number to <a href={referHref}>{site.phoneDisplay}</a>.
       </p>
 
       <h2>What we need</h2>
