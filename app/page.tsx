@@ -12,7 +12,6 @@ import { ClosingBand } from "@/components/sections/ClosingBand";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 import { Presence } from "@/components/sections/Presence";
-import { MobileCTA } from "@/components/MobileCTA";
 import { faq } from "@/lib/copy";
 
 // FAQ and video structured data live on the homepage only - the page that
@@ -69,7 +68,6 @@ export default function Home() {
         <ClosingBand />
       </main>
       <Footer />
-      <MobileCTA />
     </>
   );
 }

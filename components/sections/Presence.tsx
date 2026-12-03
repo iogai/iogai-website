@@ -10,7 +10,7 @@ export function Presence() {
     { k: `${rating.value} ★`, v: `${rating.count} Google reviews`, href: MAPS },
     { k: "A50829", v: "State registered & insured · verify it", href: site.licenseHref },
     { k: "Mon–Fri", v: "8 AM – 6 PM, closed on public holidays" },
-    { k: "EPA 608", v: "Universal certified · plug-in equipment only" },
+    { k: "EPA 608", v: "Owner Universal certified · plug-in equipment only" },
   ];
   return (
     <section id="presence" aria-labelledby="presence-h" className="bg-mist py-20 sm:py-24">

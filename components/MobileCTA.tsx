@@ -20,7 +20,7 @@ export function MobileCTA() {
   return (
     <div
       style={{ paddingBottom: "calc(env(safe-area-inset-bottom) + 0.75rem)" }}
-      className={`fixed inset-x-0 bottom-0 z-40 flex gap-3 border-t border-hairline bg-paper/90 px-4 pt-3 backdrop-blur-md transition-transform duration-500 ease-xdr md:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-40 flex gap-3 border-t border-hairline bg-paper/90 pl-4 pr-20 pt-3 backdrop-blur-md transition-transform duration-500 ease-xdr md:hidden ${
         show ? "translate-y-0" : "translate-y-full"
       }`}
     >
@@ -35,7 +35,7 @@ export function MobileCTA() {
         Call
       </a>
       <Link
-        href="#contact"
+        href="/#contact"
         onClick={() => trackContact("book_click")}
         className="pulse-cta flex h-12 flex-[1.4] items-center justify-center rounded-md bg-accent text-sm font-semibold text-ink"
       >

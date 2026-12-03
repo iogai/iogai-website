@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Terms of Service — IOGAI",
   description: "The terms that govern use of the IOGAI website and services.",
   robots: { index: true, follow: true },
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

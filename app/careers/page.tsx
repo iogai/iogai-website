@@ -17,13 +17,14 @@ const levels = [
 ];
 
 const smsHref = "sms:+14244217771?&body=" + encodeURIComponent("Hi, I want to apply for the technician job. My level and experience: ");
+const referHref = "sms:+14244217771?&body=" + encodeURIComponent("Technician referral. Name and phone: ");
 
 const jobLd = {
   "@context": "https://schema.org",
   "@type": "JobPosting",
   title: "Refrigeration & Appliance Repair Technician",
   description:
-    "<p>IOGAI is hiring refrigeration and appliance repair technicians in Huntington Beach and Orange County. W-2, Monday–Friday, no weekend shifts. Steady dispatched calls.</p><p>Pay: Junior $25/hr + 12% of each job; Technician (EPA 608) $30/hr + 17%; Senior (EPA Universal) $36/hr + 20%. Strong technicians earn $70,000–$125,000+ per year.</p><p>Requirements: valid California driver's license; EPA 608 for Technician and Senior levels.</p>",
+    "<p>IOGAI is hiring refrigeration and appliance repair technicians in Huntington Beach and Orange County. W-2, Monday–Friday, no weekend shifts. Steady dispatched calls.</p><p>Pay: Junior $25/hr + 12% of labor; Technician (EPA 608) $30/hr + 17%; Senior (EPA Universal) $36/hr + 20%. Strong technicians earn $70,000–$125,000+ per year.</p><p>Requirements: valid California driver's license; EPA 608 for Technician and Senior levels.</p>",
   datePosted: "2026-11-21",
   validThrough: "2027-02-28T23:59",
   employmentType: "FULL_TIME",
@@ -76,7 +77,7 @@ export default function CareersPage() {
       </ul>
 
       <h2>Pay</h2>
-      <p>Hourly pay plus a percentage of every job you complete.</p>
+      <p>Hourly pay plus a percentage of the labor on every job you complete.</p>
       <ul>
         {levels.map((l) => (
           <li key={l.name}>
@@ -97,7 +98,7 @@ export default function CareersPage() {
       <h2>Know a great technician? Earn $500</h2>
       <p>
         Refer a technician we hire and earn <strong>$500</strong>: $250 after their first 30 days and $250 after 90 days.
-        Text their name and number to <a href={smsHref}>{site.phoneDisplay}</a>.
+        Text their name and number to <a href={referHref}>{site.phoneDisplay}</a>.
       </p>
 
       <h2>What we need</h2>
