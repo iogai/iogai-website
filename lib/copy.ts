@@ -395,7 +395,6 @@ export const footer = {
   legal: `© ${new Date().getFullYear()} IOGAI. All rights reserved.`,
   legalLinks: [
     { label: "Founder: Igor Ogai", href: "https://igorogai.com" },
-    { label: "Careers", href: "/careers" },
     { label: "Privacy Policy", href: "/privacy" },
     { label: "Terms of Service", href: "/terms" },
   ],
