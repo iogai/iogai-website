@@ -278,7 +278,7 @@ export const faq = {
     },
     {
       q: "Do you offer maintenance plans?",
-      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for one refrigerator, each additional refrigerator or freezer +$95, wine cooler +$75, paid when you book, no annual fee. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Details at iogai.com/care.",
+      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for one refrigerator, each additional refrigerator or freezer +$95, wine cooler +$75, paid when you book, no annual fee. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business, one monthly invoice. Care Restaurant: priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit, no annual fee. Details at iogai.com/care.",
     },
     {
       q: "Is my requested time the technician's arrival time?",

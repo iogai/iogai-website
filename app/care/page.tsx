@@ -48,7 +48,7 @@ const plans = [
     ],
     cta: "Set up my properties",
     sms: "Hi, I manage properties and want IOGAI Care Property. Company, number of units and cities: ",
-    note: "Service call $100 per home, $135 per business unit. No contract term. You approve every repair price before work.",
+    note: "Service call $100 per home, $135 per business. No contract term. You approve every repair price before work.",
   },
   {
     name: "IOGAI Care Restaurant",
@@ -116,7 +116,7 @@ const faq = [
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business unit. IOGAI Care Restaurant: from $159 per month per location. IOGAI Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit; no annual fee. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business. IOGAI Care Restaurant: from $159 per month per location. IOGAI Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit; no annual fee. Every repair is quoted in writing and approved before work.",
   },
   {
     q: "What decides the restaurant price?",
