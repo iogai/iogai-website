@@ -5,7 +5,7 @@ import { UrgentRepair } from "@/components/UrgentRepair";
 import { Footer } from "@/components/sections/Footer";
 import { CTA } from "@/components/ui/CTA";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { site, rating } from "@/lib/copy";
+import { site, rating, bookingUrl } from "@/lib/copy";
 
 // IOGAI Care membership. Prices approved by the owner on Nov 26, 2026.
 export const metadata: Metadata = {
@@ -29,8 +29,7 @@ const plans = [
       "Written estimate approved before any repair; one monthly invoice for managers",
       "Priority scheduling and 15% off our standard repair price",
     ],
-    cta: "Book a visit",
-    sms: "Hi, I want IOGAI Care Home & Rental ($119). Home or rental, number of units and city: ",
+    cta: "Book Care Home & Rental",
     note: "Homes: $119 covers one refrigerator; second refrigerator or freezer +$95, wine cooler +$75 on the same visit. Rentals: $119 per unit turnover check. No annual fee and no contract term: you pay for each visit when you book it.",
   },
   {
@@ -46,8 +45,7 @@ const plans = [
       "15% off our standard repair price",
       "Photo report and temperature log after every visit, ready for your health inspection",
     ],
-    cta: "Get a Business quote",
-    sms: "Hi, I want IOGAI Care Business. Business name, city and equipment: ",
+    cta: "Book Care Business",
     note: "Your price = your units × the table below. Monthly (no long-term commitment) or yearly (paid ahead, 10% less).",
   },
   {
@@ -63,8 +61,7 @@ const plans = [
       "We text you before the season and after it",
       "Each extra unit +$95 on the same visit; 15% off our standard repair price",
     ],
-    cta: "Book a dock visit",
-    sms: "Hi, I want an IOGAI Care Marine dock visit ($169). Harbor, boat and number of refrigeration units: ",
+    cta: "Book Care Marine",
     note: "No annual fee: you pay for each visit. Two visits a year, before and after the season, is what we recommend. Charter and managed fleets: ask about a yearly plan.",
   },
 ];
@@ -195,13 +192,14 @@ export default function CarePage() {
               </ul>
               <p className="mt-6 text-xs leading-relaxed text-ink-3">{p.note}</p>
               <div className="mt-4 flex flex-wrap gap-3">
-                <CTA href={`sms:+14244217771?&body=${encodeURIComponent(p.sms)}`} variant="solid">
+                <CTA href={bookingUrl} variant="solid" target="_blank" rel="noopener noreferrer">
                   {p.cta}
                 </CTA>
                 <CTA href={site.phoneHref} variant="ghost">
                   Call {site.phoneDisplay}
                 </CTA>
               </div>
+              <p className="mt-3 text-xs text-ink-3">In online booking, choose IOGAI Care Plans, then {p.name}.</p>
             </section>
           ))}
         </div>
