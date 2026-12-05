@@ -25,7 +25,7 @@ const businessLd = {
     "https://www.youtube.com/@iogai.services",
     "https://www.tiktok.com/@iogai.services",
     "https://www.yelp.com/biz/iogai-refrigeration-huntington-beach",
-    "https://www.facebook.com/iogai.services",
+    "https://www.facebook.com/ogai.frost",
   ],
   openingHoursSpecification: [
     {
