@@ -11,11 +11,10 @@ export function Footer() {
       <div className="border-b border-white/10">
         <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
           <p className="text-xs uppercase tracking-widest text-accent">IOGAI Care maintenance plans</p>
-          <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: "Care Home", price: "$119 per maintenance visit", body: "One refrigerator per visit; each extra refrigerator or freezer +$95, wine cooler +$75. Paid when you book, no annual fee. Photo report after every visit." },
-              { name: "Care Property", price: "$119 per unit turnover check", body: "Property managers, HOAs, landlords, vacation rentals. Every appliance in the unit checked and documented, one monthly invoice, photo report." },
-              { name: "Care Restaurant", price: "from $159 per month", body: "Priced by your units: $29 per cooler, $39 or $59 per ice machine. Monthly, or yearly 10% less. Paid before the first visit." },
+              { name: "Care Home & Rental", price: "$119 per visit or turnover check", body: "Homes: one refrigerator per visit, each extra +$95, wine cooler +$75. Rentals: every appliance in the unit checked at turnover. No annual fee. Photo report." },
+              { name: "Care Business", price: "from $159 per month", body: "Restaurants and businesses, priced by your units: $29 per cooler, $39 or $59 per ice machine. Monthly, or yearly 10% less. Paid before the first visit." },
               { name: "Care Marine", price: "$169 per dock visit", body: "Boats and yachts, Dana Point to Marina del Rey. First refrigeration unit $169, each extra +$95. Paid per visit, no annual fee. Photo report." },
             ].map((p) => (
               <Link

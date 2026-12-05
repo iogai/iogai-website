@@ -9,62 +9,45 @@ import { site, rating } from "@/lib/copy";
 
 // IOGAI Care membership. Prices approved by the owner on Nov 26, 2026.
 export const metadata: Metadata = {
-  title: "IOGAI Care — Refrigerator & Restaurant Refrigeration Membership | IOGAI",
+  title: "IOGAI Care — Home, Rental, Business & Marine Refrigeration Plans | IOGAI",
   description:
-    "IOGAI Care for homes ($119 per visit, one refrigerator), property managers ($119 per unit turnover check), restaurants (from $159/month per location) and boats ($169 per dock visit). Scheduled cleaning, priority service, 15% off our standard repair price. Orange County & Long Beach.",
+    "IOGAI Care: Home & Rental ($119 per home visit or rental turnover check), Business (from $159/month per location) and Marine ($169 per dock visit). Scheduled cleaning, priority service, 15% off our standard repair price. Orange County & Long Beach.",
   alternates: { canonical: "/care" },
 };
 
 const plans = [
   {
-    name: "IOGAI Care Home",
+    name: "IOGAI Care Home & Rental",
     price: "$119",
-    per: "per maintenance visit",
-    for: "For homeowners with built-in and high-end refrigerators, freezers and wine storage.",
+    per: "per home visit or rental turnover check",
+    for: "For homeowners, landlords, property managers, HOAs and vacation-rental owners across Orange County and Long Beach.",
     items: [
       "Condenser cleaning and a full performance check",
       "Door seals, fans, ice maker and temperatures checked",
-      "We text you 2 weeks before each visit, twice a year",
-      "Photo report after every visit",
+      "Rentals: every appliance in the unit checked and documented at turnover",
+      "We schedule with your tenant and send you the photo report",
+      "Written estimate approved before any repair; one monthly invoice for managers",
       "Priority scheduling and 15% off our standard repair price",
-      "Second refrigerator or freezer +$95, wine cooler +$75 — same visit",
     ],
-    cta: "Book a maintenance visit",
-    sms: "Hi, I want an IOGAI Care Home maintenance visit ($119). My refrigerator type and city: ",
-    note: "$119 covers one refrigerator. No annual fee: you pay for each visit when you book it. Repairs are quoted in writing and approved before any work.",
+    cta: "Book a visit",
+    sms: "Hi, I want IOGAI Care Home & Rental ($119). Home or rental, number of units and city: ",
+    note: "Homes: $119 covers one refrigerator; second refrigerator or freezer +$95, wine cooler +$75 on the same visit. Rentals: $119 per unit turnover check. No annual fee and no contract term: you pay for each visit when you book it.",
   },
   {
-    name: "IOGAI Care Property",
-    price: "$119",
-    per: "per unit, per turnover check",
-    for: "For property managers, HOAs, landlords and vacation-rental owners across Orange County and Long Beach.",
-    items: [
-      "Priority dispatch for your tenants' calls",
-      "We schedule directly with the tenant and keep you informed",
-      "Photo report and written estimate to the manager before any repair",
-      "One monthly invoice for all your properties",
-      "Every appliance in the unit checked and documented",
-      "15% off our standard repair price",
-    ],
-    cta: "Set up my properties",
-    sms: "Hi, I manage properties and want IOGAI Care Property. Company, number of units and cities: ",
-    note: "Service call $100 per home, $135 per business. No contract term. You approve every repair price before work.",
-  },
-  {
-    name: "IOGAI Care Restaurant",
+    name: "IOGAI Care Business",
     price: "from $159",
     per: "per month, per location (minimum)",
-    for: "For restaurants, bars, cafés and markets: plug-in ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
+    for: "For restaurants, bars, cafés, markets and other businesses: plug-in ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
       "Full refrigeration service visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
       "Condenser coil cleaning, drain lines and electrical checks",
       "Priority dispatch for urgent calls, Mon–Fri 8 AM–6 PM",
       "15% off our standard repair price",
-      "Photo report and service log after every visit — ready for your health inspection",
+      "Photo report and temperature log after every visit, ready for your health inspection",
     ],
-    cta: "Get a Restaurant quote",
-    sms: "Hi, I want IOGAI Care Restaurant. Restaurant name, city and equipment: ",
+    cta: "Get a Business quote",
+    sms: "Hi, I want IOGAI Care Business. Business name, city and equipment: ",
     note: "Your price = your units × the table below. Monthly (no long-term commitment) or yearly (paid ahead, 10% less).",
   },
   {
@@ -108,7 +91,7 @@ const rules = [
 const faq = [
   {
     q: "Who is IOGAI Care for?",
-    a: "Homeowners with built-in and high-end refrigeration, property managers, HOAs, landlords and vacation-rental owners, restaurants, bars, cafés and markets, and boat and yacht owners. One standard for all: price approved before any work.",
+    a: "Homeowners, landlords, property managers, HOAs and vacation-rental owners (Care Home & Rental); restaurants, bars, cafés, markets and other businesses (Care Business); boat and yacht owners (Care Marine). One standard for all: price approved before any work.",
   },
   {
     q: "What is IOGAI Care?",
@@ -116,10 +99,10 @@ const faq = [
   },
   {
     q: "How much does it cost?",
-    a: "IOGAI Care Home: $119 per visit for one refrigerator; each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75; no annual fee. IOGAI Care Property: turnover checks $119 per unit; service call $100 per home, $135 per business. IOGAI Care Restaurant: from $159 per month per location. IOGAI Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit; no annual fee. Every repair is quoted in writing and approved before work.",
+    a: "IOGAI Care Home & Rental: $119 per home visit for one refrigerator (each additional refrigerator or freezer on the same visit +$95, each wine cooler +$75), or $119 per rental unit turnover check; no annual fee. IOGAI Care Business: from $159 per month per location. IOGAI Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit; no annual fee. Every repair is quoted in writing and approved before work.",
   },
   {
-    q: "What decides the restaurant price?",
+    q: "What decides the Business price?",
     a: "Simple math: each reach-in, prep table or bar cooler is $29 a month, each undercounter ice machine $39, each ice machine with bin $59. Add them up; the minimum is $159 a month per location. Example: 8 coolers and 1 ice machine with bin = $291 a month, or $3,143 a year paid ahead (10% less). Water filters are changed once a year; the cartridge is billed at our parts price, installation included. Your unit list and price are written into your plan before anything starts.",
   },
   {
@@ -128,15 +111,15 @@ const faq = [
   },
   {
     q: "What does priority mean?",
-    a: "Members are scheduled ahead of non-members when a slot opens, and restaurant members get priority dispatch for urgent calls, Monday to Friday, 8 AM to 6 PM. We always confirm the actual arrival window by phone or text.",
+    a: "Members are scheduled ahead of non-members when a slot opens, and Business members get priority dispatch for urgent calls, Monday to Friday, 8 AM to 6 PM. We always confirm the actual arrival window by phone or text.",
   },
   {
     q: "Does it renew automatically? How do I cancel?",
-    a: "Home, Property and Marine programs have no contract term and nothing renews — you pay per visit when you book. Restaurant Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Restaurant Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
+    a: "Home & Rental and Marine have no contract term and nothing renews — you pay per visit when you book. Business Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Business Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
   },
   {
     q: "Will I get records for the health inspector?",
-    a: "Yes. Restaurant members get a service log for every unit after each visit, ready to show an inspector.",
+    a: "Yes. California requires cold food held at 41°F or below (Health and Safety Code 113996). Business members get a service and temperature log for every unit after each visit, ready to show an inspector.",
   },
   {
     q: "Which equipment?",
@@ -156,8 +139,8 @@ export default function CarePage() {
     provider: { "@id": "https://iogai.com/#business" },
     areaServed: ["Orange County", "Long Beach"],
     offers: [
-      { "@type": "Offer", name: "IOGAI Care Home maintenance visit", price: "119", priceCurrency: "USD" },
-      { "@type": "Offer", name: "IOGAI Care Restaurant", price: "159", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: "159", priceCurrency: "USD", unitText: "MONTH" } },
+      { "@type": "Offer", name: "IOGAI Care Home & Rental visit", price: "119", priceCurrency: "USD" },
+      { "@type": "Offer", name: "IOGAI Care Business", price: "159", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: "159", priceCurrency: "USD", unitText: "MONTH" } },
       { "@type": "Offer", name: "IOGAI Care Marine dock visit", price: "169", priceCurrency: "USD" },
     ],
   };
@@ -193,7 +176,7 @@ export default function CarePage() {
           {rating.count} Google reviews.
         </p>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {plans.map((p) => (
             <section key={p.name} className="flex flex-col rounded-2xl border border-hairline p-7">
               <h2 className="font-display text-xl font-semibold text-ink">{p.name}</h2>
@@ -225,7 +208,7 @@ export default function CarePage() {
 
 
         <section className="mt-16">
-          <h2 className="font-display text-xl font-semibold text-ink">Restaurant pricing — count your units</h2>
+          <h2 className="font-display text-xl font-semibold text-ink">Business pricing — count your units</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink-2">
             Add up your equipment. That is your monthly price. Minimum $159 a month per location.
           </p>
