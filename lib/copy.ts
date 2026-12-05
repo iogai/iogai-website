@@ -106,8 +106,16 @@ export const marine = {
 export const rating = { value: "5.0", count: "139", source: "Google" };
 
 export const nav = {
+  top: [
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
+    { label: "Reviews", href: "/#testimonials" },
+  ],
   links: [
-    { label: "Care Plans", href: "/care" },
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
     { label: "Service Areas", href: "/service-areas" },
     { label: "How it works", href: "/#process" },
     { label: "Reviews", href: "/#testimonials" },

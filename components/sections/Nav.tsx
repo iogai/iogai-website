@@ -44,6 +44,21 @@ export function Nav() {
               <span className="block h-[1.5px] w-4 bg-current" />
             </span>
           </button>
+          {/* Desktop menu */}
+          <ul className="ml-3 hidden items-center gap-1 lg:flex">
+            {nav.top.map((l) => (
+              <li key={l.label}>
+                <Link
+                  href={l.href}
+                  className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
+                    overHero ? "text-paper hover:bg-white/10" : "text-ink hover:bg-mist"
+                  }`}
+                >
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
           {/* Logo — left on mobile, centered on desktop */}
           <Link href="#top" className="ml-1 md:hidden">
             <Logo tone={overHero ? "paper" : "ink"} />
@@ -59,7 +74,7 @@ export function Nav() {
         <div className="flex items-center gap-2">
           <Link
             href="/#care"
-            className={`inline-flex h-11 items-center rounded-md border px-3 text-sm font-medium transition-colors sm:px-4 ${
+            className={`inline-flex h-11 items-center rounded-md border px-3 text-sm font-medium transition-colors sm:px-4 lg:hidden ${
               overHero ? "border-white/25 text-paper hover:bg-white/10" : "border-hairline text-ink hover:bg-mist"
             }`}
           >

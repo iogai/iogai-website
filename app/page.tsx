@@ -9,7 +9,6 @@ import { Process } from "@/components/sections/Process";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 import { CommonProblems } from "@/components/sections/CommonProblems";
-import { ClosingBand } from "@/components/sections/ClosingBand";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 import { Presence } from "@/components/sections/Presence";
@@ -58,18 +57,17 @@ export default function Home() {
         <ScrollVideo />
         <Hero />
         <OfferBand />
-        <CarePlans />
         <Contact />
         <Advantages />
         <Guarantees />
+        <CarePlans />
         <Process />
         <Testimonials />
         <CommonProblems />
         <FAQ />
         <Presence />
-        <ClosingBand />
       </main>
-      <Footer />
+      <Footer showCare={false} />
     </>
   );
 }
