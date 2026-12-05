@@ -163,8 +163,6 @@ export default function CarePage() {
       </header>
 
       <main id="main" className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
-        <UrgentRepair />
-        <div className="mt-16" />
         <Eyebrow>Clear confidence in tomorrow</Eyebrow>
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">IOGAI Care</h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
@@ -269,6 +267,10 @@ export default function CarePage() {
           </dl>
         </section>
 
+        <div className="mt-16">
+          <UrgentRepair />
+        </div>
+
         <div className="mt-12 flex flex-wrap gap-6 text-sm">
           <Link href="/maintenance-contracts" className="text-ink-2 hover:text-accent">
             Restaurant maintenance schedule →
@@ -279,7 +281,7 @@ export default function CarePage() {
         </div>
       </main>
 
-      <Footer />
+      <Footer showCare={false} />
     </>
   );
 }
