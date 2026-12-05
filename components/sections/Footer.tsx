@@ -3,11 +3,12 @@
 import Link from "next/link";
 import Image from "next/image";
 import { footer, site } from "@/lib/copy";
-import { track, trackContact } from "@/lib/track";
+import { track } from "@/lib/track";
 
-export function Footer() {
+export function Footer({ showCare = true }: { showCare?: boolean } = {}) {
   return (
     <footer className="bg-night text-paper">
+      {showCare && (
       <div className="border-b border-white/10">
         <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
           <p className="text-xs uppercase tracking-widest text-accent">IOGAI Care maintenance plans</p>
@@ -31,6 +32,7 @@ export function Footer() {
           </div>
         </div>
       </div>
+      )}
       <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
           {footer.columns.map((col) => (
@@ -67,13 +69,6 @@ export function Footer() {
               >
                 Book a Repair
               </Link>
-              <a
-                href={site.phoneHref}
-                onClick={() => trackContact("phone")}
-                className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-medium text-paper transition-colors hover:border-white/60"
-              >
-                Call {site.phoneDisplay}
-              </a>
             </div>
           </div>
         </div>

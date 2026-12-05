@@ -106,9 +106,17 @@ export const marine = {
 export const rating = { value: "5.0", count: "139", source: "Google" };
 
 export const nav = {
+  top: [
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
+    { label: "Reviews", href: "/#testimonials" },
+  ],
   links: [
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
     { label: "Service Areas", href: "/service-areas" },
-    { label: "IOGAI Care", href: "/care" },
     { label: "How it works", href: "/#process" },
     { label: "Reviews", href: "/#testimonials" },
     { label: "FAQ", href: "/#faq" },
@@ -278,7 +286,7 @@ export const faq = {
     },
     {
       q: "Do you offer maintenance plans?",
-      a: "Yes, IOGAI Care. Care Home & Rental: $119 per home visit for one refrigerator (each additional refrigerator or freezer +$95, wine cooler +$75), or $119 per rental unit turnover check, paid when you book, no annual fee. Care Business: for restaurants and other businesses, priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit, no annual fee. Details at iogai.com/care.",
+      a: "Yes, IOGAI Care. Care Home & Rental: $119 per home visit for one refrigerator (each additional refrigerator or freezer +$95, wine cooler +$75), or $119 per rental unit turnover check, nothing to pay when you book, you pay after the visit, no annual fee. Care Business: for restaurants and other businesses, priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit, no annual fee. Details at iogai.com/care.",
     },
     {
       q: "Is my requested time the technician's arrival time?",
