@@ -371,7 +371,7 @@ export const footer = {
       title: "Quick links",
       links: [
         { label: "Repair Problems", href: "/repair" },
-        { label: "IOGAI Care Membership", href: "/care" },
+        { label: "IOGAI Care Plans", href: "/care" },
         { label: "How it works", href: "/#process" },
         { label: "Reviews", href: "/#testimonials" },
         { label: "FAQ", href: "/#faq" },
