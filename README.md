@@ -30,7 +30,7 @@ Set these in Vercel (or `.env.local` for local runs). Secrets are never committe
 
 ## Structure
 
-- `app/` — routes: home, `/repair`, `/care`, `/maintenance-contracts`, `/service-areas`, `/brands`, `/careers`, `/privacy`, `/terms`, `api/lead`, `robots.ts`, `sitemap.ts`.
+- `app/` — routes: home, `/repair`, `/care`, `/maintenance-contracts`, `/service-areas`, `/brands`, `/privacy`, `/terms`, `api/lead`, `robots.ts`, `sitemap.ts`.
 - `components/` — page sections and UI pieces.
 - `lib/copy.ts` — all site copy (business name, phone, BHGS registration, prices, FAQ).
 - `public/` — images and media.
