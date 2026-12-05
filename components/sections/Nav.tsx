@@ -55,8 +55,16 @@ export function Nav() {
           <Logo tone={overHero ? "paper" : "ink"} />
         </Link>
 
-        {/* Right: phone + CTA */}
+        {/* Right: Care Plans + phone + CTA */}
         <div className="flex items-center gap-2">
+          <Link
+            href="/#care"
+            className={`inline-flex h-11 items-center rounded-md border px-3 text-sm font-medium transition-colors sm:px-4 ${
+              overHero ? "border-white/25 text-paper hover:bg-white/10" : "border-hairline text-ink hover:bg-mist"
+            }`}
+          >
+            Care Plans
+          </Link>
           <a
             href={site.phoneHref}
             className={`hidden items-center gap-2 rounded-md border px-4 py-2.5 text-sm font-medium transition-colors md:inline-flex ${

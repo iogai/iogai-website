@@ -30,7 +30,7 @@ const plans = [
       "Priority scheduling and 15% off our standard repair price",
     ],
     cta: "Book Care Home & Rental",
-    note: "Homes: $119 covers one refrigerator; second refrigerator or freezer +$95, wine cooler +$75 on the same visit. Rentals: $119 per unit turnover check. No annual fee and no contract term: you pay for each visit when you book it.",
+    note: "Homes: $119 covers one refrigerator; second refrigerator or freezer +$95, wine cooler +$75 on the same visit. Rentals: $119 per unit turnover check. No annual fee and no contract term. Nothing to pay when you book: you pay after each visit.",
   },
   {
     name: "IOGAI Care Business",
@@ -62,7 +62,7 @@ const plans = [
       "Each extra unit +$95 on the same visit; 15% off our standard repair price",
     ],
     cta: "Book Care Marine",
-    note: "No annual fee: you pay for each visit. Two visits a year, before and after the season, is what we recommend. Charter and managed fleets: ask about a yearly plan.",
+    note: "No annual fee. Nothing to pay when you book: you pay after each visit. Two visits a year, before and after the season, is what we recommend. Charter and managed fleets: ask about a yearly plan.",
   },
 ];
 
@@ -112,7 +112,7 @@ const faq = [
   },
   {
     q: "Does it renew automatically? How do I cancel?",
-    a: "Home & Rental and Marine have no contract term and nothing renews — you pay per visit when you book. Business Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Business Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
+    a: "Home & Rental and Marine have no contract term and nothing renews. Nothing is charged when you book; you pay after each visit. Business Monthly: billed automatically on the 1st, in advance; cancel with 30 days' written notice. If you cancel, visits already received are settled at the per-visit price ($85 per cooler, $235 undercounter ice machine, $355 ice machine with bin) minus what you've paid. Business Yearly: paid ahead, 10% less, price locked for 12 months; if you cancel early, unused months are refunded after visits received are settled at the per-visit price.",
   },
   {
     q: "Will I get records for the health inspector?",

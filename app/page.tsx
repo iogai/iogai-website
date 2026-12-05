@@ -1,6 +1,7 @@
 import { Nav } from "@/components/sections/Nav";
 import { Hero } from "@/components/sections/Hero";
 import { OfferBand } from "@/components/sections/OfferBand";
+import { CarePlans } from "@/components/sections/CarePlans";
 import { Advantages } from "@/components/sections/Advantages";
 import { ScrollVideo } from "@/components/sections/ScrollVideo";
 import { Guarantees } from "@/components/sections/Guarantees";
@@ -57,6 +58,7 @@ export default function Home() {
         <ScrollVideo />
         <Hero />
         <OfferBand />
+        <CarePlans />
         <Contact />
         <Advantages />
         <Guarantees />
