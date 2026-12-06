@@ -52,7 +52,7 @@ const plans = [
     name: "IOGAI Care Marine",
     price: "$169",
     per: "per dock visit, first refrigeration unit",
-    for: "For boat and yacht owners: 12V/24V refrigerators, freezers and ice makers, serviced at your slip from Dana Point to Long Beach.",
+    for: "For boat and yacht owners: 12V/24V refrigerators, freezers and ice makers, serviced at your slip in Newport Beach, Dana Point & Huntington Harbour.",
     items: [
       "Coil cleaning, fan and airflow check",
       "12V/24V power checked at the compressor under load",
@@ -124,7 +124,7 @@ const faq = [
   },
   {
     q: "Where do you serve?",
-    a: "Orange County and Long Beach. Boats: at the slip, Dana Point to Long Beach.",
+    a: "Orange County and Long Beach. Boats: at the slip in Newport Beach, Dana Point & Huntington Harbour.",
   },
 ];
 

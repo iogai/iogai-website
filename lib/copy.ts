@@ -65,17 +65,16 @@ export const maintenance = {
 // line at the owner's request. Self-contained units only: no boat air
 // conditioning, no built-in walk-ins. Dock call $169 approved by the owner (3 Dec 2026).
 export const marine = {
-  label: "Marine refrigeration · Dana Point to Long Beach",
+  label: "Marine refrigeration · Newport Beach, Dana Point & Huntington Harbour",
   title: "Cold on Board. Handled at Your Slip.",
   intro:
-    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Long Beach. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in Newport Beach, Dana Point & Huntington Harbour. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
   price:
     "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
-    "Dana Point Harbor",
     "Newport Harbor · Lido · Balboa",
+    "Dana Point Harbor",
     "Huntington Harbour · Sunset Aquatic",
-    "Alamitos Bay · Shoreline · Rainbow Harbor, Long Beach",
   ],
   equipment: [
     { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
