@@ -132,7 +132,7 @@ export const advantages = {
   label: "Our advantages",
   title: "Experienced hands for the appliances you care about most",
   stats: [
-    { value: "13", unit: "+", caption: "Years of hands-on refrigeration experience — Igor Ogai" },
+    { value: "2012", unit: "", caption: "Since 2012. One craft. Hands-on refrigeration — Igor Ogai" },
     { value: "5.0", unit: "/5", caption: `Average rating from ${rating.count} Google reviews` },
     { value: "2", unit: "-hour", caption: "Arrival window you choose, Mon–Fri 8 AM–6 PM. Request online any hour; we confirm your window by phone or text." },
   ],

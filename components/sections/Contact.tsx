@@ -2,7 +2,7 @@
 
 import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { bookingUrl, contact, site } from "@/lib/copy";
+import { bookingUrl, contact, rating, site } from "@/lib/copy";
 import { track, trackContact } from "@/lib/track";
 
 const callbackUrl =
@@ -13,7 +13,7 @@ export function Contact() {
   return (
     <section id="contact" className="bg-paper">
       <div id="book" aria-hidden="true" />
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-5 py-24 sm:px-8 sm:py-32 lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-5 pt-24 pb-12 sm:px-8 sm:pt-32 sm:pb-16 lg:grid-cols-[0.85fr_1.15fr]">
         {/* Left: heading + direct contact */}
         <Reveal>
           <Eyebrow>{contact.label}</Eyebrow>
@@ -74,6 +74,24 @@ export function Contact() {
                 Request a callback
               </a>
             </div>
+          </div>
+        </Reveal>
+      </div>
+      {/* Proof strip: fills the gap before Advantages with verifiable credentials */}
+      <div className="mx-auto max-w-7xl px-5 pb-20 sm:px-8 sm:pb-24">
+        <Reveal>
+          <div className="border-t border-hairline pt-10 text-center">
+            <p className="display text-[clamp(1.75rem,4vw,2.5rem)] text-ink">
+              Since 2012. <span className="text-accent">One craft.</span>
+            </p>
+            <a
+              href={site.licenseHref}
+              target="_blank"
+              rel="noopener"
+              className="mt-4 inline-block text-sm leading-relaxed text-ink-2 underline-offset-4 hover:underline"
+            >
+              State Reg. A50829 · EPA 608 Universal · Insured · {rating.value} on {rating.source} ({rating.count} reviews)
+            </a>
           </div>
         </Reveal>
       </div>
