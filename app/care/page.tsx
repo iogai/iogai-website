@@ -38,7 +38,7 @@ const plans = [
     per: "per month, per location (minimum)",
     for: "For restaurants, bars, cafés, markets and other businesses: plug-in ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
-      "Full refrigeration service visit every 3 months",
+      "Full refrigeration maintenance visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
       "Condenser coil cleaning, drain lines and electrical checks",
       "Priority dispatch for urgent calls, Mon–Fri 8 AM–6 PM",
@@ -52,7 +52,7 @@ const plans = [
     name: "IOGAI Care Marine",
     price: "$169",
     per: "per dock visit, first refrigeration unit",
-    for: "For boat and yacht owners: 12V/24V refrigerators, freezers and ice makers, serviced at your slip from Dana Point to Marina del Rey.",
+    for: "For boat and yacht owners: 12V/24V refrigerators, freezers and ice makers, serviced at your slip from Dana Point to Long Beach.",
     items: [
       "Coil cleaning, fan and airflow check",
       "12V/24V power checked at the compressor under load",
@@ -124,7 +124,7 @@ const faq = [
   },
   {
     q: "Where do you serve?",
-    a: "Orange County and Long Beach. Boats: at the slip, Dana Point to Marina del Rey.",
+    a: "Orange County and Long Beach. Boats: at the slip, Dana Point to Long Beach.",
   },
 ];
 

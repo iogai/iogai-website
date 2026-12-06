@@ -11,7 +11,7 @@ export const site = {
   email: "support@iogai.com",
   emailHref: "mailto:support@iogai.com",
   address: "517 Frankfort Ave, Huntington Beach, CA 92648",
-  hours: "Mon–Fri 8 AM–6 PM · Book online 24/7",
+  hours: "Mon–Fri 8 AM–6 PM · Book online anytime",
   // State registration confirmed by the owner (BHGS / BEAR Major Appliance
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
@@ -41,7 +41,7 @@ export const maintenance = {
   schedule: [
     {
       k: "Every 3 months",
-      v: "Full refrigeration and freezer service visit - four times a year.",
+      v: "Full refrigeration and freezer maintenance visit, four times a year.",
     },
     {
       k: "Every 6 months",
@@ -65,10 +65,10 @@ export const maintenance = {
 // line at the owner's request. Self-contained units only: no boat air
 // conditioning, no built-in walk-ins. Dock call $169 approved by the owner (3 Dec 2026).
 export const marine = {
-  label: "Marine refrigeration · Dana Point to Marina del Rey",
+  label: "Marine refrigeration · Dana Point to Long Beach",
   title: "Cold on Board. Handled at Your Slip.",
   intro:
-    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Marina del Rey. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Long Beach. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
   price:
     "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
@@ -76,9 +76,6 @@ export const marine = {
     "Newport Harbor · Lido · Balboa",
     "Huntington Harbour · Sunset Aquatic",
     "Alamitos Bay · Shoreline · Rainbow Harbor, Long Beach",
-    "San Pedro · Cabrillo Way · Wilmington",
-    "King Harbor, Redondo Beach",
-    "Marina del Rey",
   ],
   equipment: [
     { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
@@ -265,7 +262,7 @@ export const testimonials = {
 };
 
 // Customer-facing service details, including owner-approved diagnostic prices
-// and 24/7 online intake (updated 17 Nov 2026). Visits require confirmation.
+// and online intake anytime (updated 17 Nov 2026). Visits require confirmation.
 export const faq = {
   label: "FAQ",
   title: "Frequently Asked Questions",
@@ -278,7 +275,7 @@ export const faq = {
     },
     {
       q: "Do you offer emergency repair services?",
-      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. Phone hours: Monday to Friday, 8 AM to 6 PM; online requests 24/7. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
+      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. Phone hours: Monday to Friday, 8 AM to 6 PM. Book online anytime and we'll get back to you shortly. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
     },
     {
       q: "How much is the service call?",
@@ -313,9 +310,9 @@ export const closing = {
 
 export const contact = {
   label: "Request service online",
-  title: "Request a service visit",
+  title: "Request a service call",
   intro:
-    "Tell us what's wrong, online 24/7. We call to confirm your arrival window. Urgent problem at a business? Call us now.",
+    "Book online anytime. We'll get back to you shortly to confirm your arrival window. Urgent problem at a business? Call us now.",
   serviceStep: {
     heading: "What do you need help with?",
     options: [
@@ -384,7 +381,7 @@ export const footer = {
       title: "Social",
       links: [
         { label: "Instagram", href: "https://www.instagram.com/iogai.services" },
-        { label: "Facebook", href: "https://www.facebook.com/ogai.frost" },
+        { label: "Facebook", href: "https://www.facebook.com/iogai.services" },
         { label: "YouTube", href: "https://www.youtube.com/@iogai.services" },
         { label: "TikTok", href: "https://www.tiktok.com/@iogai.services" },
         { label: "Find us on Yelp", href: "https://www.yelp.com/biz/iogai-refrigeration-huntington-beach" },

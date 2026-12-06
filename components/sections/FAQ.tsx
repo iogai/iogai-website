@@ -1,10 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
 import { Reveal } from "@/components/ui/Reveal";
 import { faq } from "@/lib/copy";
-import { easeXdr } from "@/lib/motion";
 
 export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
@@ -48,21 +46,18 @@ export function FAQ() {
                       +
                     </span>
                   </button>
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: "auto" }}
-                        exit={{ opacity: 0, height: 0 }}
-                        transition={{ duration: 0.4, ease: easeXdr }}
-                        className="overflow-hidden"
-                      >
-                        <p className="max-w-xl pb-7 pl-14 text-[15px] leading-relaxed text-white/65">
-                          {item.a}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity] duration-400 ease-out ${
+                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                    }`}
+                    aria-hidden={!isOpen}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="max-w-xl pb-7 pl-14 text-[15px] leading-relaxed text-white/65">
+                        {item.a}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               );
             })}
