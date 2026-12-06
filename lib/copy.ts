@@ -11,12 +11,12 @@ export const site = {
   email: "support@iogai.com",
   emailHref: "mailto:support@iogai.com",
   address: "517 Frankfort Ave, Huntington Beach, CA 92648",
-  hours: "Mon–Fri 8 AM–6 PM · Book online 24/7",
+  hours: "Mon–Fri 8 AM–6 PM · Book online anytime",
   // State registration confirmed by the owner (BHGS / BEAR Major Appliance
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
   // Owner's own statement (2 Dec 2026). No certificate number shown.
-  epa: "EPA 608 Universal certified",
+  epa: "Owner EPA 608 Universal certified",
   // Scope of commercial work: plug-in equipment only (BHGS registration).
   // No walk-ins, remote or rooftop systems, or HVAC.
   scope: "Commercial work: plug-in equipment only",
@@ -37,11 +37,11 @@ export const maintenance = {
   label: "Restaurant groups · 5+ locations",
   title: "One Contract for Every Location",
   intro:
-    "For restaurant groups with five or more locations: one schedule, one point of contact and one invoice for every site. Priced for your portfolio after a walk-through. A single location? IOGAI Care Restaurant is the simpler fit, from $159 per month.",
+    "For restaurant groups with five or more locations: one schedule, one point of contact and one invoice for every site. Priced for your portfolio after a walk-through. A single location? IOGAI Care Business is the simpler fit, from $159 per month.",
   schedule: [
     {
       k: "Every 3 months",
-      v: "Full refrigeration and freezer service visit - four times a year.",
+      v: "Full refrigeration and freezer maintenance visit, four times a year.",
     },
     {
       k: "Every 6 months",
@@ -63,12 +63,12 @@ export const maintenance = {
 
 // Marine (boat and yacht) refrigeration. Added 2 Dec 2026 as a new service
 // line at the owner's request. Self-contained units only: no boat air
-// conditioning, no built-in walk-ins. Dock-call price awaits owner approval.
+// conditioning, no built-in walk-ins. Dock call $169 approved by the owner (3 Dec 2026).
 export const marine = {
-  label: "Marine refrigeration · Dana Point to Marina del Rey",
+  label: "Marine refrigeration · Dana Point to Long Beach",
   title: "Cold on Board. Handled at Your Slip.",
   intro:
-    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Marina del Rey. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work. Bring us the difficult ones: the unit with the part nobody stocks, the fault others couldn't find. One Standard: Perfect.",
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in every major harbor from Dana Point to Long Beach. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work. Bring us the difficult ones: the unit with the part nobody stocks, the fault others couldn't find. One Standard: Perfect.",
   price:
     "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
@@ -76,15 +76,11 @@ export const marine = {
     "Newport Harbor · Lido · Balboa",
     "Huntington Harbour · Sunset Aquatic",
     "Alamitos Bay · Shoreline · Rainbow Harbor, Long Beach",
-    "San Pedro · Cabrillo Way · Wilmington",
-    "King Harbor, Redondo Beach",
-    "Marina del Rey",
-    "Oceanside Harbor",
   ],
   equipment: [
     { k: "Refrigerators and freezers", v: "12V/24V DC and AC/DC units, drawer and front-opening, galley and cockpit." },
     { k: "Ice makers", v: "Marine and undercounter ice makers that stop making ice, leak or run warm." },
-    { k: "Compressor systems", v: "Secop (Danfoss) BD-type compressors and electronic control modules, read by their fault codes." },
+    { k: "Compressor systems", v: "Self-contained 12V/24V units with Secop (Danfoss) BD-type compressors and electronic control modules, read by their fault codes." },
     { k: "Power and airflow", v: "Voltage drop, fuses, corroded terminals, condenser fans and ventilation that starve a fridge of power or air." },
   ],
   brands: ["Dometic", "Norcold", "Isotherm", "Vitrifrigo", "U-Line", "Nova Kool"],
@@ -107,9 +103,17 @@ export const marine = {
 export const rating = { value: "5.0", count: "139", source: "Google" };
 
 export const nav = {
+  top: [
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
+    { label: "Reviews", href: "/#testimonials" },
+  ],
   links: [
-    { label: "Services", href: "/service-areas" },
-    { label: "IOGAI Care", href: "/care" },
+    { label: "Repairs", href: "/repair" },
+    { label: "Care Plans", href: "/#care" },
+    { label: "Marine", href: "/marine-refrigeration" },
+    { label: "Service Areas", href: "/service-areas" },
     { label: "How it works", href: "/#process" },
     { label: "Reviews", href: "/#testimonials" },
     { label: "FAQ", href: "/#faq" },
@@ -121,19 +125,17 @@ export const hero = {
   eyebrow: "Orange County & Long Beach",
   title: ["High-End Appliance", "& Refrigeration Repair"],
   sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Wolf and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
-  ctaPrimary: "Request Service",
+  ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };
 
-// "10+ years" is now verified - it's on iogai.com's own About page ("Over 10
-// years of success working with systems of any complexity"), checked 2 Sept 2026.
 export const advantages = {
   label: "Our advantages",
   title: "Experienced hands for the appliances you care about most",
   stats: [
     { value: "13", unit: "+", caption: "Years of hands-on refrigeration experience — Igor Ogai" },
     { value: "5.0", unit: "/5", caption: `Average rating from ${rating.count} Google reviews` },
-    { value: "24", unit: "/7", caption: "Request service online anytime. We confirm your technician's arrival window." },
+    { value: "2", unit: "-hour", caption: "Arrival window you choose, Mon–Fri 8 AM–6 PM. Request online any hour; we confirm your window by phone or text." },
   ],
 };
 
@@ -141,7 +143,7 @@ export const guarantees = {
   label: "The IOGAI Promise",
   title: "One Standard: Perfect.",
   intro:
-    "You approve the price before any work. If a repair we made fails within the warranty, we come back and make it right at no labor cost. That is the IOGAI Promise.",
+    "You approve the price before any work. If a repair we made fails within the warranty, we fix it: labor free for 30 days, parts free for 90 days. That is the IOGAI Promise.",
   items: [
     { k: "Swift response", v: "Call or text us with your equipment issue. We confirm technician availability before scheduling your visit." },
     { k: "Clear repair estimates", v: "Diagnosis comes first. Review the scope and price before approving a repair." },
@@ -211,17 +213,20 @@ export const services = {
   ],
 };
 
+export const bookingUrl =
+  "https://book.housecallpro.com/book/IOGAI---Refrigeration--Appliance-Repair-Service/a006141343ab4873908d442064b2ebc8?v2=true";
+
 export const process = {
   label: "How it works",
   title: "From First Call to Running Again",
   intro:
     "Five clear steps, with the price agreed before any work begins.",
   steps: [
-    { no: "01", name: "Contact us", body: "Call or book online. Tell us the equipment and the symptom." },
-    { no: "02", name: "Confirm your visit", body: "Pick a 2-hour arrival window: 8–10, 10–12, 12–2, 2–4 or 4–6. We text you when the technician is 30 minutes away." },
-    { no: "03", name: "Diagnosis & quote", body: "A technician diagnoses the issue and explains repair options and pricing for your approval." },
-    { no: "04", name: "Approve & pay", body: "Work starts only after you approve the price. Secure payment, no surprises on the invoice." },
-    { no: "05", name: "Back to normal", body: "Your equipment running again, with a written record of the work and the warranty on your invoice." },
+    { no: "01", href: "/#contact", name: "Contact us", body: "Call or book online. Tell us the equipment and the symptom." },
+    { no: "02", href: bookingUrl, name: "Confirm your visit", body: "Pick a 2-hour arrival window: 8–10, 10–12, 12–2, 2–4 or 4–6. We text you when the technician is 30 minutes away." },
+    { no: "03", href: "/#pricing", name: "Diagnosis & quote", body: "A technician diagnoses the issue and explains repair options and pricing for your approval." },
+    { no: "04", href: "/#promise", name: "Approve & pay", body: "Work starts only after you approve the price. Secure payment, no surprises on the invoice." },
+    { no: "05", href: "/care", name: "Back to normal", body: "Your equipment running again, with a written record of the work and the warranty on your invoice." },
   ],
 };
 
@@ -238,27 +243,26 @@ export const testimonials = {
     {
       quote: "Igor's company very good work, good price & great customer service!",
       name: "Google review",
-      role: "Verified customer",
-      // Real owner photo (the old image was a stock photo).
-      image: "/media/real/igor-ogai-founder.jpg",
+      role: "Review on Google",
+      image: "/media/real/svc-commercial.jpg",
     },
     {
       quote: "He was extremely prompt, reliable, and kind. He was able to solve the issue and made sure everything was functioning properly.",
       name: "Google review",
-      role: "Verified customer",
+      role: "Review on Google",
       image: "/media/real/svc-refrigerator.jpg",
     },
     {
       quote: "He quickly diagnosed the issue, and had it fixed asap same day!",
       name: "Google review",
-      role: "Verified customer",
+      role: "Review on Google",
       image: "/media/real/svc-icemaker.jpg",
     },
   ],
 };
 
 // Customer-facing service details, including owner-approved diagnostic prices
-// and 24/7 online intake (updated 17 Nov 2026). Visits require confirmation.
+// and online intake anytime (updated 17 Nov 2026). Visits require confirmation.
 export const faq = {
   label: "FAQ",
   title: "Frequently Asked Questions",
@@ -271,7 +275,7 @@ export const faq = {
     },
     {
       q: "Do you offer emergency repair services?",
-      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. Phone hours: Monday to Friday, 8 AM to 6 PM; online requests 24/7. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
+      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. Phone hours: Monday to Friday, 8 AM to 6 PM. Book online anytime and we'll get back to you shortly. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
     },
     {
       q: "How much is the service call?",
@@ -279,11 +283,11 @@ export const faq = {
     },
     {
       q: "Do you offer maintenance plans?",
-      a: "Yes, IOGAI Care. Care Home: $119 per maintenance visit for one refrigerator, each additional refrigerator or freezer +$95, wine cooler +$75, paid when you book, no annual fee. Care Property: for property managers, HOAs, landlords and vacation rentals, $119 per unit per turnover check, service call $100 per home or $135 per business unit, one monthly invoice. Care Restaurant: priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Details at iogai.com/care.",
+      a: "Yes, IOGAI Care. Care Home & Rental: $119 per home visit for one refrigerator (each additional refrigerator or freezer +$95, wine cooler +$75), or $119 per rental unit turnover check, nothing to pay when you book, you pay after the visit, no annual fee. Care Business: for restaurants and other businesses, priced by your units ($29 per cooler, $39 undercounter ice machine, $59 ice machine with bin), minimum $159 per month per location, monthly or yearly paid ahead at 10% less. Care Marine: $169 per dock visit for the first refrigeration unit, each extra unit +$95 on the same visit, no annual fee. Details at iogai.com/care.",
     },
     {
       q: "Is my requested time the technician's arrival time?",
-      a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day and next-day visits are often available.",
+      a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day visits when a technician is available.",
     },
     {
       q: "Can you service my equipment?",
@@ -299,16 +303,16 @@ export const faq = {
 export const closing = {
   eyebrow: "Ready when you are",
   title: ["We'll Take It", "From Here."],
-  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day and next-day visits are often available.",
+  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day visits when a technician is available.",
   ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };
 
 export const contact = {
   label: "Request service online",
-  title: "Request a service visit",
+  title: "Request a service call",
   intro:
-    "Tell us what's wrong, online 24/7. We call to confirm your arrival window. Urgent problem at a business? Call us now.",
+    "Book online anytime. We'll get back to you shortly to confirm your arrival window. Urgent problem at a business? Call us now.",
   serviceStep: {
     heading: "What do you need help with?",
     options: [
@@ -364,7 +368,7 @@ export const footer = {
       title: "Quick links",
       links: [
         { label: "Repair Problems", href: "/repair" },
-        { label: "IOGAI Care Membership", href: "/care" },
+        { label: "IOGAI Care Plans", href: "/care" },
         { label: "How it works", href: "/#process" },
         { label: "Reviews", href: "/#testimonials" },
         { label: "FAQ", href: "/#faq" },
@@ -388,7 +392,6 @@ export const footer = {
   legal: `© ${new Date().getFullYear()} IOGAI. All rights reserved.`,
   legalLinks: [
     { label: "Founder: Igor Ogai", href: "https://igorogai.com" },
-    { label: "Careers", href: "/careers" },
     { label: "Privacy Policy", href: "/privacy" },
     { label: "Terms of Service", href: "/terms" },
   ],

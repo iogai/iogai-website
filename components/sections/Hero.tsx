@@ -84,6 +84,7 @@ export function Hero() {
               >
                 {line}
               </motion.span>
+              {i < hero.title.length - 1 ? " " : null}
             </span>
           ))}
         </h1>

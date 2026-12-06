@@ -9,7 +9,7 @@ import { site, marine } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "Marine Refrigerator & Ice Maker Repair at Your Slip | IOGAI",
   description:
-    "Boat and yacht refrigerator, freezer and ice maker repair at the dock from Dana Point and Newport to Long Beach, San Pedro, Redondo Beach and Marina del Rey. Dometic, Norcold, Isotherm, Vitrifrigo. Written price before any work.",
+    "Boat and yacht refrigerator, freezer and ice maker repair at the dock from Dana Point and Newport to Huntington Harbour and Long Beach. Dometic, Norcold, Isotherm, Vitrifrigo. Written price before any work.",
   alternates: { canonical: "/marine-refrigeration" },
 };
 
@@ -21,7 +21,7 @@ const serviceLd = {
   description:
     "Dockside repair of self-contained marine refrigerators, freezers and ice makers, including 12V/24V DC compressor systems, control modules, power and airflow faults.",
   provider: { "@id": "https://iogai.com/#business" },
-  areaServed: ["Dana Point", "Newport Beach", "Huntington Beach", "Long Beach", "San Pedro", "Wilmington", "Redondo Beach", "Marina del Rey", "Oceanside"],
+  areaServed: ["Dana Point", "Newport Beach", "Huntington Beach", "Long Beach"],
   brand: marine.brands.map((name) => ({ "@type": "Brand", name })),
 };
 
@@ -87,7 +87,7 @@ export default function MarineRefrigerationPage() {
         </div>
 
         <p className="mt-10 text-xs leading-relaxed text-ink-2">
-          {marine.scope} State registered &amp; insured · BHGS A50829 · Owner {site.epa}.
+          {marine.scope} State registered &amp; insured · BHGS A50829 · {site.epa}.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-3">
@@ -98,6 +98,14 @@ export default function MarineRefrigerationPage() {
             {marine.cta}
           </CTA>
         </div>
+
+        <p className="mt-10 text-sm leading-relaxed text-ink-2">
+          Want it checked before the season?{" "}
+          <Link href="/care" className="underline underline-offset-4 hover:text-accent">
+            IOGAI Care Marine
+          </Link>
+          : $169 per dock visit for the first unit, each extra +$95, no annual fee.
+        </p>
 
         <div className="mt-10">
           <Link href="/service-areas" className="text-sm text-ink-2 transition-colors hover:text-accent">

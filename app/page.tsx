@@ -1,6 +1,7 @@
 import { Nav } from "@/components/sections/Nav";
 import { Hero } from "@/components/sections/Hero";
 import { OfferBand } from "@/components/sections/OfferBand";
+import { CarePlans } from "@/components/sections/CarePlans";
 import { Advantages } from "@/components/sections/Advantages";
 import { ScrollVideo } from "@/components/sections/ScrollVideo";
 import { Guarantees } from "@/components/sections/Guarantees";
@@ -8,11 +9,9 @@ import { Process } from "@/components/sections/Process";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQ } from "@/components/sections/FAQ";
 import { CommonProblems } from "@/components/sections/CommonProblems";
-import { ClosingBand } from "@/components/sections/ClosingBand";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 import { Presence } from "@/components/sections/Presence";
-import { MobileCTA } from "@/components/MobileCTA";
 import { faq } from "@/lib/copy";
 
 // FAQ and video structured data live on the homepage only - the page that
@@ -61,15 +60,14 @@ export default function Home() {
         <Contact />
         <Advantages />
         <Guarantees />
+        <CarePlans />
         <Process />
         <Testimonials />
         <CommonProblems />
         <FAQ />
         <Presence />
-        <ClosingBand />
       </main>
-      <Footer />
-      <MobileCTA />
+      <Footer showCare={false} />
     </>
   );
 }

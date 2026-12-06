@@ -28,6 +28,8 @@ const nextConfig: NextConfig = {
       // Consolidates the duplicate black/gold founder page and passes link equity to the new domain.
       { source: "/igor-ogai", destination: "https://igorogai.com", permanent: false },
       { source: "/igor", destination: "https://igorogai.com", permanent: false },
+      // Hiring is closed: the old careers page points home so no link breaks.
+      { source: "/careers", destination: "/", permanent: false },
       { source: "/about-us", destination: "/", permanent: true },
       { source: "/contact", destination: "/#contact", permanent: true },
       { source: "/cases", destination: "/", permanent: true },

@@ -27,13 +27,12 @@ export function Process() {
           {process.steps.map((step, i) => {
             const isActive = i === active;
             return (
-              <button
+              <a
                 key={step.no}
-                type="button"
+                href={step.href}
                 onMouseEnter={() => setActive(i)}
                 onFocus={() => setActive(i)}
-                aria-current={isActive}
-                className={`flex min-h-[300px] flex-col justify-between rounded-2xl border p-6 text-left transition-all duration-500 ease-xdr lg:min-h-[380px] ${
+                                className={`flex min-h-[300px] flex-col justify-between rounded-2xl border p-6 text-left transition-all duration-500 ease-xdr lg:min-h-[380px] ${
                   isActive
                     ? "border-accent bg-accent text-paper"
                     : "border-hairline bg-paper text-ink hover:border-ink-3"
@@ -49,11 +48,11 @@ export function Process() {
                   </span>
                   <span
                     className={`flex h-8 w-8 items-center justify-center rounded-full text-sm ${
-                      isActive ? "bg-white/20 text-paper" : "bg-mist text-ink-3"
+                      isActive ? "bg-white/20 text-paper" : "bg-mist text-ink-2"
                     }`}
                     aria-hidden
                   >
-                    {isActive ? "→" : ""}
+                    →
                   </span>
                 </div>
                 <div>
@@ -66,7 +65,7 @@ export function Process() {
                     {step.body}
                   </p>
                 </div>
-              </button>
+              </a>
             );
           })}
         </div>

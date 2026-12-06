@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MobileCTA } from "@/components/MobileCTA";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import { MotionRoot } from "@/components/ui/MotionRoot";
@@ -13,7 +14,7 @@ const businessLd = {
   "@type": "LocalBusiness",
   "@id": "https://iogai.com/#business",
   name: "IOGAI - Appliance & Refrigeration Repair Service",
-  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. $100 home / $135 commercial service call. Online requests 24/7.",
+  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. $100 home / $135 commercial service call. Book online anytime.",
   telephone: "+14244217771",
   email: "support@iogai.com",
   url: "https://iogai.com",
@@ -90,7 +91,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
   description:
-    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & Long Beach. $100 home / $135 business service call, applied to the repair. Book online 24/7.",
+    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & Long Beach. $100 home / $135 business service call, applied to the repair. Book online anytime.",
   metadataBase: new URL("https://iogai.com"),
   // Google Search Console site ownership verification (added 5 Sept 2026,
   // via HTML tag method - the property was otherwise unverified).
@@ -116,7 +117,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
     description:
-      "High-end and built-in appliance repair — Sub-Zero, Viking, Thermador, Wolf, Miele — plus commercial refrigeration. $100 home / $135 commercial service call. Book online 24/7.",
+      "High-end and built-in appliance repair — Sub-Zero, Viking, Thermador, Wolf, Miele — plus commercial refrigeration. $100 home / $135 commercial service call. Book online anytime.",
     url: "https://iogai.com",
     siteName: "IOGAI",
     type: "website",
@@ -153,6 +154,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <MotionRoot>{children}</MotionRoot>
+        <MobileCTA />
         <Analytics />
         <SpeedInsights />
       </body>
