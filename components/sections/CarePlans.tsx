@@ -25,7 +25,7 @@ const plans = [
     name: "Care Marine",
     price: "$169",
     per: "per dock visit",
-    body: "Boat and yacht refrigeration at your slip, Dana Point to Long Beach. Each extra unit +$95. Photo report to you and your yacht manager.",
+    body: "Boat and yacht refrigeration at your slip in Newport Beach, Dana Point & Huntington Harbour. Each extra unit +$95. Photo report to you and your yacht manager.",
   },
 ];
 
