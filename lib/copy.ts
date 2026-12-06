@@ -68,7 +68,7 @@ export const marine = {
   label: "Marine refrigeration · Newport Beach, Dana Point & Huntington Harbour",
   title: "Cold on Board. Handled at Your Slip.",
   intro:
-    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in Newport Beach, Dana Point & Huntington Harbour. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
+    "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in Newport Beach, Dana Point & Huntington Harbour. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work. Bring us the difficult ones: the unit with the part nobody stocks, the fault others couldn't find. One Standard: Perfect.",
   price:
     "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
