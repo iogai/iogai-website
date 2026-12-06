@@ -3,6 +3,9 @@
 // Nov 2026; Manitowoc/Scotsman ice machines per the Commercial service copy).
 // No manufacturer certification or authorization is claimed - just repair
 // capability. Do not add a brand without the same kind of confirmation.
+// Dec 6, 2026: owner confirmed IOGAI services all high-end built-in brands
+// (Gaggenau, Bosch Benchmark, JennAir, Fisher & Paykel, Dacor, Liebherr,
+// BlueStar, Signature Kitchen Suite).
 
 export type Brand = {
   slug: string;
@@ -88,6 +91,54 @@ export const brands: Brand[] = [
     slug: "monogram",
     name: "Monogram",
     blurb: "built-in refrigerators, wine reserves, ranges and wall ovens.",
+    kind: "residential",
+  },
+  {
+    slug: "gaggenau",
+    name: "Gaggenau",
+    blurb: "built-in refrigerators, wine climate cabinets, ovens, combi-steam ovens and cooktops.",
+    kind: "residential",
+  },
+  {
+    slug: "bosch-benchmark",
+    name: "Bosch Benchmark",
+    blurb: "built-in refrigerators, wall ovens, cooktops and dishwashers.",
+    kind: "residential",
+  },
+  {
+    slug: "jennair",
+    name: "JennAir",
+    blurb: "built-in column refrigerators, ranges, wall ovens and cooktops.",
+    kind: "residential",
+  },
+  {
+    slug: "fisher-paykel",
+    name: "Fisher & Paykel",
+    blurb: "integrated refrigerators, ranges, wall ovens and DishDrawer dishwashers.",
+    kind: "residential",
+  },
+  {
+    slug: "dacor",
+    name: "Dacor",
+    blurb: "built-in column refrigerators, ranges, wall ovens and cooktops.",
+    kind: "residential",
+  },
+  {
+    slug: "liebherr",
+    name: "Liebherr",
+    blurb: "built-in and freestanding refrigerators, freezers and wine cabinets.",
+    kind: "residential",
+  },
+  {
+    slug: "bluestar",
+    name: "BlueStar",
+    blurb: "professional-style gas ranges, rangetops and wall ovens.",
+    kind: "residential",
+  },
+  {
+    slug: "signature-kitchen-suite",
+    name: "Signature Kitchen Suite",
+    blurb: "built-in column refrigerators, ranges, wall ovens and dishwashers.",
     kind: "residential",
   },
 ];
