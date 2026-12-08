@@ -159,9 +159,12 @@ export const guarantees = {
 // refrigeration - confirmed real by the owner 5 Sept 2026, added here
 // without touching the refrigeration specialist
 // positioning the rest of the site is built around.
+// Plug-in medical and beauty refrigeration added 8 Dec 2026 at the owner's request.
+// Plug-in units only, same scope rule as commercial work. No medical-device
+// certification or manufacturer authorization is claimed.
 export const brands = {
   label: "What we service",
-  note: "Appliances, commercial refrigeration, and ice makers — tell us your equipment type and the problem.",
+  note: "Appliances, commercial refrigeration, ice makers, and plug-in medical and beauty refrigeration — tell us your equipment type and the problem.",
   names: [
     "Refrigerators",
     "Built-In & High-End Appliances",
@@ -170,6 +173,8 @@ export const brands = {
     "Freezers",
     "Ice Makers",
     "Plug-in Restaurant Equipment",
+    "Medical & Lab Refrigerators",
+    "Beauty & Salon Refrigerators",
     "Washers & Dryers",
     "Ovens & Stoves",
     "Dishwashers",
@@ -195,7 +200,7 @@ export const services = {
       slug: "commercial-refrigeration",
       name: "Commercial Refrigeration & Restaurant Equipment",
       titleName: "Commercial Refrigeration",
-      body: "Plug-in equipment only: ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and display cases — kept running for restaurants, bars and markets that can't afford downtime.",
+      body: "Plug-in equipment only: ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and display cases — kept running for restaurants, bars and markets that can't afford downtime. Also plug-in medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges.",
       image: "/media/real/svc-commercial.jpg",
     },
     {
@@ -270,7 +275,7 @@ export const faq = {
   items: [
     {
       q: "What types of equipment do you repair?",
-      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. Commercial work is plug-in equipment only: if it plugs into a standard outlet, we repair it. We don't work on walk-in coolers, remote or rooftop systems, or HVAC. Igor Ogai, the owner, is EPA 608 Universal certified.",
+      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. We also repair plug-in medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges. Commercial work is plug-in equipment only: if it plugs into a standard outlet, we repair it. We don't work on walk-in coolers, remote or rooftop systems, or HVAC. Igor Ogai, the owner, is EPA 608 Universal certified.",
     },
     {
       q: "Do you offer emergency repair services?",
@@ -316,7 +321,7 @@ export const contact = {
     heading: "What do you need help with?",
     options: [
       { id: "repair", label: "Appliance Repair", note: "Built-in & high-end appliances, refrigerators, ovens, dishwashers, washers & dryers." },
-      { id: "commercial", label: "Commercial", note: "Ice machine, reach-in, prep table or bar cooler" },
+      { id: "commercial", label: "Commercial", note: "Ice machine, reach-in, prep table, bar cooler, medical or beauty fridge" },
       { id: "other", label: "Something else", note: "Tell us the equipment and we will confirm" },
     ],
   },
