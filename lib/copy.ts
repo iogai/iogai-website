@@ -385,7 +385,7 @@ export const footer = {
       title: "Social",
       links: [
         { label: "Instagram", href: "https://www.instagram.com/iogai.services" },
-        { label: "Facebook", href: "https://www.facebook.com/iogai.services" },
+        { label: "Facebook", href: "https://www.facebook.com/ogai.frost" },
         { label: "YouTube", href: "https://www.youtube.com/@iogai.services" },
         { label: "TikTok", href: "https://www.tiktok.com/@iogai.services" },
         { label: "Find us on Yelp", href: "https://www.yelp.com/biz/iogai-refrigeration-huntington-beach" },
