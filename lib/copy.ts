@@ -87,7 +87,7 @@ export const marine = {
     "Call or text a photo of the unit and its label.",
     "A technician meets you at the slip in a scheduled 2-hour window.",
     "Diagnosis, then a written price. Work starts only on your approval.",
-    "30 days on labor, 90 days on parts.",
+    "90 days on parts and labor.",
   ],
   scope:
     "Self-contained refrigeration only. We do not service boat air conditioning or built-in walk-in systems.",
@@ -142,11 +142,11 @@ export const guarantees = {
   label: "The IOGAI Promise",
   title: "One Standard: Perfect.",
   intro:
-    "You approve the price before any work. If a repair we made fails within the warranty, we fix it: labor free for 30 days, parts free for 90 days. That is the IOGAI Promise.",
+    "You approve the price before any work. If a repair we made fails within the warranty, we fix it: parts and labor free for 90 days. That is the IOGAI Promise.",
   items: [
     { k: "Swift response", v: "Call or text us with your equipment issue. We confirm technician availability before scheduling your visit." },
     { k: "Clear repair estimates", v: "Diagnosis comes first. Review the scope and price before approving a repair." },
-    { k: "Written warranty", v: "Every completed repair is covered: 30 days on labor and 90 days on parts, in writing on your invoice." },
+    { k: "Written warranty", v: "Every completed repair is covered: 90 days on parts and labor, in writing on your invoice." },
     { k: "Urgent commercial service", v: "Equipment warming up? Call to check the soonest technician availability. We confirm the arrival window and pricing before dispatch." },
   ],
 };
@@ -299,7 +299,7 @@ export const faq = {
     },
     {
       q: "Do you provide a warranty for your services?",
-      a: "Yes. Every completed repair is covered for 30 days on labor and 90 days on parts, in writing on your invoice.",
+      a: "Yes. Every completed repair is covered for 90 days on parts and labor, in writing on your invoice.",
     },
   ],
 };

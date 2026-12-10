@@ -32,7 +32,7 @@ export default function TermsPage() {
 
       <h2>Workmanship &amp; warranties</h2>
       <p>
-        Every completed repair is covered for 30 days on labor and 90 days on parts we install,
+        Every completed repair is covered for 90 days on the parts we install and on labor,
         stated in writing on your invoice. New parts also carry the manufacturer's
         warranty. We give you a written estimate and get your approval before any repair work, and
         we never charge above the approved estimate without your consent. Replaced parts are

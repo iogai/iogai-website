@@ -104,7 +104,7 @@ const faq = [
   },
   {
     q: "Is this insurance or a warranty?",
-    a: "No. IOGAI Care covers scheduled maintenance, priority scheduling and 15% off our standard repair price, shown on your written estimate. Repairs are diagnosed and quoted in writing, and you approve the price before any work. Every repair carries our written warranty: 30 days labor, 90 days parts.",
+    a: "No. IOGAI Care covers scheduled maintenance, priority scheduling and 15% off our standard repair price, shown on your written estimate. Repairs are diagnosed and quoted in writing, and you approve the price before any work. Every repair carries our written warranty: 90 days on parts and labor.",
   },
   {
     q: "What does priority mean?",
@@ -250,7 +250,7 @@ export default function CarePage() {
           <h2 className="font-display text-xl font-semibold text-ink">The IOGAI Promise</h2>
           <p className="mt-4 leading-relaxed text-ink-2">
             Find it. Price it. Fix it with your OK. You approve the price before any work. If a repair we
-            made fails within the warranty, we fix it: labor free for 30 days, parts free for 90 days. One
+            made fails within the warranty, we fix it: parts and labor free for 90 days. One
             Standard: Perfect.
           </p>
         </section>

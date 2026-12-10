@@ -133,7 +133,7 @@ export default async function ProblemPage({
           <p className="mt-4 leading-relaxed text-ink-2">
             A refrigeration specialist diagnoses the root cause on site, explains it in plain words and
             gives you the repair price before any work. {p.kind === "commercial" ? "$135" : "$100"} service call, applied to the approved repair.
-            30-day labor / 90-day parts warranty. Rated {rating.value} stars across {rating.count} Google
+            90-day parts and labor warranty. Rated {rating.value} stars across {rating.count} Google
             reviews.
           </p>
           {svc && (
