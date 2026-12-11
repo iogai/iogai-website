@@ -84,7 +84,7 @@ export const brands: Brand[] = [
   {
     slug: "miele",
     name: "Miele",
-    blurb: "built-in refrigerators, wall ovens and dishwashers.",
+    blurb: "built-in refrigerators, wall ovens, dishwashers, washers and dryers.",
     kind: "residential",
   },
   {

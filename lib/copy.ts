@@ -192,7 +192,7 @@ export const services = {
       slug: "built-in-high-end-appliance-repair",
       name: "Built-In & High-End Appliance Repair",
       titleName: "High-End Appliance Repair",
-      body: "Sub-Zero, Viking, Thermador, Wolf, Miele, Monogram and other luxury built-ins — refrigerators, wine coolers, ranges, wall ovens and dishwashers — repaired with care by refrigeration specialists.",
+      body: "Sub-Zero, Viking, Thermador, Wolf, Miele, Monogram and other luxury built-ins — refrigerators, wine coolers, ranges, wall ovens, dishwashers, washers and dryers — repaired with care by refrigeration specialists.",
       image: "/media/real/svc-specialty.jpg",
     },
     {
