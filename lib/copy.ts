@@ -25,8 +25,8 @@ export const site = {
 };
 
 export const offer = {
-  badge: "Clear diagnostic pricing",
-  text: "Service call: $100 for homes, $135 for businesses. Applied toward your approved repair. Decline the repair and the service call is all you pay.",
+  badge: "Free diagnosis with an approved repair",
+  text: "Diagnosis is free when you approve the repair: the $100 home or $135 business visit is fully credited to it. Decline the repair and the visit is all you pay. Price approved in writing first. 90-day warranty.",
   cta: "Call (424) 421-7771",
 };
 
@@ -70,7 +70,7 @@ export const marine = {
   intro:
     "Refrigerators, freezers and ice makers on boats and yachts, repaired at the dock in Newport Beach, Dana Point & Huntington Harbour. The same standard we bring to a Sub-Zero in a Newport home: we measure, we explain, and you approve the price before any work.",
   price:
-    "Dock call: $169, applied toward your approved repair. You receive a written price first. Decline the repair and the dock call is all you pay.",
+    "Diagnosis is free when you approve the repair: the $169 dock call is fully credited to it. You receive a written price first. Decline the repair and the dock call is all you pay.",
   harbors: [
     "Newport Harbor · Lido · Balboa",
     "Dana Point Harbor",
@@ -283,7 +283,7 @@ export const faq = {
     },
     {
       q: "How much is the service call?",
-      a: "The service call is $100 for homes and $135 for businesses. It covers a diagnostic visit and is applied toward your approved repair. Repairs are quoted separately for your approval before work begins. Any additional diagnostic or access work requires your approval first. If you decide not to repair, the service call is all you pay.",
+      a: "Diagnosis is free when you approve the repair. The visit is $100 for homes and $135 for businesses, and it is fully credited to your approved repair. Repairs are quoted separately for your approval before work begins. Any additional diagnostic or access work requires your approval first. If you decide not to repair, the service call is all you pay.",
     },
     {
       q: "Do you offer maintenance plans?",

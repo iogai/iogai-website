@@ -87,7 +87,7 @@ export default async function BrandPage({
           and a {rating.value}-star average across {rating.count} Google reviews.
         </p>
         <p className="mt-4 leading-relaxed text-ink-2">
-          {brand.kind === "residential" ? "$100" : "$135"} service call, applied to the approved repair. Written estimate before any work. 90-day parts
+          Free diagnosis when you approve the repair; otherwise only the {brand.kind === "residential" ? "$100" : "$135"} visit. Written estimate before any work. 90-day parts
           and labor warranty.
         </p>
         <p className="mt-4 text-xs leading-relaxed text-ink-3">

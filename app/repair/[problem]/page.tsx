@@ -74,7 +74,7 @@ export default async function ProblemPage({
           name: "How much does the visit cost?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: `The service call is ${p.kind === "commercial" ? "$135 for businesses" : "$100 for homes"} and is applied toward the approved repair. The repair price is agreed in writing before any work begins.`,
+            text: `Diagnosis is free when you approve the repair. The visit is ${p.kind === "commercial" ? "$135 for businesses" : "$100 for homes"} and is fully credited to the approved repair; if you decline, the visit is all you pay. The repair price is agreed in writing before any work begins.`,
           },
         },
       ],
@@ -132,7 +132,7 @@ export default async function ProblemPage({
           <h2 className="font-display text-xl font-semibold text-ink">How IOGAI fixes it</h2>
           <p className="mt-4 leading-relaxed text-ink-2">
             A refrigeration specialist diagnoses the root cause on site, explains it in plain words and
-            gives you the repair price before any work. {p.kind === "commercial" ? "$135" : "$100"} service call, applied to the approved repair.
+            gives you the repair price before any work. Free diagnosis when you approve the repair; otherwise only the {p.kind === "commercial" ? "$135" : "$100"} visit.
             90-day parts and labor warranty. Rated {rating.value} stars across {rating.count} Google
             reviews.
           </p>

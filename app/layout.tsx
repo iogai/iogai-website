@@ -14,7 +14,7 @@ const businessLd = {
   "@type": "LocalBusiness",
   "@id": "https://iogai.com/#business",
   name: "IOGAI - Appliance & Refrigeration Repair Service",
-  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. $100 home / $135 commercial service call. Book online anytime.",
+  description: "High-end and built-in appliance repair (Sub-Zero, Viking, Thermador, Wolf, Miele) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. Free diagnosis with an approved repair; $100 home / $135 commercial visit otherwise. Book online anytime.",
   telephone: "+14244217771",
   email: "support@iogai.com",
   url: "https://iogai.com",
@@ -91,7 +91,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
   description:
-    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & Long Beach. $100 home / $135 business service call, applied to the repair. Book online anytime.",
+    "Sub-Zero, Viking, Thermador, Wolf & Miele repair by refrigeration specialists in Orange County & Long Beach. Free diagnosis when you approve the repair ($100 home / $135 business visit otherwise). Book online anytime.",
   metadataBase: new URL("https://iogai.com"),
   // Google Search Console site ownership verification (added 5 Sept 2026,
   // via HTML tag method - the property was otherwise unverified).
@@ -117,7 +117,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
     description:
-      "High-end and built-in appliance repair — Sub-Zero, Viking, Thermador, Wolf, Miele — plus commercial refrigeration. $100 home / $135 commercial service call. Book online anytime.",
+      "High-end and built-in appliance repair — Sub-Zero, Viking, Thermador, Wolf, Miele — plus commercial refrigeration. Free diagnosis with an approved repair; $100 home / $135 commercial visit otherwise. Book online anytime.",
     url: "https://iogai.com",
     siteName: "IOGAI",
     type: "website",
@@ -126,7 +126,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
-    description: "High-end & built-in appliance repair in Orange County & Long Beach. Sub-Zero, Viking, Thermador, Wolf, Miele. $100 home / $135 business service call.",
+    description: "High-end & built-in appliance repair in Orange County & Long Beach. Sub-Zero, Viking, Thermador, Wolf, Miele. Free diagnosis with an approved repair.",
     images: ["/media/real/svc-refrigerator.jpg"],
   },
 };

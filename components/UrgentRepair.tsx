@@ -109,7 +109,7 @@ export function UrgentRepair() {
         </a>
       </div>
       <p className="mt-3 text-xs text-paper/60">
-        Service call: $100 homes, $135 businesses, applied to your approved repair. Price approved before any work.
+        Free diagnosis when you approve the repair. Otherwise only the visit: $100 homes, $135 businesses. Price approved in writing first.
       </p>
     </section>
   );
