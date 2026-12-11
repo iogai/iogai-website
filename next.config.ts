@@ -20,6 +20,32 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
+      // Cities outside the Orange County & Long Beach service area: old URLs go to the service-area list.
+      { source: "/service-areas/:service/lakewood", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/cerritos", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/bellflower", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/downey", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/norwalk", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/artesia", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/la-mirada", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/compton", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/carson", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/torrance", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/redondo-beach", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/hermosa-beach", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/manhattan-beach", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/gardena", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/hawthorne", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/el-segundo", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/los-angeles", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/santa-monica", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/rancho-palos-verdes", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/palos-verdes-estates", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/rolling-hills-estates", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/beverly-hills", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/pacific-palisades", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/malibu", destination: "/service-areas", permanent: true },
+      { source: "/service-areas/:service/rolling-hills", destination: "/service-areas", permanent: true },
       // Specialty services stay off public offer until scope and qualifications are verified.
       { source: "/service-areas/marine-mortuary-refrigeration/:city", destination: "/service-areas", permanent: false },
       // Medical/lab/beauty refrigeration held off public offer pending written BHGS scope confirmation (temporary).

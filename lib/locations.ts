@@ -1,12 +1,11 @@
-// Restored historical service areas while preserving all currently published cities.
+// Service area: Orange County & Long Beach (official wording). LA County cities outside Long Beach are not served.
 
 export type Region =
   | "Coastal Orange County"
   | "North Orange County"
   | "Central Orange County"
   | "South Orange County"
-  | "Westside Los Angeles County"
-  | "South Bay / SE Los Angeles County";
+  | "Long Beach";
 
 export type Location = {
   slug: string;
@@ -61,35 +60,13 @@ export const locations: Location[] = [
   oc("Rancho Santa Margarita", "South Orange County"),
   oc("San Juan Capistrano", "South Orange County"),
   oc("Laguna Woods", "South Orange County"),
-  oc("Long Beach", "South Bay / SE Los Angeles County"),
-  oc("Signal Hill", "South Bay / SE Los Angeles County"),
-  oc("Lakewood", "South Bay / SE Los Angeles County"),
-  oc("Cerritos", "South Bay / SE Los Angeles County"),
-  oc("Bellflower", "South Bay / SE Los Angeles County"),
-  oc("Downey", "South Bay / SE Los Angeles County"),
-  oc("Norwalk", "South Bay / SE Los Angeles County"),
-  oc("Artesia", "South Bay / SE Los Angeles County"),
-  oc("La Mirada", "South Bay / SE Los Angeles County"),
-  oc("Compton", "South Bay / SE Los Angeles County"),
-  oc("Carson", "South Bay / SE Los Angeles County"),
-  oc("Torrance", "South Bay / SE Los Angeles County"),
-  oc("Redondo Beach", "South Bay / SE Los Angeles County"),
-  oc("Hermosa Beach", "South Bay / SE Los Angeles County"),
-  oc("Manhattan Beach", "South Bay / SE Los Angeles County"),
-  oc("Gardena", "South Bay / SE Los Angeles County"),
-  oc("Hawthorne", "South Bay / SE Los Angeles County"),
-  oc("El Segundo", "South Bay / SE Los Angeles County"),
-  oc("Los Angeles", "South Bay / SE Los Angeles County"),
-  oc("Santa Monica", "Westside Los Angeles County"),
-  oc("Rancho Palos Verdes", "South Bay / SE Los Angeles County"),
-  oc("Palos Verdes Estates", "South Bay / SE Los Angeles County"),
-  oc("Rolling Hills Estates", "South Bay / SE Los Angeles County"),
+  oc("Long Beach", "Long Beach"),
+  oc("Signal Hill", "Long Beach"),
   oc("Ladera Ranch", "South Orange County"),
   oc("Coto de Caza", "South Orange County"),
-  oc("Beverly Hills", "Westside Los Angeles County"),
-  oc("Pacific Palisades", "Westside Los Angeles County"),
-  oc("Malibu", "Westside Los Angeles County"),
-  oc("Rolling Hills", "South Bay / SE Los Angeles County"),
+  oc("Rancho Mission Viejo", "South Orange County"),
+  oc("Rossmoor", "North Orange County"),
+  oc("North Tustin", "Central Orange County"),
 ];
 
 // Core markets: close to the Huntington Beach base, high-end homes and dense
@@ -139,22 +116,6 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   "garden-grove": {
     home: "We repair refrigerators, freezers and built-in appliances across Garden Grove, a short drive from our Huntington Beach office, with the price explained before any work begins.",
     commercial: "Garden Grove Blvd's restaurant row, the Brookhurst corridor and the hotel kitchens near Harbor Blvd all rely on dependable refrigeration and ice. We service reach-ins, prep tables and ice machines across the city.",
-  },
-  "manhattan-beach": {
-    home: "From the Sand Section and the Tree Section to the Hill Section, Manhattan Beach homes often have built-in Sub-Zero, Thermador and Wolf kitchens. Ocean air is hard on condenser coils and connections, so we check both on every refrigeration call.",
-    commercial: "Restaurants and bars along Manhattan Beach Blvd, Highland Ave and Manhattan Village rely on ice machines and bar coolers through every busy weekend. We service them by appointment, with the price confirmed before work starts.",
-  },
-  "hermosa-beach": {
-    home: "Hermosa Beach homes near the Strand and up the hill toward PCH live with salt air every day — one of the main reasons refrigerators and built-ins near the water lose cooling. We repair them with a written estimate first.",
-    commercial: "Pier Plaza, Hermosa Ave and the PCH corridor are full of bars and kitchens that can't run out of ice on a Friday night. We keep their ice machines, bar coolers and reach-ins running.",
-  },
-  "redondo-beach": {
-    home: "From the Hollywood Riviera to North Redondo, many homes have remodeled kitchens with premium built-in refrigeration. We repair refrigerators, freezers and wine coolers and tell you honestly when repair is worth it.",
-    commercial: "Riviera Village, the Redondo Pier and King Harbor restaurants depend on refrigeration and ice every day. We service reach-ins, bar coolers and ice machines across Redondo Beach by appointment.",
-  },
-  torrance: {
-    home: "Torrance has everything from Walteria and Riviera homes to newer kitchens around Del Amo. We repair refrigerators, freezers and premium built-ins with the price explained before any work begins.",
-    commercial: "Old Torrance, the Hawthorne Blvd and Del Amo corridors and the city's many Japanese and Korean restaurants keep commercial kitchens busy all day. We service their refrigeration and ice machines with clear pricing up front.",
   },
   "san-clemente": {
     home: "From the Pier Bowl and Avenida Del Mar to Talega and Forster Ranch, San Clemente homes near the coast see faster coil corrosion. We repair refrigerators, freezers and built-in appliances with a written estimate first.",
@@ -216,10 +177,6 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     home: "Hilltop homes in Signal Hill often have built-in kitchens with views to match. We repair refrigerators, wine coolers and ovens in place, with the price agreed first.",
     commercial: "Restaurants at the Signal Hill Town Center and the warehouses below the hill depend on reach-ins and display coolers. Fast diagnosis, clear pricing.",
   },
-  lakewood: {
-    home: "Lakewood's ranch-style homes have refrigerators and freezers that families depend on every day. We repair warm fridges, frost and ice makers at a fair, approved price.",
-    commercial: "Restaurants around Lakewood Center and along Lakewood Blvd keep reach-ins, prep tables and ice machines running all day. We service them by appointment.",
-  },
   "santa-ana": {
     home: "From Floral Park and French Park to Riverview West, Santa Ana homes range from historic houses to remodeled kitchens. We repair refrigerators, freezers and premium built-ins with honest repair-vs-replace advice.",
     commercial: "Downtown Santa Ana's 4th Street dining and the busy corridors along Bristol, Main and 17th keep commercial kitchens running long hours. We service their refrigeration by appointment, with pricing confirmed up front.",
@@ -244,49 +201,9 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     home: "Rancho Santa Margarita's family homes around the lake and Santa Margarita Pkwy have busy kitchens. We repair refrigerators, freezers and ice makers, price approved first.",
     commercial: "Restaurants and caf\u00e9s along Santa Margarita Pkwy and Antonio Pkwy depend on reach-ins, prep tables and ice machines. Clear diagnosis, written quote.",
   },
-  "cerritos": {
-    home: "Cerritos homes are known for well-kept kitchens, many with built-in and high-end refrigerators. We repair them in place, carefully and at an approved price.",
-    commercial: "Restaurants around Cerritos Towne Center and along South St run full days. We service their reach-ins, prep tables and ice machines by appointment.",
-  },
-  "el-segundo": {
-    home: "El Segundo's neighborhood homes near Main Street often have remodeled kitchens with built-in refrigeration. We repair them carefully, in place.",
-    commercial: "Main Street restaurants and the office kitchens along Rosecrans depend on reach-ins, under-counter units and ice machines. Clear diagnosis, written quote.",
-  },
-  "rancho-palos-verdes": {
-    home: "Rancho Palos Verdes homes with ocean views often have built-in refrigerators and wine storage. Marine air is hard on coils and connections, so we check both on every visit.",
-    commercial: "Restaurants and clubs on the Palos Verdes Peninsula rely on bar coolers, reach-ins and ice machines. We service them by appointment.",
-  },
-  "palos-verdes-estates": {
-    home: "Palos Verdes Estates homes are full of built-in and high-end refrigeration. We repair it carefully, in place, with the price approved before any work.",
-    commercial: "Clubs and caf\u00e9s in Palos Verdes Estates rely on bar coolers and ice machines. We keep them clean and running.",
-  },
-  "rolling-hills-estates": {
-    home: "Rolling Hills Estates homes often have large kitchens with built-in refrigerators and wine coolers. We repair them in place, with a written price first.",
-    commercial: "Restaurants around the Promenade on the Peninsula run reach-ins and ice machines all day. We service them by appointment.",
-  },
   "ladera-ranch": {
     home: "Ladera Ranch's newer homes have built-in kitchens, wine coolers and ice makers that need proper care. We repair them in place and help them last longer.",
     commercial: "Caf\u00e9s and restaurants along Crown Valley Pkwy and Antonio Pkwy depend on reach-ins and ice machines. Clear diagnosis, written quote.",
-  },
-  "santa-monica": {
-    home: "Santa Monica homes north of Montana Ave and near the beach often have built-in refrigerators, wine coolers and ice makers. Ocean air is hard on coils and connections, so we check both on every visit, with the price approved before any work.",
-    commercial: "Restaurants and bars along Main Street, Montana Ave and the Third Street Promenade depend on reach-ins, under-counter units and ice machines. We service them by appointment, with a clear diagnosis and a written quote.",
-  },
-  "beverly-hills": {
-    home: "Beverly Hills homes, from the Flats to Trousdale Estates, run built-in refrigeration, wine storage and ice makers that deserve careful hands. We repair them in place, quietly and on time, with the price approved in writing first.",
-    commercial: "Restaurants and private kitchens around Rodeo Drive and Beverly Drive rely on reach-ins, bar coolers and ice machines. We service them by appointment, with a written quote before any work.",
-  },
-  "pacific-palisades": {
-    home: "Pacific Palisades homes in the Riviera, the Huntington and the Alphabet Streets often have large kitchens with built-in refrigerators and wine coolers. We repair them carefully, in place, with the price approved before any work.",
-    commercial: "Caf\u00e9s and restaurants around the Palisades Village and Sunset Blvd rely on reach-ins and ice machines. We service them by appointment.",
-  },
-  "malibu": {
-    home: "Malibu homes along the coast and in the canyons live in salt air that is hard on coils, door seals and connections. We repair built-in refrigerators, wine coolers and ice makers in place, with the price approved first.",
-    commercial: "Restaurants and beach clubs along Pacific Coast Highway depend on ice machines, bar coolers and reach-ins through the busy season. We service them by appointment, with a written quote.",
-  },
-  "rolling-hills": {
-    home: "Rolling Hills estates often run several refrigerators, freezers and wine units at once. We repair and maintain them carefully, with the price approved before any work.",
-    commercial: "Club and estate kitchens on the Palos Verdes Peninsula rely on reach-ins, bar coolers and ice machines. We service them on schedule, by appointment.",
   },
   "coto-de-caza": {
     home: "Coto de Caza estates often run several refrigerators, freezers and wine units at once. We repair and maintain them carefully, with the price approved before any work.",
