@@ -275,7 +275,7 @@ export const faq = {
   items: [
     {
       q: "What types of equipment do you repair?",
-      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. We also repair plug-in medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges. Commercial work is plug-in equipment only: if it plugs into a standard outlet, we repair it. We don't work on walk-in coolers, remote or rooftop systems, or HVAC. Igor Ogai, the owner, is EPA 608 Universal certified.",
+      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables and bar coolers, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. We also repair plug-in medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges. All restaurant equipment: if it plugs into a standard outlet, we repair it. Igor Ogai, the owner, is EPA 608 Universal certified.",
     },
     {
       q: "Do you offer emergency repair services?",
