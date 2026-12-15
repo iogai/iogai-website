@@ -47,8 +47,7 @@ export default function MaintenanceContractsPage() {
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">{maintenance.title}</h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2">{maintenance.intro}</p>
         <p className="mt-4 text-sm leading-relaxed text-ink-2">
-          Plug-in equipment only: reach-ins, prep tables, bar coolers, display cases and ice machines. No walk-in
-          coolers, remote or rooftop systems, or HVAC.
+          All restaurant equipment: reach-ins, prep tables, bar coolers, display cases and ice machines.
         </p>
         <p className="mt-4 leading-relaxed text-ink-2">
           One location?{" "}
