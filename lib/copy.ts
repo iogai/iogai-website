@@ -200,7 +200,7 @@ export const services = {
       slug: "commercial-refrigeration",
       name: "Commercial Refrigeration & Restaurant Equipment",
       titleName: "Commercial Refrigeration",
-      body: "All restaurant equipment: ice machines (Hoshizaki, Manitowoc, Scotsman, Ice-O-Matic, Follett), walk-in coolers and freezers, reach-in and undercounter refrigerators and freezers, glass door merchandisers, prep tables, bar coolers, wine coolers, display cases and refrigerated vending machines from True, Turbo Air, Atosa, Beverage-Air, Traulsen, Delfield and Perlick — kept running for restaurants, bars and markets that can't afford downtime. Also medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges.",
+      body: "All restaurant equipment: ice machines (Hoshizaki, Manitowoc, Scotsman, Ice-O-Matic, Follett), walk-in coolers and freezers, reach-in and undercounter refrigerators and freezers, glass door merchandisers, prep tables, bar coolers, wine coolers, display cases and refrigerated vending machines from True, Turbo Air, Atosa, Beverage-Air, Traulsen, Delfield and Perlick, plus newer R290 units from Dukers, Everest, Kratos, Maxx Cold and other imports — kept running for restaurants, bars and markets that can't afford downtime. Also medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges.",
       image: "/media/real/svc-commercial.jpg",
     },
     {
