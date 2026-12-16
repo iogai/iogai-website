@@ -74,6 +74,15 @@ export function Contact() {
                 Request a callback
               </a>
             </div>
+            <a
+              href="https://www.yelp.com/biz/iogai-refrigeration-huntington-beach"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => track("yelp_link_click", { placement: "contact" })}
+              className="mt-5 inline-block text-sm text-ink-2 underline underline-offset-4 transition-colors hover:text-accent"
+            >
+              Check us out on Yelp
+            </a>
           </div>
         </Reveal>
       </div>
