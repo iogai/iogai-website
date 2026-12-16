@@ -68,6 +68,9 @@ const nextConfig: NextConfig = {
       { source: "/commercial/:path*", destination: "/service-areas/commercial-refrigeration/huntington-beach", permanent: true },
       // Walk-in systems and HVAC need a CSLB contractor license (C-38 / C-20).
       // Until IOGAI holds one, those pages point to the plug-in equipment pages.
+      // Walk-in links go to the IOGAI Google Maps profile (owner request, 15 Dec 2026).
+      { source: "/repair/walk-in-cooler-not-cooling", destination: "https://maps.google.com/maps?cid=4798157204614235950", permanent: false },
+      { source: "/repair/walk-in-freezer-not-freezing", destination: "https://maps.google.com/maps?cid=4798157204614235950", permanent: false },
       { source: "/service-areas/hvac-repair/:city", destination: "/service-areas/refrigerator-freezer-repair/:city", permanent: false },
       {
         source: "/refrigerator-service",
