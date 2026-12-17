@@ -172,7 +172,7 @@ export const brands = {
     "Reach-In Coolers",
     "Freezers",
     "Ice Makers",
-    "Plug-in Restaurant Equipment",
+    "All Restaurant Equipment",
     "Medical & Lab Refrigerators",
     "Beauty & Salon Refrigerators",
     "Washers & Dryers",
