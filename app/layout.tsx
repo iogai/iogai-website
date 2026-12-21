@@ -36,7 +36,7 @@ const businessLd = {
     },
   ],
   priceRange: "$100–$135 service call",
-  image: "https://iogai.com/media/real/svc-refrigerator.jpg",
+  image: "https://iogai.com/media/real/iogai-team-van.jpg",
   address: {
     "@type": "PostalAddress",
     streetAddress: "517 Frankfort Ave",
@@ -121,13 +121,13 @@ export const metadata: Metadata = {
     url: "https://iogai.com",
     siteName: "IOGAI",
     type: "website",
-    images: [{ url: "/media/real/svc-refrigerator.jpg", width: 1920, height: 1080, alt: "IOGAI" }],
+    images: [{ url: "/media/real/iogai-team-van.jpg", width: 1200, height: 630, alt: "The IOGAI team by the service van — appliance & refrigeration repair, Orange County & Long Beach" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "IOGAI — High-End & Built-In Appliance Repair | Orange County & Long Beach",
     description: "High-end & built-in appliance repair in Orange County & Long Beach. Sub-Zero, Viking, Thermador, Wolf, Miele. Free diagnosis with an approved repair.",
-    images: ["/media/real/svc-refrigerator.jpg"],
+    images: ["/media/real/iogai-team-van.jpg"],
   },
 };
 
