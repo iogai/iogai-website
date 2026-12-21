@@ -169,6 +169,7 @@ export const brands = {
     "Refrigerators",
     "Built-In & High-End Refrigerators",
     "Commercial Refrigeration",
+    "Walk-In Coolers & Freezers",
     "Reach-In Coolers",
     "Freezers",
     "Ice Makers",
