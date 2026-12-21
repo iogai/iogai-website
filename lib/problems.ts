@@ -168,29 +168,6 @@ export const problems: Problem[] = [
     service: "refrigerator-freezer-repair",
   },
   {
-    slug: "oven-not-heating",
-    title: "Oven Not Heating",
-    kind: "residential",
-    summary: "Wall oven or range oven not heating? Repair for Wolf, Thermador, Viking, Miele and Monogram.",
-    intro:
-      "A high-end oven that will not heat is usually an igniter, element, sensor or control problem. We diagnose it on site and quote the part and labor before any work.",
-    causes: [
-      "Weak or failed gas igniter (gas ovens)",
-      "Burned-out bake or broil element (electric ovens)",
-      "Failed temperature sensor",
-      "Gas safety valve or control board fault",
-    ],
-    checks: [
-      "Make sure the oven is not in Sabbath, lock or demo mode",
-      "Check the breaker, and for gas models that the gas valve is open",
-      "Note any error code on the display — it speeds up diagnosis",
-    ],
-    urgent:
-      "If you smell gas, do not try to light the oven. Leave the house and call your gas company first.",
-    brands: ["wolf", "thermador", "viking", "miele", "monogram"],
-    service: "built-in-high-end-appliance-repair",
-  },
-  {
     slug: "sub-zero-not-cooling",
     title: "Sub-Zero Refrigerator Not Cooling",
     kind: "residential",

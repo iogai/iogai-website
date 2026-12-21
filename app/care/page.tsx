@@ -24,7 +24,7 @@ const plans = [
     items: [
       "Condenser cleaning and a full performance check",
       "Door seals, fans, ice maker and temperatures checked",
-      "Rentals: every appliance in the unit checked and documented at turnover",
+      "Rentals: every refrigerator and freezer in the unit checked and documented at turnover",
       "We schedule with your tenant and send you the photo report",
       "Written estimate approved before any repair; one monthly invoice for managers",
       "Priority scheduling and 15% off our standard repair price",

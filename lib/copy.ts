@@ -122,15 +122,15 @@ export const nav = {
 
 export const hero = {
   eyebrow: "Orange County & Long Beach",
-  title: ["High-End Appliance", "& Refrigeration Repair"],
-  sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Wolf and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
+  title: ["High-End & Commercial", "Refrigeration Repair"],
+  sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Liebherr and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
   ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };
 
 export const advantages = {
   label: "Our advantages",
-  title: "Experienced hands for the appliances you care about most",
+  title: "Experienced hands for the refrigeration you depend on",
   stats: [
     { value: "2012", unit: "", caption: "Since 2012. One craft. Hands-on refrigeration — Igor Ogai" },
     { value: "5.0", unit: "/5", caption: `Average rating from ${rating.count} Google reviews` },
@@ -164,10 +164,10 @@ export const guarantees = {
 // certification or manufacturer authorization is claimed.
 export const brands = {
   label: "What we service",
-  note: "Appliances, commercial refrigeration, ice makers, and plug-in medical and beauty refrigeration — tell us your equipment type and the problem.",
+  note: "Home and commercial refrigeration, ice makers, and plug-in medical and beauty refrigeration — tell us your equipment type and the problem.",
   names: [
     "Refrigerators",
-    "Built-In & High-End Appliances",
+    "Built-In & High-End Refrigerators",
     "Commercial Refrigeration",
     "Reach-In Coolers",
     "Freezers",
@@ -175,8 +175,6 @@ export const brands = {
     "All Restaurant Equipment",
     "Medical & Lab Refrigerators",
     "Beauty & Salon Refrigerators",
-    "Ovens & Stoves",
-    "Dishwashers",
   ],
 };
 
@@ -189,9 +187,9 @@ export const services = {
     {
       no: "01",
       slug: "built-in-high-end-appliance-repair",
-      name: "Built-In & High-End Appliance Repair",
-      titleName: "High-End Appliance Repair",
-      body: "Sub-Zero, Viking, Thermador, Wolf, Miele, Monogram and other luxury built-ins — refrigerators, wine coolers, ranges, wall ovens and dishwashers — repaired with care by refrigeration specialists.",
+      name: "Built-In & High-End Refrigerator Repair",
+      titleName: "High-End Refrigerator Repair",
+      body: "Sub-Zero, Viking, Thermador, Miele, Monogram, Liebherr and other luxury built-ins — refrigerators, freezers, wine coolers and ice makers — repaired with care by refrigeration specialists.",
       image: "/media/real/svc-specialty.jpg",
     },
     {
@@ -319,7 +317,7 @@ export const contact = {
   serviceStep: {
     heading: "What do you need help with?",
     options: [
-      { id: "repair", label: "Appliance Repair", note: "Built-in & high-end appliances, refrigerators, wine coolers, ovens and dishwashers." },
+      { id: "repair", label: "Refrigerator Repair", note: "Built-in & high-end refrigerators, freezers, wine coolers and ice makers." },
       { id: "commercial", label: "Commercial", note: "Ice machine, reach-in, prep table, bar cooler, medical or beauty fridge" },
       { id: "other", label: "Something else", note: "Tell us the equipment and we will confirm" },
     ],

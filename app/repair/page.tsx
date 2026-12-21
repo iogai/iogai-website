@@ -8,7 +8,7 @@ import { site } from "@/lib/copy";
 import { problems } from "@/lib/problems";
 
 export const metadata: Metadata = {
-  title: "Refrigeration & Appliance Problems We Fix | IOGAI",
+  title: "Refrigeration Problems We Fix | IOGAI",
   description: `Ice machine not making ice, reach-in not cooling, refrigerator warm or leaking, oven not heating — causes, safe checks and fast repair across Orange County and Long Beach. Call ${site.phoneDisplay}.`,
   alternates: { canonical: "/repair" },
 };

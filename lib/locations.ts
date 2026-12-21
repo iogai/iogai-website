@@ -78,7 +78,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "From Main Street and Pacific City to the plazas along Beach Blvd and Brookhurst, Huntington Beach kitchens run hard all summer. Our office is on Frankfort Ave, so ice machines, reach-ins and home refrigerators in town get some of our shortest drive times.",
   },
   "newport-beach": {
-    home: "Newport Coast, Corona del Mar, Balboa Island and Dover Shores homes are full of built-in Sub-Zero, Thermador, Wolf and Miele kitchens — exactly the equipment we focus on. Marine air speeds up coil and connector corrosion, which is behind many of the 'fridge is warm' calls we get near the water.",
+    home: "Newport Coast, Corona del Mar, Balboa Island and Dover Shores homes are full of built-in Sub-Zero, Thermador and Miele refrigeration — exactly the equipment we focus on. Marine air speeds up coil and connector corrosion, which is behind many of the 'fridge is warm' calls we get near the water.",
     commercial: "Restaurants and bars from Lido Marina Village and the Balboa Peninsula to Fashion Island and Westcliff depend on ice machines and reach-ins that can't go down on a weekend. We service Newport Beach from our Huntington Beach office, one city over.",
   },
   "costa-mesa": {
@@ -86,7 +86,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "The South Coast Plaza area, The LAB and the 17th Street and Harbor Blvd corridors are packed with kitchens and bars. We keep their ice machines, prep tables and reach-ins running, minutes from our Huntington Beach base.",
   },
   "fountain-valley": {
-    home: "Fountain Valley borders Huntington Beach, so it's one of the quickest areas for us to reach. We repair refrigerators, freezers and built-in appliances in homes across the city, with a written estimate before any work starts.",
+    home: "Fountain Valley borders Huntington Beach, so it's one of the quickest areas for us to reach. We repair refrigerators, freezers and built-in refrigerators in homes across the city, with a written estimate before any work starts.",
     commercial: "Restaurants, cafés and markets along Brookhurst, Magnolia and Warner are close to our Huntington Beach office, which helps when an ice machine or reach-in cooler goes down mid-shift.",
   },
   "seal-beach": {
@@ -98,11 +98,11 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Restaurants and galleries along Coast Highway and Forest Ave rely on bar coolers, ice machines and reach-ins through the busy season. We plan visits around service hours where we can.",
   },
   irvine: {
-    home: "Many Irvine homes, from Turtle Rock and Shady Canyon to the newer villages, came with built-in appliance packages from Sub-Zero, Thermador, Monogram and Miele. We repair those brands and explain repair-vs-replace honestly.",
+    home: "Many Irvine homes, from Turtle Rock and Shady Canyon to the newer villages, came with built-in refrigeration from Sub-Zero, Thermador, Monogram and Miele. We repair those brands and explain repair-vs-replace honestly.",
     commercial: "Irvine Spectrum, the Diamond Jamboree and Business District kitchens and the campus-area restaurants run high volumes, so we focus on finding the root cause — not just resetting the unit.",
   },
   "dana-point": {
-    home: "Monarch Beach, Capistrano Beach and the homes above the harbor see constant ocean air. We repair refrigerators, wine coolers and built-in appliances, and check for corrosion that shortens equipment life on the coast.",
+    home: "Monarch Beach, Capistrano Beach and the homes above the harbor see constant ocean air. We repair refrigerators, wine coolers and built-in refrigerators, and check for corrosion that shortens equipment life on the coast.",
     commercial: "Dana Point Harbor restaurants and the hospitality kitchens along PCH need ice and cold product every day. We service commercial refrigeration across south Orange County by appointment.",
   },
   "long-beach": {
@@ -110,19 +110,19 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "2nd Street in Belmont Shore, Pine Ave downtown and the Bixby Knolls corridor are full of restaurants and bars. We keep their reach-ins, ice machines and bar coolers running, with clear pricing before work starts.",
   },
   westminster: {
-    home: "Westminster borders Huntington Beach, making it one of our fastest service areas. We repair home refrigerators, freezers and built-in appliances with a written estimate first.",
+    home: "Westminster borders Huntington Beach, making it one of our fastest service areas. We repair home refrigerators, freezers and built-in refrigerators with a written estimate first.",
     commercial: "Little Saigon along Bolsa Ave and Brookhurst is one of the densest restaurant and market districts in Orange County — and reach-ins, display cases and ice machines there work hard every day. We're right next door in Huntington Beach.",
   },
   "garden-grove": {
-    home: "We repair refrigerators, freezers and built-in appliances across Garden Grove, a short drive from our Huntington Beach office, with the price explained before any work begins.",
+    home: "We repair refrigerators, freezers and built-in refrigerators across Garden Grove, a short drive from our Huntington Beach office, with the price explained before any work begins.",
     commercial: "Garden Grove Blvd's restaurant row, the Brookhurst corridor and the hotel kitchens near Harbor Blvd all rely on dependable refrigeration and ice. We service reach-ins, prep tables and ice machines across the city.",
   },
   "san-clemente": {
-    home: "From the Pier Bowl and Avenida Del Mar to Talega and Forster Ranch, San Clemente homes near the coast see faster coil corrosion. We repair refrigerators, freezers and built-in appliances with a written estimate first.",
+    home: "From the Pier Bowl and Avenida Del Mar to Talega and Forster Ranch, San Clemente homes near the coast see faster coil corrosion. We repair refrigerators, freezers and built-in refrigerators with a written estimate first.",
     commercial: "Avenida Del Mar, the Pier and the restaurants along El Camino Real rely on ice and refrigeration every day. We service commercial refrigeration across south Orange County by appointment.",
   },
   "laguna-niguel": {
-    home: "Laguna Niguel homes from Bear Brand to the neighborhoods off Crown Valley Parkway often have high-end built-in kitchens. We repair Sub-Zero, Thermador, Wolf and Miele refrigeration with honest repair-vs-replace advice.",
+    home: "Laguna Niguel homes from Bear Brand to the neighborhoods off Crown Valley Parkway often have high-end built-in kitchens. We repair Sub-Zero, Thermador, Liebherr and Miele refrigeration with honest repair-vs-replace advice.",
     commercial: "Restaurants and shopping-center kitchens along Crown Valley Parkway and Alicia Parkway need dependable reach-ins and ice. We service commercial refrigeration in Laguna Niguel by appointment.",
   },
   "mission-viejo": {
@@ -130,7 +130,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "The Shops at Mission Viejo, Kaleidoscope and the restaurant pads along Marguerite and Crown Valley Parkways run busy kitchens. We keep their reach-ins, prep tables and ice machines working.",
   },
   tustin: {
-    home: "From Tustin Ranch and Lower Peters Canyon to Old Town Tustin, homes range from classic to newly remodeled with premium built-ins. We repair refrigerators, freezers and built-in appliances with clear pricing first.",
+    home: "From Tustin Ranch and Lower Peters Canyon to Old Town Tustin, homes range from classic to newly remodeled with premium built-ins. We repair refrigerators, freezers and built-in refrigerators with clear pricing first.",
     commercial: "Old Town Tustin, The District at Tustin Legacy and the Tustin Marketplace area are full of restaurants that depend on refrigeration and ice. We service their commercial refrigeration by appointment.",
   },
   "yorba-linda": {
@@ -138,7 +138,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Restaurants and markets along Yorba Linda Blvd and the Savi Ranch area need reliable reach-ins, prep tables and ice machines. We service commercial refrigeration across north Orange County.",
   },
   "villa-park": {
-    home: "Villa Park's large custom homes are full of built-in Sub-Zero, Thermador and Wolf kitchens — exactly the equipment we focus on. We repair them carefully, with the price agreed before any work.",
+    home: "Villa Park's large custom homes are full of built-in Sub-Zero, Thermador and Miele refrigeration — exactly the equipment we focus on. We repair them carefully, with the price agreed before any work.",
     commercial: "We also service commercial refrigeration for kitchens and businesses around Villa Park and nearby Orange, with clear pricing up front.",
   },
   anaheim: {
@@ -150,11 +150,11 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Downtown Fullerton bars and restaurants along Harbor Blvd, and kitchens near the university, depend on ice machines and bar coolers every night. We service them with the price confirmed first.",
   },
   orange: {
-    home: "Historic homes in Old Towne Orange and the larger properties in Orange Park Acres need careful work around finished cabinetry. We repair built-in refrigerators, freezers and ovens in place.",
+    home: "Historic homes in Old Towne Orange and the larger properties in Orange Park Acres need careful work around finished cabinetry. We repair built-in refrigerators, freezers and wine coolers in place.",
     commercial: "Restaurants around the Old Towne Plaza and along Chapman Ave and Tustin St rely on reach-ins and prep tables. We find the root cause instead of just resetting the unit.",
   },
   cypress: {
-    home: "Cypress homes near the 605 and Valley View are a short drive from our base. We repair refrigerators, freezers, ice makers and ovens, with the price agreed before work.",
+    home: "Cypress homes near the 605 and Valley View are a short drive from our base. We repair refrigerators, freezers, ice makers and wine coolers, with the price agreed before work.",
     commercial: "Restaurants and businesses along Katella Ave and Valley View St, and around the Los Alamitos Race Course, rely on reach-ins and ice machines we keep running.",
   },
   "lake-forest": {
@@ -162,7 +162,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Business parks and restaurants along Lake Forest Dr and in Foothill Ranch need reliable refrigeration for break rooms, kitchens and storage. Maintenance contracts available.",
   },
   "aliso-viejo": {
-    home: "Aliso Viejo homes and townhomes have refrigerators, freezers and ovens that work hard every day. We diagnose on site and explain every option before any repair.",
+    home: "Aliso Viejo homes and townhomes have refrigerators, freezers and wine coolers that work hard every day. We diagnose on site and explain every option before any repair.",
     commercial: "Restaurants at Aliso Viejo Town Center and the office parks along Enterprise and Pacific Park run ice machines and reach-ins we keep in service by appointment.",
   },
   "san-juan-capistrano": {
@@ -170,11 +170,11 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
     commercial: "Restaurants around Los Rios and downtown near the Mission rely on reach-ins and ice machines through busy weekends. We service them with the price confirmed before work.",
   },
   "los-alamitos": {
-    home: "Los Alamitos and nearby Rossmoor homes are close to our Huntington Beach base, so we reach them quickly. Built-in and freestanding refrigerators, freezers and ovens repaired.",
+    home: "Los Alamitos and nearby Rossmoor homes are close to our Huntington Beach base, so we reach them quickly. Built-in and freestanding refrigerators, freezers and wine coolers repaired.",
     commercial: "Restaurants, cafés and markets along Los Alamitos Blvd and Katella Ave rely on ice machines and reach-ins that cannot fail. We find the cause and fix it right the first time.",
   },
   "signal-hill": {
-    home: "Hilltop homes in Signal Hill often have built-in kitchens with views to match. We repair refrigerators, wine coolers and ovens in place, with the price agreed first.",
+    home: "Hilltop homes in Signal Hill often have built-in kitchens with views to match. We repair refrigerators, wine coolers and ice makers in place, with the price agreed first.",
     commercial: "Restaurants at the Signal Hill Town Center and the warehouses below the hill depend on reach-ins and display coolers. Fast diagnosis, clear pricing.",
   },
   "santa-ana": {

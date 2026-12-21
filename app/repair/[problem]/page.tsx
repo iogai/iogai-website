@@ -96,7 +96,7 @@ export default async function ProblemPage({
       </header>
 
       <main id="main" className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
-        <Eyebrow>{p.kind === "commercial" ? "Commercial Repair" : "Home Appliance Repair"}</Eyebrow>
+        <Eyebrow>{p.kind === "commercial" ? "Commercial Repair" : "Home Refrigerator Repair"}</Eyebrow>
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">{p.title}?</h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2">{p.intro}</p>
 
