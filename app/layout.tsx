@@ -69,7 +69,7 @@ const servicesLd = [
     "@context": "https://schema.org",
     "@type": "Service",
     name: "General Appliance Repair",
-    description: "Washer, dryer, oven, and dishwasher repair for homes and businesses.",
+    description: "Oven and dishwasher repair for homes and businesses.",
     provider: { "@id": "https://iogai.com/#business" },
     areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
   },

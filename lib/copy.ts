@@ -175,7 +175,6 @@ export const brands = {
     "All Restaurant Equipment",
     "Medical & Lab Refrigerators",
     "Beauty & Salon Refrigerators",
-    "Washers & Dryers",
     "Ovens & Stoves",
     "Dishwashers",
   ],
@@ -192,7 +191,7 @@ export const services = {
       slug: "built-in-high-end-appliance-repair",
       name: "Built-In & High-End Appliance Repair",
       titleName: "High-End Appliance Repair",
-      body: "Sub-Zero, Viking, Thermador, Wolf, Miele, Monogram and other luxury built-ins — refrigerators, wine coolers, ranges, wall ovens, dishwashers, washers and dryers — repaired with care by refrigeration specialists.",
+      body: "Sub-Zero, Viking, Thermador, Wolf, Miele, Monogram and other luxury built-ins — refrigerators, wine coolers, ranges, wall ovens and dishwashers — repaired with care by refrigeration specialists.",
       image: "/media/real/svc-specialty.jpg",
     },
     {
@@ -320,7 +319,7 @@ export const contact = {
   serviceStep: {
     heading: "What do you need help with?",
     options: [
-      { id: "repair", label: "Appliance Repair", note: "Built-in & high-end appliances, refrigerators, ovens, dishwashers, washers & dryers." },
+      { id: "repair", label: "Appliance Repair", note: "Built-in & high-end appliances, refrigerators, wine coolers, ovens and dishwashers." },
       { id: "commercial", label: "Commercial", note: "Ice machine, reach-in, prep table, bar cooler, medical or beauty fridge" },
       { id: "other", label: "Something else", note: "Tell us the equipment and we will confirm" },
     ],
