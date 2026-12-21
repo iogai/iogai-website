@@ -41,7 +41,7 @@ const plans = [
       "Full refrigeration maintenance visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
       "Condenser coil cleaning, drain lines and electrical checks",
-      "Priority dispatch for urgent calls, Mon–Fri 8 AM–6 PM",
+      "Priority dispatch for urgent calls, 24/7",
       "15% off our standard repair price",
       "Photo report and temperature log after every visit, ready for your health inspection",
     ],
@@ -108,7 +108,7 @@ const faq = [
   },
   {
     q: "What does priority mean?",
-    a: "Members are scheduled ahead of non-members when a slot opens, and Business members get priority dispatch for urgent calls, Monday to Friday, 8 AM to 6 PM. We always confirm the actual arrival window by phone or text.",
+    a: "Members are scheduled ahead of non-members when a slot opens, and Business members get priority dispatch for urgent calls, 24 hours a day, 7 days a week. We always confirm the actual arrival window by phone or text.",
   },
   {
     q: "Does it renew automatically? How do I cancel?",

@@ -9,7 +9,7 @@ export function Presence() {
   const facts = [
     { k: `${rating.value} ★`, v: `${rating.count} Google reviews`, href: MAPS },
     { k: "A50829", v: "State registered & insured · verify it", href: site.licenseHref },
-    { k: "Mon–Fri", v: "8 AM – 6 PM, closed on public holidays" },
+    { k: "Every day", v: "Open 24 hours, holidays included" },
     { k: "EPA 608", v: "Owner Universal certified · all restaurant equipment" },
   ];
   return (

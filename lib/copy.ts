@@ -11,7 +11,7 @@ export const site = {
   email: "support@iogai.com",
   emailHref: "mailto:support@iogai.com",
   address: "517 Frankfort Ave, Huntington Beach, CA 92648",
-  hours: "Mon–Fri 8 AM–6 PM · Book online anytime",
+  hours: "Open 24 hours, 7 days a week · Book online anytime",
   // State registration confirmed by the owner (BHGS / BEAR Major Appliance
   // Repair, status Clear, expires 31 Mar 2027). Shown so customers can verify.
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
@@ -134,7 +134,7 @@ export const advantages = {
   stats: [
     { value: "2012", unit: "", caption: "Since 2012. One craft. Hands-on refrigeration — Igor Ogai" },
     { value: "5.0", unit: "/5", caption: `Average rating from ${rating.count} Google reviews` },
-    { value: "2", unit: "-hour", caption: "Arrival window you choose, Mon–Fri 8 AM–6 PM. Request online any hour; we confirm your window by phone or text." },
+    { value: "2", unit: "-hour", caption: "Arrival window you choose. Request online any hour; we confirm your window by phone or text." },
   ],
 };
 
@@ -277,7 +277,7 @@ export const faq = {
     },
     {
       q: "Do you offer emergency repair services?",
-      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. Phone hours: Monday to Friday, 8 AM to 6 PM. Book online anytime and we'll get back to you shortly. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
+      a: "For urgent commercial refrigeration problems, call (424) 421-7771 so we can check the soonest available technician. We answer calls 24 hours a day, 7 days a week. Book online anytime and we'll get back to you shortly. Emergency and after-hours visits depend on technician availability; we confirm the arrival window and any additional charges before dispatch.",
     },
     {
       q: "How much is the service call?",
@@ -289,7 +289,7 @@ export const faq = {
     },
     {
       q: "Is my requested time the technician's arrival time?",
-      a: "Choose a 2-hour arrival window, Monday to Friday: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day visits when a technician is available.",
+      a: "Choose a 2-hour arrival window: 8–10 AM, 10 AM–12 PM, 12–2 PM, 2–4 PM or 4–6 PM. Your technician texts you 30 minutes before arrival, so you don't have to wait by the door. Same-day visits when a technician is available.",
     },
     {
       q: "Can you service my equipment?",
@@ -351,7 +351,7 @@ export const contact = {
   next: "Continue",
   submit: "Request Service",
   submitting: "Sending…",
-  success: "Received. We'll call to confirm your visit, Mon–Fri, 8 AM–6 PM.",
+  success: "Received. We'll call to confirm your visit shortly.",
   error: "Something went wrong. Please call or email us directly.",
   directLabel: "Or reach us directly",
 };
