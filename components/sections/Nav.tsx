@@ -72,14 +72,21 @@ export function Nav() {
 
         {/* Right: Care Plans + phone + CTA */}
         <div className="flex items-center gap-2">
-          <Link
-            href="/#care"
-            className={`inline-flex h-11 items-center rounded-md border px-3 text-sm font-medium transition-colors sm:px-4 lg:hidden ${
+          <a
+            href={site.phoneHref}
+            aria-label={`Call ${site.phoneDisplay}`}
+            className={`inline-flex h-11 items-center gap-2 rounded-md border px-3 text-sm font-medium transition-colors sm:px-4 md:hidden ${
               overHero ? "border-white/25 text-paper hover:bg-white/10" : "border-hairline text-ink hover:bg-mist"
             }`}
           >
-            Care Plans
-          </Link>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <path
+                d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.24 1l-2.2 2.2z"
+                fill="currentColor"
+              />
+            </svg>
+            Call
+          </a>
           <a
             href={site.phoneHref}
             className={`hidden items-center gap-2 rounded-md border px-4 py-2.5 text-sm font-medium transition-colors md:inline-flex ${
