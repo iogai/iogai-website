@@ -14,6 +14,7 @@ const REGION_BLURB: Record<Region, string> = {
   "Central Orange County": "central Orange County, near the 5/22 interchange",
   "South Orange County": "south Orange County, along the 5/241 corridor",
   "Long Beach": "Long Beach and Signal Hill, just across the county line from Seal Beach",
+  "South Bay": "the South Bay beach cities: Manhattan, Hermosa, Redondo and Palos Verdes",
 };
 
 function serviceParams() {
@@ -82,7 +83,7 @@ export default async function ServiceAreaPage({
     name: `${svc.name} in ${loc.city}, CA`,
     description: svc.body,
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: { "@type": "City", name: loc.city, containedInPlace: "Orange County & Long Beach, CA" },
+    areaServed: { "@type": "City", name: loc.city, containedInPlace: loc.region === "South Bay" ? "South Bay, CA" : "Orange County & Long Beach, CA" },
   };
 
   return (

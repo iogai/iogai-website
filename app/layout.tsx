@@ -45,7 +45,7 @@ const businessLd = {
     postalCode: "92648",
     addressCountry: "US",
   },
-  areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
+  areaServed: ["Huntington Beach", "Orange County", "Long Beach", "Manhattan Beach", "Hermosa Beach", "Redondo Beach", "Palos Verdes Estates", "Rancho Palos Verdes"],
   serviceType: [...services.items.map((s) => s.name)],
 };
 
@@ -59,7 +59,7 @@ const servicesLd = [
     name: s.name,
     description: s.body,
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Huntington Beach", "Orange County", "Long Beach"],
+    areaServed: ["Huntington Beach", "Orange County", "Long Beach", "Manhattan Beach", "Hermosa Beach", "Redondo Beach", "Palos Verdes Estates", "Rancho Palos Verdes"],
   })),
 ];
 

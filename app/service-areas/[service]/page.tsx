@@ -30,7 +30,7 @@ export async function generateMetadata({
   if (!svc) return {};
   return {
     title: `${svc.titleName} in Orange County & Long Beach | IOGAI`,
-    description: `${svc.body} Serving ${locations.length} cities across Orange County and Long Beach. Call ${site.phoneDisplay}.`,
+    description: `${svc.body} Serving ${locations.length} cities across Orange County, Long Beach and the South Bay. Call ${site.phoneDisplay}.`,
     alternates: { canonical: `/service-areas/${svc.slug}` },
   };
 }
@@ -71,11 +71,11 @@ export default async function ServiceHubPage({
       </header>
 
       <main id="main" className="mx-auto max-w-4xl px-5 py-16 sm:px-8 sm:py-20">
-        <Eyebrow>Orange County &amp; Long Beach</Eyebrow>
+        <Eyebrow>Orange County, Long Beach &amp; South Bay</Eyebrow>
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">{svc.name}</h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-2">{svc.body}</p>
         <p className="mt-4 leading-relaxed text-ink-2">
-          IOGAI is based at {site.address} and serves {locations.length} cities across Orange County and Long Beach.
+          IOGAI is based at {site.address} and serves {locations.length} cities across Orange County, Long Beach and the South Bay.
           {" "}Hours: {site.hours}. Rated {rating.value} stars across {rating.count} Google reviews.
         </p>
 

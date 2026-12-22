@@ -7,9 +7,9 @@ import { locations, type Region } from "@/lib/locations";
 import { brands } from "@/lib/brands";
 
 export const metadata: Metadata = {
-  title: "Service Areas | IOGAI Appliance & Refrigeration Repair",
+  title: "Service Areas | IOGAI Refrigeration Repair",
   description:
-    "IOGAI serves Orange County and Long Beach for appliance and refrigeration repair. Find your city.",
+    "IOGAI serves Orange County, Long Beach and the South Bay for refrigeration repair. Find your city.",
   alternates: { canonical: "/service-areas" },
 };
 
@@ -33,7 +33,7 @@ export default function ServiceAreasPage() {
         <h1 className="display text-[clamp(2rem,5vw,3.25rem)] text-ink">Service Areas</h1>
         <p className="mt-6 max-w-2xl leading-relaxed text-ink-2">
           IOGAI is based in Huntington Beach and repairs home and commercial
-          refrigeration across Orange County and Long Beach. Pick a
+          refrigeration across Orange County, Long Beach and the South Bay. Pick a
           service, then your city.
         </p>
 

@@ -1,11 +1,13 @@
-// Service area: Orange County & Long Beach (official wording). LA County cities outside Long Beach are not served.
+// Service area: Orange County & Long Beach (official wording), plus the South Bay beach cities
+// (Manhattan, Hermosa, Redondo, Palos Verdes) added Dec 21, 2026 to match Google Ads and the Google profile.
 
 export type Region =
   | "Coastal Orange County"
   | "North Orange County"
   | "Central Orange County"
   | "South Orange County"
-  | "Long Beach";
+  | "Long Beach"
+  | "South Bay";
 
 export type Location = {
   slug: string;
@@ -62,6 +64,11 @@ export const locations: Location[] = [
   oc("Laguna Woods", "South Orange County"),
   oc("Long Beach", "Long Beach"),
   oc("Signal Hill", "Long Beach"),
+  oc("Manhattan Beach", "South Bay"),
+  oc("Hermosa Beach", "South Bay"),
+  oc("Redondo Beach", "South Bay"),
+  oc("Palos Verdes Estates", "South Bay"),
+  oc("Rancho Palos Verdes", "South Bay"),
   oc("Ladera Ranch", "South Orange County"),
   oc("Coto de Caza", "South Orange County"),
   oc("Rancho Mission Viejo", "South Orange County"),
@@ -204,6 +211,26 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   "ladera-ranch": {
     home: "Ladera Ranch's newer homes have built-in kitchens, wine coolers and ice makers that need proper care. We repair them in place and help them last longer.",
     commercial: "Caf\u00e9s and restaurants along Crown Valley Pkwy and Antonio Pkwy depend on reach-ins and ice machines. Clear diagnosis, written quote.",
+  },
+  "manhattan-beach": {
+    home: "Manhattan Beach homes, from the Sand Section to the Tree Section, are full of built-in Sub-Zero, Thermador and Miele refrigeration. Salt air is hard on coils and connectors, so we check the whole unit, not just the symptom.",
+    commercial: "Restaurants and bars along Manhattan Beach Blvd and Highland Ave run ice machines, reach-ins and bar coolers that can't go down on a busy night. Clear diagnosis, price approved first.",
+  },
+  "hermosa-beach": {
+    home: "Hermosa Beach homes near the Strand and up the hill have built-in refrigerators, wine coolers and ice makers. We repair them in place, with a written price before any work.",
+    commercial: "Pier Plaza and Hermosa Ave bars and restaurants depend on ice machines, bar coolers and reach-ins. We keep them cold, with the price agreed before we begin.",
+  },
+  "redondo-beach": {
+    home: "Redondo Beach homes, from the Riviera Village area to North Redondo, rely on refrigerators, freezers and built-ins every day. We repair them carefully, price approved first.",
+    commercial: "Restaurants at King Harbor, the pier and Riviera Village run reach-ins, prep tables and ice machines all day. Fast diagnosis, written quote.",
+  },
+  "palos-verdes-estates": {
+    home: "Palos Verdes Estates homes often have premium built-in refrigeration, wine storage and several freezers. We service them with care and approve the price with you before work.",
+    commercial: "Club and restaurant kitchens on the peninsula rely on reach-ins, bar coolers and ice machines. We service them on schedule.",
+  },
+  "rancho-palos-verdes": {
+    home: "Rancho Palos Verdes homes along the coast have built-in refrigerators and wine coolers that face constant ocean air. We find the root cause and repair it in place.",
+    commercial: "Resort, club and restaurant kitchens in Rancho Palos Verdes depend on ice machines, reach-ins and walk-in boxes. Clear diagnosis, price approved first.",
   },
   "coto-de-caza": {
     home: "Coto de Caza estates often run several refrigerators, freezers and wine units at once. We repair and maintain them carefully, with the price approved before any work.",
