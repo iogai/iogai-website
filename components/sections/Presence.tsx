@@ -10,10 +10,11 @@ export function Presence() {
     { k: `${rating.value} ★`, v: `${rating.count} Google reviews`, href: MAPS },
     { k: "A50829", v: "State registered & insured · verify it", href: site.licenseHref },
     { k: "Every day", v: "Open 24 hours, holidays included" },
-    { k: "EPA 608", v: "Owner Universal certified · all restaurant equipment" },
+    { k: "EPA 608", v: "Owner Universal certified · commercial refrigeration" },
   ];
   return (
     <section id="presence" aria-labelledby="presence-h" className="bg-mist py-20 sm:py-24">
+      <div id="services" aria-hidden="true" className="scroll-mt-20" />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:items-center">
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">A real company, near you</p>
@@ -22,7 +23,10 @@ export function Presence() {
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-ink-2">
             IOGAI is Igor Ogai&apos;s company: in refrigeration since 2012, one standard on every job. Based in Huntington
-            Beach, serving Orange County and Long Beach.
+            Beach, serving Orange County and Long Beach.{" "}
+            <a href="/service-areas" className="font-medium text-accent underline-offset-4 hover:underline">
+              See all service areas →
+            </a>
           </p>
           <dl className="mt-8 grid grid-cols-2 gap-4">
             {facts.map((f) => {
