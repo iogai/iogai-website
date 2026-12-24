@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { services } from "@/lib/copy";
+import { heroSlides as slides } from "@/lib/copy";
 
-// Hero slides: every service in lib/copy.ts.
-const slides = services.items;
+// Each slide stays long enough to read, whatever the video length.
+const SLIDE_MS = 3000;
 
 // Three encodes of the same 12 s flight (H.264, faststart, keyframe every 1 s)
 // so it starts within a second on any device and network:
@@ -85,6 +85,13 @@ export function ScrollVideo() {
     };
   }, []);
 
+  // Slides advance only while the video plays.
+  useEffect(() => {
+    if (!playing) return;
+    const id = setInterval(() => setActive((i) => (i + 1) % slides.length), SLIDE_MS);
+    return () => clearInterval(id);
+  }, [playing]);
+
   return (
     <div ref={sectionRef} id="top" className="relative h-[100svh] min-h-[560px] overflow-hidden bg-night">
       {/* Always show the lightweight poster while loading or if playback fails. */}
@@ -102,30 +109,24 @@ export function ScrollVideo() {
         onPlaying={() => { setPlaying(true); setShowVideo(true); }}
         onPause={() => setPlaying(false)}
         onError={() => { setPlaying(false); setShowVideo(false); }}
-        onTimeUpdate={(e) => {
-          const video = e.currentTarget;
-          if (Number.isFinite(video.duration) && video.duration > 0) {
-            setActive(Math.min(slides.length - 1, Math.floor(video.currentTime / video.duration * slides.length)));
-          }
-        }}
         className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 motion-reduce:transition-none ${showVideo ? "opacity-100" : "opacity-0"}`}
       >
         <source src={VIDEO.lg} type="video/mp4" media="(min-width: 1440px)" />
         <source src={VIDEO.md} type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/40" />
-      <div className="absolute inset-x-0 bottom-24 mx-auto max-w-2xl px-5 text-center sm:px-8">
+      <div className="absolute inset-x-0 bottom-[68px] mx-auto max-w-3xl px-5 text-center sm:px-8">
         <div className="mb-4 flex justify-center gap-2" aria-label="Services">
           {slides.map((service, index) => (
-            <button key={service.slug} type="button" aria-label={service.name} aria-pressed={active === index}
+            <button key={service.name} type="button" aria-label={service.name} aria-pressed={active === index}
               onClick={() => { wantsPlayback.current = false; videoRef.current?.pause(); setActive(index); }}
               className={`flex h-11 w-11 items-center justify-center rounded-full border text-sm ${active === index ? "border-accent bg-accent text-ink" : "border-white/40 bg-black/30 text-white"}`}>
               {String(index + 1).padStart(2, "0")}
             </button>
           ))}
         </div>
-        <h3 className="display text-[clamp(1.5rem,4.5vw,2.75rem)] font-semibold text-white">{slides[active].name}</h3>
-        <p className="mx-auto mt-3 max-w-lg text-sm text-white/90 sm:text-base">{slides[active].body}</p>
+        <h3 className="display text-[clamp(1.3rem,4.5vw,2.5rem)] font-semibold text-white">{slides[active].name}</h3>
+        <p className="mx-auto mt-2 max-w-md text-balance text-sm text-white/90 sm:text-base">{slides[active].body}</p>
       </div>
       <button type="button" onClick={() => {
         wantsPlayback.current = !playing;
