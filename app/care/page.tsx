@@ -11,7 +11,7 @@ import { site, rating, bookingUrl } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "IOGAI Care — Home, Rental, Business & Marine Refrigeration Plans | IOGAI",
   description:
-    "IOGAI Care: Home & Rental ($119 per home visit or rental turnover check), Business (from $159/month per location) and Marine ($169 per dock visit). Scheduled cleaning, priority service, 15% off our standard repair price. Orange County & Long Beach.",
+    "IOGAI Care: Home & Rental ($119 per home visit or rental turnover check), Business (from $159/month per location) and Marine ($169 per dock visit). Scheduled cleaning, priority service, 15% off our standard repair price. Orange County, Long Beach & South Bay.",
   alternates: { canonical: "/care" },
 };
 
@@ -20,7 +20,7 @@ const plans = [
     name: "IOGAI Care Home & Rental",
     price: "$119",
     per: "per home visit or rental turnover check",
-    for: "For homeowners, landlords, property managers, HOAs and vacation-rental owners across Orange County and Long Beach.",
+    for: "For homeowners, landlords, property managers, HOAs and vacation-rental owners across Orange County, Long Beach and the South Bay.",
     items: [
       "Condenser cleaning and a full performance check",
       "Door seals, fans, ice maker and temperatures checked",
@@ -36,7 +36,7 @@ const plans = [
     name: "IOGAI Care Business",
     price: "from $159",
     per: "per month, per location (minimum)",
-    for: "For restaurants, bars, cafés, markets and other businesses: plug-in ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
+    for: "For restaurants, bars, cafés, markets and other businesses: ice machines, reach-in refrigerators and freezers, prep tables and bar coolers.",
     items: [
       "Full refrigeration maintenance visit every 3 months",
       "Ice machine cleaning and sanitizing every 6 months",
@@ -120,11 +120,11 @@ const faq = [
   },
   {
     q: "Which equipment?",
-    a: "Built-in and high-end refrigerators, freezers and wine storage at home, plug-in commercial ice machines, reach-ins, prep tables and bar coolers, and self-contained 12V/24V refrigerators, freezers and ice makers on boats. Manufacturers recommend regular service, the health department checks it — we take care of it.",
+    a: "Built-in and high-end refrigerators, freezers and wine storage at home, commercial ice machines, reach-ins, prep tables and bar coolers, and self-contained 12V/24V refrigerators, freezers and ice makers on boats. Manufacturers recommend regular service, the health department checks it — we take care of it.",
   },
   {
     q: "Where do you serve?",
-    a: "Orange County and Long Beach. Boats: at the slip in Newport Beach, Dana Point & Huntington Harbour.",
+    a: "Orange County, Long Beach and the South Bay. Boats: at the slip in Newport Beach, Dana Point & Huntington Harbour.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function CarePage() {
     "@type": "Service",
     name: "IOGAI Care membership",
     provider: { "@id": "https://iogai.com/#business" },
-    areaServed: ["Orange County", "Long Beach"],
+    areaServed: ["Orange County", "Long Beach", "South Bay"],
     offers: [
       { "@type": "Offer", name: "IOGAI Care Home & Rental visit", price: "119", priceCurrency: "USD" },
       { "@type": "Offer", name: "IOGAI Care Business", price: "159", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: "159", priceCurrency: "USD", unitText: "MONTH" } },
@@ -163,7 +163,7 @@ export default function CarePage() {
       </header>
 
       <main id="main" className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
-        <Eyebrow>Clear confidence in tomorrow</Eyebrow>
+        <Eyebrow>Maintenance plans</Eyebrow>
         <h1 className="display mt-5 text-[clamp(2rem,5vw,3.25rem)] text-ink">IOGAI Care</h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
           Your refrigeration, looked after before it fails. Scheduled service by refrigeration specialists,

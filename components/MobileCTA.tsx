@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { site } from "@/lib/copy";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { trackContact } from "@/lib/track";
 
 // Fixed bottom call/book bar on mobile — appears once the hero is scrolled past.
@@ -24,16 +24,7 @@ export function MobileCTA() {
         show ? "translate-y-0" : "translate-y-full"
       }`}
     >
-      <a
-        href={site.phoneHref}
-        onClick={() => trackContact("phone")}
-        className="flex h-12 flex-1 items-center justify-center gap-2 rounded-md border border-hairline text-sm font-medium text-ink"
-      >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-          <path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.24 1l-2.2 2.2z" />
-        </svg>
-        Call
-      </a>
+      <PhoneMenu placement="bar" />
       <Link
         href="/#contact"
         onClick={() => trackContact("book_click")}

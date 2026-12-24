@@ -14,7 +14,7 @@ const businessLd = {
   "@type": "LocalBusiness",
   "@id": "https://iogai.com/#business",
   name: "IOGAI - Appliance & Refrigeration Repair Service",
-  description: "High-end and built-in refrigerator repair (Sub-Zero, Viking, Thermador, Miele, Liebherr) and commercial refrigeration across Huntington Beach, Orange County and Long Beach. Free diagnosis with an approved repair; $100 home / $135 commercial visit otherwise. Book online anytime.",
+  description: "High-end and built-in refrigerator repair (Sub-Zero, Viking, Thermador, Miele, Liebherr) and commercial refrigeration across Huntington Beach, Orange County, Long Beach and the South Bay. Free diagnosis with an approved repair; $100 home / $135 commercial visit otherwise. Book online anytime.",
   telephone: "+14244217771",
   email: "support@iogai.com",
   url: "https://iogai.com",

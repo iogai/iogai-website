@@ -9,7 +9,7 @@ import { problems } from "@/lib/problems";
 
 export const metadata: Metadata = {
   title: "Refrigeration Problems We Fix | IOGAI",
-  description: `Ice machine not making ice, reach-in not cooling, refrigerator warm or leaking, oven not heating — causes, safe checks and fast repair across Orange County and Long Beach. Call ${site.phoneDisplay}.`,
+  description: `Ice machine not making ice, reach-in not cooling, refrigerator warm or leaking, freezer not freezing — causes, safe checks and fast repair across Orange County, Long Beach and the South Bay. Call ${site.phoneDisplay}.`,
   alternates: { canonical: "/repair" },
 };
 
