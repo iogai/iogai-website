@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalShell title="Privacy Policy" updated="July 28, 2026">
+    <LegalShell title="Privacy Policy" updated="December 24, 2026">
       <p>
         This Privacy Policy explains how IOGAI (&ldquo;we,&rdquo; &ldquo;us&rdquo;) collects, uses, and
         protects information when you use our website or request service. By using this site or
@@ -41,7 +41,9 @@ export default function PrivacyPage() {
         We may use cookies and analytics tools (such as Google Analytics and the Meta Pixel) to
         understand how visitors use the site and to measure advertising. These tools may set cookies
         in your browser. You can control cookies through your browser settings. If we run ads, these
-        tools help us reach people who may need our services and measure results.
+        tools help us reach people who may need our services and measure results. Our site does not
+        respond to browser Do Not Track signals. Third parties such as Google may collect information
+        about your online activity over time and across different websites.
       </p>
 
       <h2>Data retention &amp; security</h2>
@@ -55,7 +57,7 @@ export default function PrivacyPage() {
       <p>
         You may request access to, correction of, or deletion of your personal information by
         contacting us at <a href={site.emailHref}>{site.email}</a>. You can opt out of marketing
-        messages at any time.
+        messages at any time. We post any changes to this policy on this page.
       </p>
 
       <h2>Contact</h2>
