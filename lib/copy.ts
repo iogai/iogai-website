@@ -128,6 +128,16 @@ export const hero = {
   ctaSecondary: "Call (424) 421-7771",
 };
 
+// First-screen video slides: one title, body of two lines at most.
+// Kept separate from services.items, whose long text feeds the service pages.
+export const heroSlides = [
+  { name: "Built-In & High-End Refrigerators", body: "Sub-Zero, Viking, Thermador, Miele, Monogram and Liebherr. Repaired with care." },
+  { name: "Ice Machines", body: "Hoshizaki, Manitowoc, Scotsman, Ice-O-Matic and Follett. Back to making ice." },
+  { name: "Yacht & Boat Refrigeration", body: "Refrigerators, freezers and ice makers on board. Repaired at your dock." },
+  { name: "Medical & Beauty Refrigeration", body: "Refrigerators and freezers for pharmacies, labs, clinics, salons and spas." },
+  { name: "Restaurant Refrigeration", body: "Walk-in coolers and freezers, reach-ins, prep tables, bar and wine coolers." },
+];
+
 export const advantages = {
   label: "Our advantages",
   title: "Experienced hands for the refrigeration you depend on",
