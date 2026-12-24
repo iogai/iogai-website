@@ -17,8 +17,8 @@ export const site = {
   license: "CA Bureau of Household Goods & Services · Major Appliance Repair Reg. A50829",
   // Owner's own statement (2 Dec 2026). No certificate number shown.
   epa: "Owner EPA 608 Universal certified",
-  // Scope of commercial work: plug-in equipment only (BHGS registration).
-  // No walk-ins, remote or rooftop systems, or HVAC.
+  // Commercial scope, owner's decision (Dec 2026): all restaurant refrigeration,
+  // walk-ins included. No HVAC.
   scope: "Commercial work: all restaurant refrigeration",
   licenseHref:
     "https://search.dca.ca.gov/details/3900/A/50829/74c24905a98775ee65175f3b0bbdfcbf",
@@ -99,7 +99,7 @@ export const marine = {
 // public/llms.txt is static text: update the two numbers there too.
 // Google is the only platform with a verified count right now (Yelp shows 5.0 / 7 reviews,
 // but that count wasn't in the source pasted - left off rather than guessed).
-export const rating = { value: "5.0", count: "148", source: "Google" };
+export const rating = { value: "5.0", count: "149", source: "Google" };
 
 export const nav = {
   top: [
@@ -121,7 +121,7 @@ export const nav = {
 };
 
 export const hero = {
-  eyebrow: "Orange County & Long Beach",
+  eyebrow: "Orange County, Long Beach & South Bay",
   title: ["High-End & Commercial", "Refrigeration Repair"],
   sub: "When the cold stops, everything waits. We repair Sub-Zero, Viking, Thermador, Liebherr and Miele in your home, and keep ice machines and kitchen refrigeration running for local businesses. Owner-led: the owner's name stands behind every job.",
   ctaPrimary: "Book a Repair",
@@ -169,12 +169,12 @@ export const guarantees = {
 // refrigeration - confirmed real by the owner 5 Sept 2026, added here
 // without touching the refrigeration specialist
 // positioning the rest of the site is built around.
-// Plug-in medical and beauty refrigeration added 8 Dec 2026 at the owner's request.
-// Plug-in units only, same scope rule as commercial work. No medical-device
+// Medical and beauty refrigeration added 8 Dec 2026 at the owner's request.
+// No medical-device
 // certification or manufacturer authorization is claimed.
 export const brands = {
   label: "What we service",
-  note: "Home and commercial refrigeration, ice makers, and plug-in medical and beauty refrigeration — tell us your equipment type and the problem.",
+  note: "Home and commercial refrigeration, ice makers, and medical and beauty refrigeration — tell us your equipment type and the problem.",
   names: [
     "Refrigerators",
     "Built-In & High-End Refrigerators",
@@ -193,7 +193,7 @@ export const services = {
   label: "Our services",
   title: "Repair & Maintenance Services",
   intro:
-    "From a warm Sub-Zero to an ice machine that stopped mid-shift, we handle it. Explore the repair and maintenance services IOGAI offers across Orange County and Long Beach.",
+    "From a warm Sub-Zero to an ice machine that stopped mid-shift, we handle it. Explore the repair and maintenance services IOGAI offers across Orange County, Long Beach and the South Bay.",
   items: [
     {
       no: "01",
@@ -283,7 +283,7 @@ export const faq = {
   items: [
     {
       q: "What types of equipment do you repair?",
-      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and refrigerated vending machines, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. We also repair plug-in medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges. We repair all restaurant refrigeration. Igor Ogai, the owner, is EPA 608 Universal certified.",
+      a: "We specialize in ice machines (Hoshizaki, Manitowoc, Scotsman), reach-in refrigerators and freezers, prep tables, bar coolers and refrigerated vending machines, home refrigerators and freezers, and high-end built-ins like Sub-Zero, Viking and Thermador. We also repair medical and beauty refrigeration: pharmacy, lab and clinic refrigerators and freezers, and salon, spa and skincare fridges. We repair all restaurant refrigeration. Igor Ogai, the owner, is EPA 608 Universal certified.",
     },
     {
       q: "Do you offer emergency repair services?",
@@ -315,7 +315,7 @@ export const faq = {
 export const closing = {
   eyebrow: "Ready when you are",
   title: ["We'll Take It", "From Here."],
-  sub: "High-end appliance and refrigeration repair across Orange County and Long Beach. Same-day visits when a technician is available.",
+  sub: "High-end appliance and refrigeration repair across Orange County, Long Beach and the South Bay. Same-day visits when a technician is available.",
   ctaPrimary: "Book a Repair",
   ctaSecondary: "Call (424) 421-7771",
 };

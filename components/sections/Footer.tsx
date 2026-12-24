@@ -14,7 +14,7 @@ export function Footer({ showCare = true }: { showCare?: boolean } = {}) {
           <p className="text-xs uppercase tracking-widest text-accent">IOGAI Care maintenance plans</p>
           <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: "Care Home & Rental", price: "$119 per visit or turnover check", body: "Homes: one refrigerator per visit, each extra +$95, wine cooler +$75. Rentals: every appliance in the unit checked at turnover. No annual fee. Photo report." },
+              { name: "Care Home & Rental", price: "$119 per visit or turnover check", body: "Homes: one refrigerator per visit, each extra +$95, wine cooler +$75. Rentals: every refrigerator and freezer in the unit checked at turnover. No annual fee. Photo report." },
               { name: "Care Business", price: "from $159 per month", body: "Restaurants and businesses, priced by your units: $29 per cooler, $39 or $59 per ice machine. Monthly, or yearly 10% less. Paid before the first visit." },
               { name: "Care Marine", price: "$169 per dock visit", body: "Boats and yachts in Newport Beach, Dana Point & Huntington Harbour. First refrigeration unit $169, each extra +$95. Paid per visit, no annual fee. Photo report." },
             ].map((p) => (

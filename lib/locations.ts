@@ -1,4 +1,4 @@
-// Service area: Orange County & Long Beach (official wording), plus the South Bay beach cities
+// Service area: Orange County & Long Beach and the South Bay beach cities
 // (Manhattan, Hermosa, Redondo, Palos Verdes) added Dec 21, 2026 to match Google Ads and the Google profile.
 
 export type Region =
@@ -202,7 +202,7 @@ const FOCUS: Record<string, { home: string; commercial: string }> = {
   },
   "laguna-hills": {
     home: "Laguna Hills homes off Moulton Pkwy and Alicia often have built-in refrigerators and wine coolers. We repair them in place, with a written price before work.",
-    commercial: "Restaurants, cafés and markets around Moulton Pkwy and the Laguna Hills shopping area rely on reach-ins and plug-in refrigerators. We keep them running.",
+    commercial: "Restaurants, cafés and markets around Moulton Pkwy and the Laguna Hills shopping area rely on reach-ins and display refrigerators. We keep them running.",
   },
   "rancho-santa-margarita": {
     home: "Rancho Santa Margarita's family homes around the lake and Santa Margarita Pkwy have busy kitchens. We repair refrigerators, freezers and ice makers, price approved first.",

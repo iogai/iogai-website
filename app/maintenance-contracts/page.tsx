@@ -9,7 +9,7 @@ import { site, maintenance } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "Refrigeration Maintenance Contracts for Restaurant Groups | IOGAI",
   description:
-    "One maintenance contract for restaurant groups with 5+ locations in Orange County and Long Beach: one schedule, one contact, one invoice. Single locations: IOGAI Care Business from $159/month.",
+    "One maintenance contract for restaurant groups with 5+ locations in Orange County, Long Beach and the South Bay: one schedule, one contact, one invoice. Single locations: IOGAI Care Business from $159/month.",
   alternates: { canonical: "/maintenance-contracts" },
 };
 

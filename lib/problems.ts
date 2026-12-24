@@ -77,7 +77,7 @@ export const problems: Problem[] = [
     slug: "refrigerator-not-cooling",
     title: "Refrigerator Not Cooling",
     kind: "residential",
-    summary: "Fridge warm but freezer cold, or both warm? Home refrigerator repair in Orange County and Long Beach.",
+    summary: "Fridge warm but freezer cold, or both warm? Home refrigerator repair in Orange County, Long Beach and the South Bay.",
     intro:
       "A warm refrigerator is the most common call we get. Often the freezer still feels cold while the fresh-food side warms up — a classic sign of an airflow or defrost problem rather than a dead compressor.",
     causes: [
@@ -103,7 +103,7 @@ export const problems: Problem[] = [
     slug: "freezer-not-freezing",
     title: "Freezer Not Freezing",
     kind: "residential",
-    summary: "Freezer soft or frosting up? Home freezer and built-in freezer repair across Orange County and Long Beach.",
+    summary: "Freezer soft or frosting up? Home freezer and built-in freezer repair across Orange County, Long Beach and the South Bay.",
     intro:
       "Soft ice cream and frost on the walls usually point to a defrost, fan or door-seal problem. Built-in column freezers and drawer freezers need careful access in finished kitchens — that is our daily work.",
     causes: [
@@ -171,7 +171,7 @@ export const problems: Problem[] = [
     slug: "sub-zero-not-cooling",
     title: "Sub-Zero Refrigerator Not Cooling",
     kind: "residential",
-    summary: "Sub-Zero warm? Independent repair for built-in and integrated Sub-Zero refrigerators in Orange County and Long Beach.",
+    summary: "Sub-Zero warm? Independent repair for built-in and integrated Sub-Zero refrigerators in Orange County, Long Beach and the South Bay.",
     intro:
       "Sub-Zero units are built to last decades, so a warm compartment almost always has a fixable cause. We repair them in place with care for the cabinetry around them.",
     causes: [
