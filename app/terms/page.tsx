@@ -58,11 +58,6 @@ export default function TermsPage() {
         Questions about these Terms? Email <a href={site.emailHref}>{site.email}</a> or call{" "}
         <a href={site.phoneHref}>{site.phoneDisplay}</a>.
       </p>
-
-      <p className="text-sm">
-        This document is a general template and not legal advice. Please have it reviewed by a
-        qualified attorney before relying on it for your business.
-      </p>
     </LegalShell>
   );
 }
