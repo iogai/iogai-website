@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { Footer } from "@/components/sections/Footer";
 import { CTA } from "@/components/ui/CTA";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -25,9 +26,7 @@ export default function RepairIndex() {
           <Link href="/">
             <Logo />
           </Link>
-          <a href={site.phoneHref} className="text-sm font-medium text-ink transition-colors hover:text-accent">
-            {site.phoneDisplay}
-          </a>
+          <PhoneMenu placement="text" className="py-3 text-sm font-medium text-ink transition-colors hover:text-accent" />
         </div>
       </header>
       <main id="main" className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">

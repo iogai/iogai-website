@@ -1,14 +1,17 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { PhoneMenu } from "@/components/PhoneMenu";
 import { trackContact } from "@/lib/track";
 
 // Fixed bottom call/book bar on mobile — appears once the hero is scrolled past.
-// Tap-to-call is the highest-intent action on a service site; keep it one thumb away.
+// The home page keeps the phone number in its fixed top bar, so the number is not
+// repeated here. Other pages scroll their header away, so the bar carries it there.
 export function MobileCTA() {
   const [show, setShow] = useState(false);
+  const home = usePathname() === "/";
 
   useEffect(() => {
     const onScroll = () => setShow(window.scrollY > window.innerHeight * 0.7);
@@ -24,11 +27,11 @@ export function MobileCTA() {
         show ? "translate-y-0" : "translate-y-full"
       }`}
     >
-      <PhoneMenu placement="bar" />
+      {!home && <PhoneMenu placement="bar" />}
       <Link
         href="/#contact"
         onClick={() => trackContact("book_click")}
-        className="pulse-cta flex h-12 flex-[1.4] items-center justify-center rounded-md bg-accent text-sm font-semibold text-ink"
+        className="pulse-cta flex h-12 flex-1 items-center whitespace-nowrap justify-center rounded-md bg-accent text-sm font-semibold text-ink"
       >
         Book a Repair
       </Link>

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { Footer } from "@/components/sections/Footer";
-import { site, services } from "@/lib/copy";
+import { services } from "@/lib/copy";
 import { locations, type Region } from "@/lib/locations";
 import { brands } from "@/lib/brands";
 
@@ -23,9 +24,7 @@ export default function ServiceAreasPage() {
           <Link href="/">
             <Logo />
           </Link>
-          <a href={site.phoneHref} className="text-sm font-medium text-ink transition-colors hover:text-accent">
-            {site.phoneDisplay}
-          </a>
+          <PhoneMenu placement="text" className="py-3 text-sm font-medium text-ink transition-colors hover:text-accent" />
         </div>
       </header>
 

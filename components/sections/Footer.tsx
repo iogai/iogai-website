@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { footer, site } from "@/lib/copy";
 import { track } from "@/lib/track";
 
@@ -77,12 +78,13 @@ export function Footer({ showCare = true }: { showCare?: boolean } = {}) {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <Image src="/media/real/logo-full.jpg" alt="IOGAI Appliance Repair Services logo" width={200} height={200} className="rounded-xl" />
             <div className="text-right text-sm text-white/60">
-              <a href={site.phoneHref} className="block transition-colors hover:text-paper">
-                {site.phoneDisplay}
-              </a>
+              <div className="flex justify-end">
+                <PhoneMenu placement="text" className="transition-colors hover:text-paper" />
+              </div>
               <a href={site.emailHref} className="block transition-colors hover:text-paper">
                 {site.email}
               </a>
+              <address className="not-italic">{site.address}</address>
               <span className="block text-white/40">{site.domain}</span>
               <a
                 href={site.licenseHref}

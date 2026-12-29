@@ -22,8 +22,8 @@ export function Presence() {
             Owner-led. Registered &amp; insured. On the map.
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-ink-2">
-            IOGAI is Igor Ogai&apos;s company: in refrigeration since 2012, one standard on every job. Based in Huntington
-            Beach, serving Orange County, Long Beach and the South Bay.{" "}
+            IOGAI is Igor Ogai&apos;s company: in refrigeration since 2012, one standard on every job. Based at{" "}
+            {site.address}, serving Orange County, Long Beach and the South Bay.{" "}
             <a href="/service-areas" className="font-medium text-accent underline-offset-4 hover:underline">
               See all service areas →
             </a>

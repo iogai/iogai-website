@@ -1,6 +1,7 @@
 "use client";
 
 import { Reveal } from "@/components/ui/Reveal";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { bookingUrl, contact, rating, site } from "@/lib/copy";
 import { track, trackContact } from "@/lib/track";
@@ -21,16 +22,15 @@ export function Contact() {
           <p className="mt-6 max-w-md text-base leading-relaxed text-ink-2">{contact.intro}</p>
           <div className="mt-10 space-y-5">
             <div className="text-xs uppercase tracking-widest text-ink-3">{contact.directLabel}</div>
-            <a
-              href={site.phoneHref}
-              onClick={() => trackContact("phone")}
+            <PhoneMenu
+              placement="text"
+              align="left"
               className="pulse-cta inline-block rounded-md font-display text-3xl font-semibold text-ink transition-colors hover:text-accent"
-            >
-              {site.phoneDisplay}
-            </a>
+            />
             <a href={site.emailHref} className="block text-base text-ink-2 transition-colors hover:text-accent">
               {site.email}
             </a>
+            <address className="text-base not-italic text-ink-2">{site.address}</address>
             <div className="pt-1">
               <div className="text-xs uppercase tracking-widest text-ink-3">{contact.textUs.label}</div>
               <a
