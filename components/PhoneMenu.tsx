@@ -6,11 +6,23 @@ import { trackContact } from "@/lib/track";
 
 const smsHref = site.phoneHref.replace("tel:", "sms:");
 
-// Phone button: opens a small choice, Call or Text.
-// "header" drops down from the top bar; "bar" opens up from the mobile bottom bar.
+// Phone number: tapping it opens a small choice, Call or Text.
+// "header" drops down from the top bar; "bar" opens up from the mobile bottom bar;
+// "text" is the plain number inside a page, styled by className.
 // The menu stays in the DOM so Google's call tracking can see the number.
-export function PhoneMenu({ overHero = false, placement = "header" }: { overHero?: boolean; placement?: "header" | "bar" }) {
+export function PhoneMenu({
+  overHero = false,
+  placement = "header",
+  align = "right",
+  className = "",
+}: {
+  overHero?: boolean;
+  placement?: "header" | "bar" | "text";
+  align?: "left" | "right";
+  className?: string;
+}) {
   const bar = placement === "bar";
+  const text = placement === "text";
   const menuId = useId();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
@@ -35,7 +47,7 @@ export function PhoneMenu({ overHero = false, placement = "header" }: { overHero
   const item = "flex min-h-12 items-center gap-3 rounded-md px-4 text-base font-medium text-ink transition-colors hover:bg-mist";
 
   return (
-    <div ref={root} className={bar ? "relative flex-1" : "relative"} data-phone-menu>
+    <div ref={root} className={bar ? "relative flex-1" : text ? "relative w-fit" : "relative"} data-phone-menu>
       <button
         ref={trigger}
         type="button"
@@ -43,20 +55,25 @@ export function PhoneMenu({ overHero = false, placement = "header" }: { overHero
         aria-controls={menuId}
         aria-label={`Call or text ${site.phoneDisplay}`}
         onClick={() => setOpen((v) => !v)}
-        className={`inline-flex items-center gap-2 whitespace-nowrap rounded-md border px-3 text-sm font-medium transition-colors ${
-          bar ? "h-12 w-full justify-center" : "h-11 sm:px-4"
-        } ${
-          overHero ? "border-white/25 text-paper hover:bg-white/10" : "border-hairline text-ink hover:bg-mist"
-        }`}
+        className={
+          text
+            ? `whitespace-nowrap ${className}`
+            : `inline-flex items-center gap-2 whitespace-nowrap rounded-md border px-3 text-sm font-medium transition-colors ${
+                bar ? "h-12 w-full justify-center" : "h-11 sm:px-4"
+              } ${overHero ? "border-white/25 text-paper hover:bg-white/10" : "border-hairline text-ink hover:bg-mist"}`
+        }
       >
-        <PhoneIcon />
-        <span className={bar ? "" : "lg:hidden"}>Call or Text</span>
-        {!bar && <span className="hidden lg:inline">{site.phoneDisplay}</span>}
+        {!text && (
+          <span className="hidden min-[400px]:inline">
+            <PhoneIcon />
+          </span>
+        )}
+        <span>{site.phoneDisplay}</span>
       </button>
       <div
         id={menuId}
         hidden={!open}
-        className={`absolute w-52 rounded-lg border border-hairline bg-paper p-1.5 shadow-xl ${bar ? "bottom-full left-0 mb-2" : "right-0 top-full mt-2"}`}
+        className={`absolute z-10 w-52 rounded-lg border border-hairline bg-paper p-1.5 shadow-xl ${bar ? "bottom-full left-0 mb-2" : `${align === "left" ? "left-0" : "right-0"} top-full mt-2`}`}
       >
         <a href={site.phoneHref} className={item} onClick={() => { trackContact("phone"); setOpen(false); }}>
           <PhoneIcon /> Call

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Logo } from "@/components/Logo";
 import { PhoneMenu } from "@/components/PhoneMenu";
-import { nav, site } from "@/lib/copy";
+import { nav } from "@/lib/copy";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -60,14 +60,14 @@ export function Nav() {
               </li>
             ))}
           </ul>
-          {/* Logo — left on mobile, centered on desktop */}
-          <Link href="#top" className="ml-1 md:hidden">
+          {/* Logo — left on phones and tablets, centered on desktop */}
+          <Link href="#top" className="ml-1 lg:hidden">
             <Logo tone={overHero ? "paper" : "ink"} />
           </Link>
         </div>
 
         {/* Center: logo (desktop) */}
-        <Link href="#top" className="absolute left-1/2 hidden -translate-x-1/2 md:block">
+        <Link href="#top" className="absolute left-1/2 hidden -translate-x-1/2 lg:block">
           <Logo tone={overHero ? "paper" : "ink"} />
         </Link>
 
@@ -76,7 +76,7 @@ export function Nav() {
           <PhoneMenu overHero={overHero} />
           <Link
             href="#contact"
-            className="pulse-cta hidden h-11 items-center rounded-md bg-accent px-5 text-sm font-medium text-ink transition-colors hover:bg-accent-strong hover:text-paper min-[500px]:inline-flex"
+            className="pulse-cta hidden h-11 items-center rounded-md bg-accent px-5 text-sm font-medium text-ink transition-colors hover:bg-accent-strong hover:text-paper sm:inline-flex"
           >
             {nav.cta}
           </Link>
@@ -100,12 +100,6 @@ export function Nav() {
               </li>
             ))}
           </ul>
-          <a
-            href={site.phoneHref}
-            className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-ink-2"
-          >
-            {site.phoneDisplay}
-          </a>
         </div>
       )}
     </header>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
+import { PhoneMenu } from "@/components/PhoneMenu";
 import { UrgentRepair } from "@/components/UrgentRepair";
 import { Footer } from "@/components/sections/Footer";
 import { CTA } from "@/components/ui/CTA";
@@ -156,9 +157,7 @@ export default function CarePage() {
           <Link href="/">
             <Logo />
           </Link>
-          <a href={site.phoneHref} className="text-sm font-medium text-ink transition-colors hover:text-accent">
-            {site.phoneDisplay}
-          </a>
+          <PhoneMenu placement="text" className="py-3 text-sm font-medium text-ink transition-colors hover:text-accent" />
         </div>
       </header>
 
